@@ -1,0 +1,16 @@
+{
+  "rho": 0.2,
+  "gamma": {
+    "Senior": 200.0,
+    "SemiSenior": 120.0,
+    "Initial": 80.0
+  },
+  "alpha": 200.0,
+  "beta": 1200.0,
+  "kappa": 600.0,
+  "eta": 1.0,
+  "lambda_ingresos": 1.0,
+  "lambda_dias": 0.0,
+  "mu": 200.0,
+  "meta_mentoria": 3
+}

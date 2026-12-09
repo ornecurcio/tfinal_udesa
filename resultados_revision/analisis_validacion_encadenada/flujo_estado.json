@@ -1,0 +1,9 @@
+{
+  "fase": "comparacion_completada",
+  "actualizado": "2026-12-03T17:32:00.360594-03:00",
+  "decision_pesos": "Rho=0.40 seleccionado; acepta déficit puntual de mentoría por mejor equidad. Reemplaza la selección previa de base.",
+  "comparacion_original_completada": "2026-12-02T23:59:12.038636-03:00",
+  "fecha_decision": "2026-12-03T17:32:00.360594-03:00",
+  "archivo_decision": "resultados_revision/analisis_validacion_encadenada/decision_pesos.json",
+  "perfil": "parametros_evaluacion_final.json"
+}

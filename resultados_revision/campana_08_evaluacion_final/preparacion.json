@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-03T20:47:31.574068-03:00",
+  "datos_validados": 4,
+  "pruebas": 63,
+  "pruebas_resultado": "OK",
+  "pruebas_sha256": "ad93527fade42af07d1450f9e206de6b06579dd1bd190256e7864cb68d813764",
+  "parametros_fijos": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 600.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.4
+  },
+  "fuentes_e_inputs_verificados": true
+}

@@ -1,0 +1,31 @@
+{
+  "estado": "completada",
+  "inicio": "2026-12-01T19:54:51.959378-03:00",
+  "fin": "2026-12-01T19:58:15.577608-03:00",
+  "duracion_s": 203.6204848330235,
+  "retorno": 0,
+  "comando": [
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/gamma_alto_s1/modelo_utilizado.py",
+    "--datos",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/gamma_alto_s1/periodo_2/entrada.json",
+    "--salida-reporte",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/gamma_alto_s1/periodo_2/reporte.json",
+    "--salida-siguiente",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/gamma_alto_s1/periodo_2/siguiente.json",
+    "--modo",
+    "etapas",
+    "--tiempo-total",
+    "1800.0",
+    "--hilos",
+    "4",
+    "--semilla",
+    "1",
+    "--brecha",
+    "0.005",
+    "--brecha-abs",
+    "1",
+    "--log"
+  ]
+}

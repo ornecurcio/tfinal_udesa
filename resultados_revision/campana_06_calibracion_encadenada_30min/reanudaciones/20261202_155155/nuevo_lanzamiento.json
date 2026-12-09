@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-02T15:52:31.129007-03:00",
+  "pid_lanzador": 2003,
+  "comando": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/fuentes/calibrar_encadenamiento.py",
+    "--datos-real1",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/tests_json/reservas_buceo_real1.json",
+    "--datos-real2",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/tests_json/reservas_buceo_real2.json",
+    "--carpeta",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min",
+    "--tiempo-total",
+    "1800",
+    "--hilos",
+    "4",
+    "--semillas",
+    "1"
+  ],
+  "nota": "Reanuda el protocolo original de 1800 s. Las resoluciones completas se verifican y reutilizan; la incompleta se archiva y repite.",
+  "reanudacion": true
+}

@@ -1,0 +1,71 @@
+test_descanso_postprogresion (test_modelo_buceo_revision.Descanso.test_descanso_postprogresion) ... ok
+test_encadenamiento (test_modelo_buceo_revision.Descanso.test_encadenamiento) ... ok
+test_fijos_cruzan_frontera (test_modelo_buceo_revision.Descanso.test_fijos_cruzan_frontera) ... ok
+test_fijos_extension (test_modelo_buceo_revision.Descanso.test_fijos_extension) ... ok
+test_historial_invalido (test_modelo_buceo_revision.Descanso.test_historial_invalido) ... ok
+test_historial_no_se_inventa (test_modelo_buceo_revision.Descanso.test_historial_no_se_inventa) ... ok
+test_mentoria_individual (test_modelo_buceo_revision.Descanso.test_mentoria_individual) ... ok
+test_seis_si_siete_no (test_modelo_buceo_revision.Descanso.test_seis_si_siete_no) ... ok
+test_verificador_rechaza_doce_consecutivos (test_modelo_buceo_revision.Descanso.test_verificador_rechaza_doce_consecutivos) ... ok
+test_calibracion_sin_duplicados_y_presupuestos_totales (test_modelo_buceo_revision.JerarquiaIngresos.test_calibracion_sin_duplicados_y_presupuestos_totales) ... FAIL
+test_campana_excluye_parametro_retirado (test_modelo_buceo_revision.JerarquiaIngresos.test_campana_excluye_parametro_retirado) ... ok
+test_exceso_ingreso_sigue_penalizado (test_modelo_buceo_revision.JerarquiaIngresos.test_exceso_ingreso_sigue_penalizado) ... ok
+test_no_se_reactiva_jerarquia_dias (test_modelo_buceo_revision.JerarquiaIngresos.test_no_se_reactiva_jerarquia_dias) ... ok
+test_limites_invalidos (test_modelo_buceo_revision.Presupuesto.test_limites_invalidos) ... ok
+test_presupuesto_compartido_y_limite_por_etapa (test_modelo_buceo_revision.Presupuesto.test_presupuesto_compartido_y_limite_por_etapa) ... ok
+test_limite_tiempo_puede_ser_factible (test_modelo_buceo_revision.Reportes.test_limite_tiempo_puede_ser_factible) ... ok
+test_medicion_rodea_solve (test_modelo_buceo_revision.Reportes.test_medicion_rodea_solve) ... ok
+test_preserva_tiempos_discrepantes (test_modelo_buceo_revision.Reportes.test_preserva_tiempos_discrepantes) ... ok
+test_tolerancia_no_es_exactitud (test_modelo_buceo_revision.Reportes.test_tolerancia_no_es_exactitud) ... ok
+test_libres_separan_bloqueos_y_descansos (test_modelo_buceo_revision.SalidaDiasLibres.test_libres_separan_bloqueos_y_descansos) ... ok
+test_reporte_nombre_fecha_local_y_colision (test_modelo_buceo_revision.SalidaDiasLibres.test_reporte_nombre_fecha_local_y_colision) ... ok
+test_sin_reservas_reporte_y_consola (test_modelo_buceo_revision.SalidaDiasLibres.test_sin_reservas_reporte_y_consola) ... ok
+test_agotamiento_conserva_plan_de_primera_etapa (test_modelo_buceo_revision.Solver.test_agotamiento_conserva_plan_de_primera_etapa) ... ok
+test_dos_etapas_y_seis_de_siete (test_modelo_buceo_revision.Solver.test_dos_etapas_y_seis_de_siete) ... ok
+test_historial_impide_trabajar_dia_uno (test_modelo_buceo_revision.Solver.test_historial_impide_trabajar_dia_uno) ... ok
+test_initial_trabaja_mas_dias_y_gana_menos (test_modelo_buceo_revision.Solver.test_initial_trabaja_mas_dias_y_gana_menos) ... ok
+test_integridad_en_solver (test_modelo_buceo_revision.Solver.test_integridad_en_solver) ... ok
+test_jerarquia_ingresos_es_flexible (test_modelo_buceo_revision.Solver.test_jerarquia_ingresos_es_flexible) ... ok
+test_pesos_permiten_intercambio (test_modelo_buceo_revision.Solver.test_pesos_permiten_intercambio) ... ok
+test_parametros_invalidos (test_mentoria_individual.DatosMentoria.test_parametros_invalidos) ... ok
+test_piloto_cuatro_pesos_comparables (test_mentoria_individual.DatosMentoria.test_piloto_cuatro_pesos_comparables) ... ok
+test_sin_reservas_informa_deficit_y_conserva_parametros (test_mentoria_individual.DatosMentoria.test_sin_reservas_informa_deficit_y_conserva_parametros) ... ok
+test_cero_dos_tres_y_mas_dias (test_mentoria_individual.SolverMentoria.test_cero_dos_tres_y_mas_dias) ... ok
+test_dias_posteriores_al_14_no_cumplen_meta (test_mentoria_individual.SolverMentoria.test_dias_posteriores_al_14_no_cumplen_meta) ... ok
+test_mu_cero_no_penaliza_y_meta_cero_desactiva (test_mentoria_individual.SolverMentoria.test_mu_cero_no_penaliza_y_meta_cero_desactiva) ... ok
+test_otra_sesion_o_senior_ausente_no_cuentan (test_mentoria_individual.SolverMentoria.test_otra_sesion_o_senior_ausente_no_cuentan) ... ok
+test_penalizacion_individual_actua_con_alpha_cero (test_mentoria_individual.SolverMentoria.test_penalizacion_individual_actua_con_alpha_cero) ... ok
+test_sin_senior_sin_initial_y_solo_herencia (test_mentoria_individual.SolverMentoria.test_sin_senior_sin_initial_y_solo_herencia) ... ok
+test_varias_reservas_y_seniors_no_duplican_dias (test_mentoria_individual.SolverMentoria.test_varias_reservas_y_seniors_no_duplican_dias) ... ok
+test_comparaciones_y_presupuesto_sin_repetir_piloto (test_validacion_mentoria.DisenoValidacion.test_comparaciones_y_presupuesto_sin_repetir_piloto) ... ok
+test_ejecucion_real_y_reanudacion_con_datos_pequenos (test_validacion_mentoria.DisenoValidacion.test_ejecucion_real_y_reanudacion_con_datos_pequenos) ... ok
+test_rechaza_presupuesto_mayor_30_minutos (test_validacion_mentoria.DisenoValidacion.test_rechaza_presupuesto_mayor_30_minutos) ... ok
+test_piso_y_jerarquia_son_de_ingresos_nuevos (test_equidad_acumulada.RegistroAcumulado.test_piso_y_jerarquia_son_de_ingresos_nuevos) ... ok
+test_progresion_se_reconoce_una_vez_y_no_muta_entrada (test_equidad_acumulada.RegistroAcumulado.test_progresion_se_reconoce_una_vez_y_no_muta_entrada) ... ok
+test_saldos_comunes_no_inflan_calidad_ni_cota (test_equidad_acumulada.RegistroAcumulado.test_saldos_comunes_no_inflan_calidad_ni_cota) ... ok
+test_sin_reservas_conserva_saldos_en_ambas_salidas (test_equidad_acumulada.RegistroAcumulado.test_sin_reservas_conserva_saldos_en_ambas_salidas) ... ok
+test_validacion_y_inicio_registro (test_equidad_acumulada.RegistroAcumulado.test_validacion_y_inicio_registro) ... ok
+test_asigna_a_quien_tiene_menor_acumulado (test_equidad_acumulada.SolverAcumulado.test_asigna_a_quien_tiene_menor_acumulado) ... ok
+test_dispersion_usa_acumulados_aunque_el_minimo_no_mejore (test_equidad_acumulada.SolverAcumulado.test_dispersion_usa_acumulados_aunque_el_minimo_no_mejore) ... ok
+test_dos_quincenas_compensan_y_tercera_conserva (test_equidad_acumulada.SolverAcumulado.test_dos_quincenas_compensan_y_tercera_conserva) ... ok
+test_solver_calidad_invariante_a_traslacion_comun (test_equidad_acumulada.SolverAcumulado.test_solver_calidad_invariante_a_traslacion_comun) ... ok
+test_dos_corridas_auditoria_y_reanudacion (test_encadenamiento_real.EncadenamientoReal.test_dos_corridas_auditoria_y_reanudacion) ... ok
+test_no_descarta_indisponibilidades_que_conflictuan_con_herencia (test_encadenamiento_real.EncadenamientoReal.test_no_descarta_indisponibilidades_que_conflictuan_con_herencia) ... ok
+test_rechaza_planteles_y_categorias_incompatibles (test_encadenamiento_real.EncadenamientoReal.test_rechaza_planteles_y_categorias_incompatibles) ... ok
+test_traslada_estado_completo_y_preserva_demanda_piso_y_bloqueos (test_encadenamiento_real.EncadenamientoReal.test_traslada_estado_completo_y_preserva_demanda_piso_y_bloqueos) ... ok
+test_cubre_todos_los_pesos_sin_duplicar_ni_cambiar_reglas (test_calibracion_encadenada.CalibracionEncadenada.test_cubre_todos_los_pesos_sin_duplicar_ni_cambiar_reglas) ... ok
+test_dos_trayectorias_con_herencia_reanudacion_y_guardas (test_calibracion_encadenada.CalibracionEncadenada.test_dos_trayectorias_con_herencia_reanudacion_y_guardas) ... ok
+test_preparar_no_resuelve_ni_modifica_los_datos_originales (test_calibracion_encadenada.CalibracionEncadenada.test_preparar_no_resuelve_ni_modifica_los_datos_originales) ... ok
+
+======================================================================
+FAIL: test_calibracion_sin_duplicados_y_presupuestos_totales (test_modelo_buceo_revision.JerarquiaIngresos.test_calibracion_sin_duplicados_y_presupuestos_totales)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/test_modelo_buceo_revision.py", line 61, in test_calibracion_sin_duplicados_y_presupuestos_totales
+    self.assertEqual(len(firmas), len(set(firmas)))
+AssertionError: 30 != 28
+
+----------------------------------------------------------------------
+Ran 58 tests in 3.896s
+
+FAILED (failures=1)

@@ -1,0 +1,74 @@
+{
+  "fecha": "2026-12-04T17:52:05.105918-03:00",
+  "resultado": "OK",
+  "huellas_fuentes_verificadas": 29,
+  "tablas_contrastadas": 4,
+  "filas_contrastadas": 29,
+  "ecuaciones_conservadas": true,
+  "formulacion_tesis_conservada": true,
+  "bibliografia_conservada": false,
+  "indice_verificado": true,
+  "seleccion_pesos_conservada": true,
+  "nuevas_optimizaciones": false,
+  "respaldo": "historial_documentos/antes_resultados_finales_20261204_162810",
+  "documentos_sha256": {
+    "trabajo_final_modelo_buceo.md": "a9dc13a84d87b5a2eafb4451590e69cfff03802ec19536ff0ca8985b846bbf74",
+    "modelo_buceo_matematico.md": "7c61f143d265ee96a668bbcd2e40983d3b58a8ce661bad57b9b99bfa12cca4e8",
+    "plan_calibracion_parametros.md": "a05d0b3f7727500e79165c3784300ac0a55f0f7ac6a31554bbd840b5362e1b03",
+    "resultados_revision/analisis_validacion_encadenada/decision_pesos.json": "4c14f7bdc32104dd24d90361a98c8fe07891ca2bc8deb9f3b8895435d5eee1bb",
+    "resultados_revision/analisis_evaluacion_final/analisis.json": "a540d816925ad2412a567b4209576dd50f6a558a02a023f4b2192c6025447d7f"
+  },
+  "figuras_en_tesis": 4,
+  "graficos_generados": 3,
+  "figuras_inspeccionadas_visualmente": true,
+  "captura_original_conservada": true,
+  "comparabilidad_historica_delimitada": true,
+  "respaldo_ultima_revision": "historial_documentos/antes_revision_editorial_20261204_170436",
+  "figuras_sha256": {
+    "figuras/contexto_operativo/registro_historico_escuela.png": "f6fe1880cda7d69a4946142b5df1cd6620187ff5cef8bbd85fb9f5223e3fce01",
+    "figuras/evaluacion_final/fig02_dispersion_acumulada.png": "5663b5c71a1c63d401535dfa910e43fd5c26296bff5312e3bbe6979bc0b2ea9c",
+    "figuras/evaluacion_final/fig03_ingresos_acumulados.png": "914b94d281688744393a3ad88b46a2b85800ff191edc4a6ae94562c66f32d5b5",
+    "figuras/evaluacion_final/fig04_mentoria_individual.png": "3c47867afd7f4e35ebb0e0586e43f31b2c016611f3888d3ed42dd804f1712113"
+  },
+  "codigo_solver_conservado": true,
+  "bibliografia_actualizada": true,
+  "referencias_totales": 21,
+  "referencias_academicas_agregadas": 5,
+  "referencia_institucional_agregada": true,
+  "calendario": [
+    {
+      "entrada": "real1",
+      "inicio": "2026-07-01",
+      "fin": "2026-07-14"
+    },
+    {
+      "entrada": "real2",
+      "inicio": "2026-07-15",
+      "fin": "2026-07-28"
+    },
+    {
+      "entrada": "real3",
+      "inicio": "2026-07-29",
+      "fin": "2026-08-11"
+    },
+    {
+      "entrada": "real4",
+      "inicio": "2026-08-12",
+      "fin": "2026-08-25"
+    }
+  ],
+  "moneda": "THB",
+  "origen_calendario": "Período informado por la autora: 01/07/2026–25/08/2026, distribuido en cuatro bloques consecutivos de 14 días.",
+  "origen_moneda": "Identificación monetaria incorporada por la autora al resumen; normalizada a baht tailandés (THB).",
+  "pendiente": "Período específico y leyenda de abreviaturas y fondos de colores de la Figura 1.",
+  "pruebas_funcionales_ejecutadas_en_esta_revision": false,
+  "registro_pruebas_preexistente": "resultados_revision/verificacion_entradas_separadas/pruebas_70.log",
+  "fuentes_bibliograficas_agregadas": [
+    "https://doi.org/10.1007/s10107-022-01904-6",
+    "https://doi.org/10.1007/s10729-025-09736-4",
+    "https://doi.org/10.1007/s10951-025-00845-0",
+    "https://doi.org/10.1016/j.cie.2023.109784",
+    "https://doi.org/10.4230/OASIcs.ATMOS.2023.17",
+    "https://www.bigbluediving.com/about-us/our-koh-tao-dive-center/"
+  ]
+}

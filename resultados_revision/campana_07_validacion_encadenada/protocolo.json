@@ -1,0 +1,168 @@
+{
+  "version": "v7.7_equidad_acumulada",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "archivos_sha256": {
+    "modelo_buceo_cplex_v7.py": "2c53edb246dba4bc424761ae3ed9aefbdd73b5bf79d26677535adef1b5d09a3a",
+    "ejecutar_encadenamiento.py": "b0124eef0461ef12157cfc7f13553c313058d8d20286cb5733abac3d74f07a97",
+    "calibrar_encadenamiento.py": "0e3f3ea65a60e1a9b8fa65ec10957d5a3f3d31abe400e11c9cea79f25f17d355"
+  },
+  "datos_sha256": {
+    "real1": "7be7865abd1f673cb08dda281105b4f70efa8f5fb0e5d612afabaacd9895e047",
+    "real2": "a70d803db4331098e34f8f57ba6b9517c348b4957321c38af3bee8bc28a27ff6"
+  },
+  "plan": [
+    {
+      "id": "base",
+      "familia": "base",
+      "nivel": "base",
+      "parametros": {
+        "rho": 0.2,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 1200.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 2,
+      "ejecucion_id": "base_s2"
+    },
+    {
+      "id": "base",
+      "familia": "base",
+      "nivel": "base",
+      "parametros": {
+        "rho": 0.2,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 1200.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 3,
+      "ejecucion_id": "base_s3"
+    },
+    {
+      "id": "rho_alto",
+      "familia": "rho",
+      "nivel": "alto",
+      "parametros": {
+        "rho": 0.4,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 1200.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 2,
+      "ejecucion_id": "rho_alto_s2"
+    },
+    {
+      "id": "rho_alto",
+      "familia": "rho",
+      "nivel": "alto",
+      "parametros": {
+        "rho": 0.4,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 1200.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 3,
+      "ejecucion_id": "rho_alto_s3"
+    },
+    {
+      "id": "beta_bajo",
+      "familia": "beta",
+      "nivel": "bajo",
+      "parametros": {
+        "rho": 0.2,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 600.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 2,
+      "ejecucion_id": "beta_bajo_s2"
+    },
+    {
+      "id": "beta_bajo",
+      "familia": "beta",
+      "nivel": "bajo",
+      "parametros": {
+        "rho": 0.2,
+        "gamma": {
+          "Senior": 200.0,
+          "SemiSenior": 120.0,
+          "Initial": 80.0
+        },
+        "alpha": 200.0,
+        "beta": 600.0,
+        "kappa": 600.0,
+        "eta": 1.0,
+        "lambda_ingresos": 1.0,
+        "lambda_dias": 0.0,
+        "mu": 200.0,
+        "meta_mentoria": 3
+      },
+      "semilla": 3,
+      "ejecucion_id": "beta_bajo_s3"
+    }
+  ],
+  "tiempo_total_por_periodo_s": 1800.0,
+  "hilos": 4,
+  "brecha": 0.005,
+  "brecha_abs": 1.0,
+  "segundos_nominales": 21600.0,
+  "reglas": [
+    "Cada trayectoria arranca en real1 con saldo cero y la misma demanda.",
+    "Real2 recibe el estado completo de su propia configuración.",
+    "Pesos y semilla constantes entre períodos; no se reutiliza el real1 de otra configuración.",
+    "Gamma varía en bloque conservando proporción 5:3:2; meta=3, lambda_dias=0.",
+    "No se alteran restricciones, pisos declarados ni el coeficiente unitario del mínimo.",
+    "Sensibilidad de una familia a la vez; no cubre todas las interacciones.",
+    "Validación de referencia y candidatas con semillas 1,2,3 a 1800 s; reutilizar semilla 1 si ya se completó con idéntico protocolo.",
+    "No modifica pesos del modelo ni selecciona por Q de funciones distintas."
+  ]
+}

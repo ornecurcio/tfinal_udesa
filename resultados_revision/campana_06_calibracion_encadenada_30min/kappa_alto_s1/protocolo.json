@@ -1,0 +1,39 @@
+{
+  "version": "v7.7_equidad_acumulada",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "codigo_sha256": "2c53edb246dba4bc424761ae3ed9aefbdd73b5bf79d26677535adef1b5d09a3a",
+  "ejecutor_sha256": "b0124eef0461ef12157cfc7f13553c313058d8d20286cb5733abac3d74f07a97",
+  "origen_sha256": {
+    "real1": "708990e2cd46c442bfd474b07c75c7604cf1d705d99db996a34659c32fe02f2a",
+    "real2": "016ce7e54a039bf14c43a5807f1cc512220595df4364a112163131799a352347"
+  },
+  "parametros": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 900.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.2
+  },
+  "semilla": 1,
+  "hilos": 4,
+  "tiempo_total_por_periodo_s": 1800.0,
+  "brecha": 0.005,
+  "brecha_abs": 1,
+  "tipo": "Experimento de dos quincenas encadenadas; no reconstruye ejecución real observada.",
+  "reglas": [
+    "Saldo inicial real1=0.",
+    "Real2 aporta nuevas reservas, piso e indisponibilidades.",
+    "Historial, trabajo y descansos heredados de real2 se sustituyen por la salida nueva de real1.",
+    "Todos los ingresos de la nueva entrada real2 proceden del acumulado de real1.",
+    "Mismos pesos y semilla en ambos períodos; dos etapas sin desempate."
+  ]
+}

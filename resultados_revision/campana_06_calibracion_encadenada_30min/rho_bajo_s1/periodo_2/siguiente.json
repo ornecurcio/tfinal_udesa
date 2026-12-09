@@ -1,0 +1,349 @@
+{
+  "instructores": [
+    {
+      "id": "S1",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H037",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupos": [
+            "84",
+            "85"
+          ],
+          "alumnos_por_grupo": {
+            "84": 2,
+            "85": 2
+          }
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 43200.0
+    },
+    {
+      "id": "S2",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H037",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "86"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 44400.0
+    },
+    {
+      "id": "S3",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -1
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 43520.0
+    },
+    {
+      "id": "S4",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -2
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 43600.0
+    },
+    {
+      "id": "S5",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 44200.0
+    },
+    {
+      "id": "S6",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 44000.0
+    },
+    {
+      "id": "SS1",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 35760.0
+    },
+    {
+      "id": "SS2",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "89"
+        },
+        {
+          "dia": 2,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "89"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 36000.0
+    },
+    {
+      "id": "SS3",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 35700.0
+    },
+    {
+      "id": "SS4",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 36000.0
+    },
+    {
+      "id": "SS5",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "90"
+        },
+        {
+          "dia": 2,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "90"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 36200.0
+    },
+    {
+      "id": "SS6",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "91"
+        },
+        {
+          "dia": 2,
+          "sesion": "H039",
+          "curso": "OW",
+          "alumnos": 3,
+          "grupo": "91"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 35700.0
+    },
+    {
+      "id": "SS7",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -2
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 37020.0
+    },
+    {
+      "id": "I1",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H040",
+          "curso": "AOW",
+          "alumnos": 2,
+          "grupo": "92"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 33600.0
+    },
+    {
+      "id": "I2",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 33560.0
+    },
+    {
+      "id": "I3",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 34000.0
+    },
+    {
+      "id": "I4",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H037",
+          "curso": "OW",
+          "alumnos": 2,
+          "grupo": "83"
+        }
+      ],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 33400.0
+    }
+  ],
+  "grupos": [],
+  "ingreso_minimo_general": 16000.0,
+  "parametros": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 600.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.1
+  }
+}

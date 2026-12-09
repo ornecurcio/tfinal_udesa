@@ -1,0 +1,14 @@
+{
+  "fuente": "resultados_revision/analisis_evaluacion_final/analisis.json",
+  "fuente_sha256": "a540d816925ad2412a567b4209576dd50f6a558a02a023f4b2192c6025447d7f",
+  "generador_sha256": "d38a9ef2d1a2370406c38bb00bdf928dade34b9acb3edd2d0ad3d96356bb937d",
+  "nuevas_optimizaciones": false,
+  "figuras_sha256": {
+    "figuras/evaluacion_final/fig02_dispersion_acumulada.png": "5663b5c71a1c63d401535dfa910e43fd5c26296bff5312e3bbe6979bc0b2ea9c",
+    "figuras/evaluacion_final/fig02_dispersion_acumulada.svg": "b53b824fed1fc6318fb6a752485dc89059e4784483f41c4014cae5e0b3c825ce",
+    "figuras/evaluacion_final/fig03_ingresos_acumulados.png": "914b94d281688744393a3ad88b46a2b85800ff191edc4a6ae94562c66f32d5b5",
+    "figuras/evaluacion_final/fig03_ingresos_acumulados.svg": "a29e8e45cd77308e4215fed307c01d77a6b569cfa455d18d8fb3a3818e33710e",
+    "figuras/evaluacion_final/fig04_mentoria_individual.png": "3c47867afd7f4e35ebb0e0586e43f31b2c016611f3888d3ed42dd804f1712113",
+    "figuras/evaluacion_final/fig04_mentoria_individual.svg": "480ae8c317a56832ad9be2238813719c7fd84b5a8927e0855cd2783bd590ca3c"
+  }
+}

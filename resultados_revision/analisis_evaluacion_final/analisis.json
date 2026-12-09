@@ -1,0 +1,659 @@
+{
+  "fecha": "2026-12-04T16:28:10.853190-03:00",
+  "auditoria": "satisfactoria",
+  "nuevas_optimizaciones": false,
+  "parametros": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 600.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.4
+  },
+  "periodos": [
+    {
+      "periodo": 1,
+      "reservas_solicitadas": 65,
+      "alumnos_solicitantes": 161,
+      "cubiertas": 65,
+      "alumnos_atendidos": 161,
+      "pendientes": [],
+      "cobertura_probada": true,
+      "piso": 15000,
+      "minimo_nuevo": 15160,
+      "minimo_acumulado": 15160.0,
+      "dispersion_acumulada": 2800.0,
+      "por_categoria": {
+        "Senior": {
+          "minimo": 16000.0,
+          "maximo": 17920.0,
+          "promedio": 17020.0,
+          "dispersion": 1920.0
+        },
+        "SemiSenior": {
+          "minimo": 15840.0,
+          "maximo": 16600.0,
+          "promedio": 16162.857142857143,
+          "dispersion": 760.0
+        },
+        "Initial": {
+          "minimo": 15160.0,
+          "maximo": 15280.0,
+          "promedio": 15210.0,
+          "dispersion": 120.0
+        }
+      },
+      "participacion": 17,
+      "pago_nuevo_total": 276100,
+      "saldo_total": 276100.0,
+      "jornadas_nuevas": 130,
+      "mentoria_agregada": 11,
+      "fragmentacion": 0.222222,
+      "reservas_con_varios_instructores": [
+        {
+          "reserva": "015",
+          "alumnos": 9,
+          "ruta": [
+            "BD"
+          ],
+          "equipo": {
+            "S2": 4,
+            "SS3": 3,
+            "I3": 2
+          }
+        }
+      ],
+      "dias_mentoria": {
+        "I1": 3,
+        "I2": 3,
+        "I3": 3,
+        "I4": 3
+      },
+      "deficit_mentoria": 0,
+      "deficit_ingresos": 0.0,
+      "exceso_jerarquia": 0,
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 5,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 11,
+        "min_dias_semisenior_quincena": 6,
+        "max_ingreso_initial": 15280,
+        "min_ingreso_semisenior": 15840
+      },
+      "jornadas_dentro_quincena": 121,
+      "jornadas_heredadas_entrada": 0,
+      "jornadas_salida": 9,
+      "dias_libres_min": 3,
+      "dias_libres_max": 10,
+      "brecha_calidad_pct": 2.743243524032391,
+      "estado_calidad": "time limit exceeded",
+      "tiempo_etapa1_s": 0.14783406257629395,
+      "tiempo_solver_s": 1800.0886089801788,
+      "reloj_max_diferencia_s": 0.031140751598286442,
+      "rutas": {
+        "BD": 28,
+        "OW": 24,
+        "OW+AOW": 3,
+        "AOW": 8,
+        "BD+OW": 1,
+        "BD+OW+AOW": 1
+      },
+      "tamanos": {
+        "3": 20,
+        "4": 10,
+        "1": 16,
+        "2": 18,
+        "9": 1
+      }
+    },
+    {
+      "periodo": 2,
+      "reservas_solicitadas": 94,
+      "alumnos_solicitantes": 233,
+      "cubiertas": 93,
+      "alumnos_atendidos": 229,
+      "pendientes": [
+        {
+          "id": "34",
+          "alumnos": 4,
+          "inicio": 5,
+          "ruta": [
+            "OW",
+            "AOW"
+          ]
+        }
+      ],
+      "cobertura_probada": true,
+      "piso": 16000.0,
+      "minimo_nuevo": 18000,
+      "minimo_acumulado": 33280.0,
+      "dispersion_acumulada": 1400.0,
+      "por_categoria": {
+        "Senior": {
+          "minimo": 43520.0,
+          "maximo": 44000.0,
+          "promedio": 43820.0,
+          "dispersion": 480.0
+        },
+        "SemiSenior": {
+          "minimo": 36000.0,
+          "maximo": 36200.0,
+          "promedio": 36071.42857142857,
+          "dispersion": 200.0
+        },
+        "Initial": {
+          "minimo": 33280.0,
+          "maximo": 34000.0,
+          "promedio": 33610.0,
+          "dispersion": 720.0
+        }
+      },
+      "participacion": 17,
+      "pago_nuevo_total": 373760,
+      "saldo_total": 649860.0,
+      "jornadas_nuevas": 174,
+      "mentoria_agregada": 26,
+      "fragmentacion": 0.2,
+      "reservas_con_varios_instructores": [
+        {
+          "reserva": "43",
+          "alumnos": 5,
+          "ruta": [
+            "BD"
+          ],
+          "equipo": {
+            "S5": 4,
+            "SS1": 1
+          }
+        }
+      ],
+      "dias_mentoria": {
+        "I1": 11,
+        "I2": 7,
+        "I3": 4,
+        "I4": 4
+      },
+      "deficit_mentoria": 0,
+      "deficit_ingresos": 0.0,
+      "exceso_jerarquia": 0,
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 4,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 8,
+        "max_ingreso_initial": 18800,
+        "min_ingreso_semisenior": 19600
+      },
+      "jornadas_dentro_quincena": 173,
+      "jornadas_heredadas_entrada": 9,
+      "jornadas_salida": 10,
+      "dias_libres_min": 2,
+      "dias_libres_max": 6,
+      "brecha_calidad_pct": 0.697755236216853,
+      "estado_calidad": "time limit exceeded",
+      "tiempo_etapa1_s": 0.7674870491027832,
+      "tiempo_solver_s": 1801.6001689434052,
+      "reloj_max_diferencia_s": 0.11856214770523366,
+      "rutas": {
+        "BD": 35,
+        "OW": 43,
+        "AOW": 11,
+        "OW+AOW": 2,
+        "BD+OW": 3
+      },
+      "tamanos": {
+        "4": 11,
+        "2": 40,
+        "3": 31,
+        "1": 11,
+        "5": 1
+      }
+    },
+    {
+      "periodo": 3,
+      "reservas_solicitadas": 91,
+      "alumnos_solicitantes": 246,
+      "cubiertas": 91,
+      "alumnos_atendidos": 246,
+      "pendientes": [],
+      "cobertura_probada": true,
+      "piso": 16000.0,
+      "minimo_nuevo": 16200,
+      "minimo_acumulado": 50200.0,
+      "dispersion_acumulada": 2280.0,
+      "por_categoria": {
+        "Senior": {
+          "minimo": 74400.0,
+          "maximo": 75800.0,
+          "promedio": 75020.0,
+          "dispersion": 1400.0
+        },
+        "SemiSenior": {
+          "minimo": 53500.0,
+          "maximo": 54100.0,
+          "promedio": 53877.142857142855,
+          "dispersion": 600.0
+        },
+        "Initial": {
+          "minimo": 50200.0,
+          "maximo": 50480.0,
+          "promedio": 50350.0,
+          "dispersion": 280.0
+        }
+      },
+      "participacion": 17,
+      "pago_nuevo_total": 378800,
+      "saldo_total": 1028660.0,
+      "jornadas_nuevas": 171,
+      "mentoria_agregada": 21,
+      "fragmentacion": 0.0,
+      "reservas_con_varios_instructores": [],
+      "dias_mentoria": {
+        "I1": 5,
+        "I2": 8,
+        "I3": 4,
+        "I4": 4
+      },
+      "deficit_mentoria": 0,
+      "deficit_ingresos": 0.0,
+      "exceso_jerarquia": 0,
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 5,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 7,
+        "max_ingreso_initial": 17200,
+        "min_ingreso_semisenior": 17400
+      },
+      "jornadas_dentro_quincena": 171,
+      "jornadas_heredadas_entrada": 10,
+      "jornadas_salida": 10,
+      "dias_libres_min": 2,
+      "dias_libres_max": 7,
+      "brecha_calidad_pct": 1.002617274008513,
+      "estado_calidad": "time limit exceeded",
+      "tiempo_etapa1_s": 0.9574401378631592,
+      "tiempo_solver_s": 1801.7839391231537,
+      "reloj_max_diferencia_s": 0.004137152296607383,
+      "rutas": {
+        "BD": 39,
+        "OW": 41,
+        "AOW": 9,
+        "OW+AOW": 2
+      },
+      "tamanos": {
+        "4": 24,
+        "2": 33,
+        "3": 25,
+        "1": 9
+      }
+    },
+    {
+      "periodo": 4,
+      "reservas_solicitadas": 110,
+      "alumnos_solicitantes": 255,
+      "cubiertas": 110,
+      "alumnos_atendidos": 255,
+      "pendientes": [],
+      "cobertura_probada": true,
+      "piso": 18000.0,
+      "minimo_nuevo": 18000,
+      "minimo_acumulado": 68200.0,
+      "dispersion_acumulada": 1420.0,
+      "por_categoria": {
+        "Senior": {
+          "minimo": 105800.0,
+          "maximo": 106600.0,
+          "promedio": 106186.66666666667,
+          "dispersion": 800.0
+        },
+        "SemiSenior": {
+          "minimo": 73100.0,
+          "maximo": 73440.0,
+          "promedio": 73254.28571428571,
+          "dispersion": 340.0
+        },
+        "Initial": {
+          "minimo": 68200.0,
+          "maximo": 68480.0,
+          "promedio": 68350.0,
+          "dispersion": 280.0
+        }
+      },
+      "participacion": 17,
+      "pago_nuevo_total": 394640,
+      "saldo_total": 1423300.0,
+      "jornadas_nuevas": 177,
+      "mentoria_agregada": 31,
+      "fragmentacion": 0.8,
+      "reservas_con_varios_instructores": [
+        {
+          "reserva": "03",
+          "alumnos": 5,
+          "ruta": [
+            "OW"
+          ],
+          "equipo": {
+            "S2": 3,
+            "SS1": 2
+          }
+        },
+        {
+          "reserva": "51",
+          "alumnos": 5,
+          "ruta": [
+            "BD"
+          ],
+          "equipo": {
+            "S4": 4,
+            "S6": 1
+          }
+        }
+      ],
+      "dias_mentoria": {
+        "I1": 2,
+        "I2": 9,
+        "I3": 7,
+        "I4": 11
+      },
+      "deficit_mentoria": 1,
+      "deficit_ingresos": 0.0,
+      "exceso_jerarquia": 0,
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 4,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 8,
+        "max_ingreso_initial": 18000,
+        "min_ingreso_semisenior": 19000
+      },
+      "jornadas_dentro_quincena": 178,
+      "jornadas_heredadas_entrada": 10,
+      "jornadas_salida": 9,
+      "dias_libres_min": 2,
+      "dias_libres_max": 6,
+      "brecha_calidad_pct": 2.931057998460519,
+      "estado_calidad": "time limit exceeded",
+      "tiempo_etapa1_s": 1.728646993637085,
+      "tiempo_solver_s": 1801.1276621818542,
+      "reloj_max_diferencia_s": 0.025090813214774244,
+      "rutas": {
+        "BD": 41,
+        "OW": 49,
+        "AOW": 18,
+        "OW+AOW": 2
+      },
+      "tamanos": {
+        "3": 20,
+        "4": 17,
+        "5": 2,
+        "2": 46,
+        "1": 25
+      }
+    }
+  ],
+  "instructores": {
+    "S1": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17600,
+      "ingreso_periodo_2": 26400,
+      "ingreso_periodo_3": 30400,
+      "ingreso_periodo_4": 32200,
+      "acumulado": 106600.0
+    },
+    "S2": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17800,
+      "ingreso_periodo_2": 26000,
+      "ingreso_periodo_3": 32000,
+      "ingreso_periodo_4": 30000,
+      "acumulado": 105800.0
+    },
+    "S3": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16800,
+      "ingreso_periodo_2": 27200,
+      "ingreso_periodo_3": 30400,
+      "ingreso_periodo_4": 32000,
+      "acumulado": 106400.0
+    },
+    "S4": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 28000,
+      "ingreso_periodo_3": 31200,
+      "ingreso_periodo_4": 31200,
+      "acumulado": 106400.0
+    },
+    "S5": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 27600,
+      "ingreso_periodo_3": 31200,
+      "ingreso_periodo_4": 31200,
+      "acumulado": 106000.0
+    },
+    "S6": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17920,
+      "ingreso_periodo_2": 25600,
+      "ingreso_periodo_3": 32000,
+      "ingreso_periodo_4": 30400,
+      "acumulado": 105920.0
+    },
+    "SS1": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20000,
+      "ingreso_periodo_3": 18040,
+      "ingreso_periodo_4": 19200,
+      "acumulado": 73240.0
+    },
+    "SS2": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20100,
+      "ingreso_periodo_3": 17400,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73100.0
+    },
+    "SS3": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16600,
+      "ingreso_periodo_2": 19600,
+      "ingreso_periodo_3": 17600,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73400.0
+    },
+    "SS4": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16300,
+      "ingreso_periodo_2": 19760,
+      "ingreso_periodo_3": 17600,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73260.0
+    },
+    "SS5": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20100,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19000,
+      "acumulado": 73100.0
+    },
+    "SS6": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 15840,
+      "ingreso_periodo_2": 20200,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19200,
+      "acumulado": 73240.0
+    },
+    "SS7": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16400,
+      "ingreso_periodo_2": 19600,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19440,
+      "acumulado": 73440.0
+    },
+    "I1": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15280,
+      "ingreso_periodo_2": 18000,
+      "ingreso_periodo_3": 17200,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68480.0
+    },
+    "I2": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15200,
+      "ingreso_periodo_2": 18400,
+      "ingreso_periodo_3": 16800,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68400.0
+    },
+    "I3": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15200,
+      "ingreso_periodo_2": 18800,
+      "ingreso_periodo_3": 16200,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68200.0
+    },
+    "I4": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15160,
+      "ingreso_periodo_2": 18400,
+      "ingreso_periodo_3": 16760,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68320.0
+    }
+  },
+  "categorias_finales": [
+    {
+      "categoria": "Senior",
+      "minimo": 105800.0,
+      "maximo": 106600.0,
+      "promedio": 106186.66666666667,
+      "rango": 800.0,
+      "rango_sobre_media_pct": 0.7533902561526871
+    },
+    {
+      "categoria": "SemiSenior",
+      "minimo": 73100.0,
+      "maximo": 73440.0,
+      "promedio": 73254.28571428571,
+      "rango": 340.0,
+      "rango_sobre_media_pct": 0.464136666796677
+    },
+    {
+      "categoria": "Initial",
+      "minimo": 68200.0,
+      "maximo": 68480.0,
+      "promedio": 68350.0,
+      "rango": 280.0,
+      "rango_sobre_media_pct": 0.40965618141916604
+    }
+  ],
+  "resumen": {
+    "reservas_cubiertas": 359,
+    "alumnos_atendidos": 891,
+    "cobertura_probada_todos": true,
+    "minimo_acumulado_final": 68200.0,
+    "dispersion_acumulada_final": 1420.0,
+    "calidad_en_tolerancia": 0,
+    "T_total": 652,
+    "M_total": 89,
+    "F_total": 1.2222220000000001,
+    "U_total": 1,
+    "Def_total": 0.0,
+    "s_R_total": 0,
+    "reservas_solicitadas": 360,
+    "cobertura_pct": 99.72222222222223,
+    "alumnos_solicitantes": 895,
+    "alumnos_atendidos_pct": 99.55307262569832,
+    "mentorias_individuales_cumplidas": 15,
+    "observaciones_mentoria": 16,
+    "deficits_mentoria": [
+      {
+        "periodo": 4,
+        "instructor": "I1",
+        "dias": 2,
+        "deficit": 1
+      }
+    ],
+    "ingresos_reconocidos": 1423300,
+    "jornadas_en_56_dias": 643,
+    "reduccion_dispersion_inicio_fin_pct": 49.285714285714285,
+    "duracion_total_s": 7232.208589,
+    "reloj_max_diferencia_s": 0.11856214770523366
+  },
+  "fuentes_sha256": {
+    "resultados_revision/campana_08_evaluacion_final/protocolo.json": "ad41fd12369398379aea10ff77f3381174b2c06d6d9ea219f0afd0923a5477e1",
+    "resultados_revision/campana_08_evaluacion_final/estado.json": "834ab22c5daf60ccc5c9e7e9bd92a2c20d085f3badb3033c954ee75323463944",
+    "resultados_revision/campana_08_evaluacion_final/resultados_auditados.json": "362ac8f1d477ac63b89045e6f5831822343f8c5b3af20bd1ebf461039820afd1",
+    "resultados_revision/campana_08_evaluacion_final/modelo_utilizado.py": "d731f79bd47a9274345b16927fb2826fc9a12e213d6fd94d571d519a16b4eaf1",
+    "resultados_revision/campana_08_evaluacion_final/parametros_utilizados.json": "035647832eabc2837d3270eb77f2df7aded2b46251ce6035de8591e164353d93",
+    "resultados_revision/analisis_evaluacion_final/analizar.py": "e5b58f975977929da246ca2f4471f4bc210cd478926b8f707541cfbeb02bbb36",
+    "resultados_revision/campana_08_evaluacion_final/fuentes/modelo_buceo_cplex.py": "d731f79bd47a9274345b16927fb2826fc9a12e213d6fd94d571d519a16b4eaf1",
+    "resultados_revision/campana_08_evaluacion_final/fuentes/ejecutar_encadenamiento.py": "85351c02f92014547fb7950c86d3ca2e85871e123c1972e5d2e6dba1636af8a4",
+    "resultados_revision/campana_08_evaluacion_final/fuentes/ejecutar_evaluacion_final.py": "c3c28e726bacaaaebb7567fdb80cb5c995f343db31f2d92882d932f78c176654",
+    "resultados_revision/campana_08_evaluacion_final/real1_original.json": "7be7865abd1f673cb08dda281105b4f70efa8f5fb0e5d612afabaacd9895e047",
+    "resultados_revision/campana_08_evaluacion_final/periodo_1/ejecucion.json": "1cabd6e314187f386d33a294e84077bde31e0825a1df6e08b2321b23feae39cf",
+    "resultados_revision/campana_08_evaluacion_final/periodo_1/entrada.json": "4440db8de9a05f1c734244ed2917cc06fed38a9c4f98132509423766c311b9fa",
+    "resultados_revision/campana_08_evaluacion_final/periodo_1/siguiente.json": "2971c8c82a71fc92a3bfa4857848d6ea05afd3d302a689c56e72ecd0978822a7",
+    "resultados_revision/campana_08_evaluacion_final/periodo_1/reporte.json": "3c2c582282ead99853ef04ab1ef33e56f15403e96c309684cb274a76d1d08488",
+    "resultados_revision/campana_08_evaluacion_final/real2_original.json": "a70d803db4331098e34f8f57ba6b9517c348b4957321c38af3bee8bc28a27ff6",
+    "resultados_revision/campana_08_evaluacion_final/periodo_2/ejecucion.json": "0a9c90d1a1075f9a7d81f2140ed4e51b580c5d8ca3e86cb71fabaf62a4845ed0",
+    "resultados_revision/campana_08_evaluacion_final/periodo_2/entrada.json": "536ef4f0c1e4d382dabb6c84ea3163ab3fd815a538fbd99eb5e444fa5e610b43",
+    "resultados_revision/campana_08_evaluacion_final/periodo_2/siguiente.json": "6223f56c6584da2705ff63313a98af15b72664ccfeb4a686b1455bed3a83a3af",
+    "resultados_revision/campana_08_evaluacion_final/periodo_2/reporte.json": "a6c6e23146c0e74d722007422f228fdb9128ff487ffbcccaa95202bdaea75da1",
+    "resultados_revision/campana_08_evaluacion_final/real3_original.json": "445f63a11a80a755df10cdd25af4eeb70c78c6aee882de1722bd8fd5e8ad04bd",
+    "resultados_revision/campana_08_evaluacion_final/periodo_3/ejecucion.json": "eabafc71693e0331866ad21cb5827106c3b9bdde8fbfdb6635ed468482d73ccc",
+    "resultados_revision/campana_08_evaluacion_final/periodo_3/entrada.json": "155618224fa5b637768b94c72d5ac412306e0621cc65dd0339703485aa0eeb93",
+    "resultados_revision/campana_08_evaluacion_final/periodo_3/siguiente.json": "6bae717934a8d2c7b6f45a0fd52b9203cdf2a653285d565f330b2fa2ea5bb9ff",
+    "resultados_revision/campana_08_evaluacion_final/periodo_3/reporte.json": "01edfbc541d68fdf2a979f47695aa9cb53673001d51011b1a0359097b7e4edb5",
+    "resultados_revision/campana_08_evaluacion_final/real4_original.json": "3b3ff458b270263a5b3679cd7dab9c80537ef8a622907243f4df44235f64ebc6",
+    "resultados_revision/campana_08_evaluacion_final/periodo_4/ejecucion.json": "6d4712ab0843b64a51dd1746fafb9ddc928ecfd45590a8a3f0fb8e2e3ad9b44e",
+    "resultados_revision/campana_08_evaluacion_final/periodo_4/entrada.json": "454567a11c9cd06bac7b02ec9d0fdccddabe4365e16772b495228de2280dceb5",
+    "resultados_revision/campana_08_evaluacion_final/periodo_4/siguiente.json": "57007b1dcacc225b3fe6e37e05f3d96389ef5605172394ea29969d7e39d55086",
+    "resultados_revision/campana_08_evaluacion_final/periodo_4/reporte.json": "78154d4fcb81cfb04e309b2378c7341e92014f91f5a5a6cd75f2f3bd258fede2"
+  },
+  "limites": [
+    "Una trayectoria final; real1 y real2 fueron datos de desarrollo.",
+    "Cobertura probada por período condicionada a su estado, no optimalidad conjunta.",
+    "Todos los planes de calidad terminan por tiempo; no se acredita la tolerancia del 0.5%.",
+    "La dispersión se mide dentro de categorías; el crecimiento del mínimo acumulado no prueba por sí solo más equidad.",
+    "El déficit puntual de mentoría es admisible, pero no prueba un intercambio causal con equidad.",
+    "No hay comparación controlada con reparto manual ni estimación del efecto aislado del acumulado."
+  ]
+}

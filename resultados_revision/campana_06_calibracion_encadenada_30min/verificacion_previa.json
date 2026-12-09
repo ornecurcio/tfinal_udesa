@@ -1,0 +1,6 @@
+{
+  "fecha": "2026-12-01T15:32:55.243415-03:00",
+  "pruebas_del_ejecutor": 3,
+  "resultado": "OK",
+  "nota": "Pruebas de diseño, preparación, dos trayectorias con continuidad y reanudación repetidas tras cambiar el presupuesto predeterminado. Modelo de optimización sin cambios."
+}

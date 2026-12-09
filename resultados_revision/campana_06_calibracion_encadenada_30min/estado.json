@@ -1,0 +1,9 @@
+{
+  "estado": "completada",
+  "pid": null,
+  "inicio": "2026-12-02T15:52:31.326107-03:00",
+  "fin": "2026-12-02T17:42:38.337582-03:00",
+  "trayectorias": 25,
+  "resoluciones": 50,
+  "auditoria": "satisfactoria"
+}

@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-02T23:08:46.538925-03:00",
+  "pid_lanzador": 7532,
+  "comando": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/analisis_validacion_encadenada_v77/repetir_reloj.py"
+  ],
+  "incidencias": [
+    {
+      "periodo": 1,
+      "etapa": "2_calidad",
+      "tiempo_cplex_s": 1838.5979561805725,
+      "tiempo_monotono_s": 1254.821739209001,
+      "diferencia_s": 583.7762169715716
+    },
+    {
+      "periodo": 2,
+      "etapa": "2_calidad",
+      "tiempo_cplex_s": 2546.0033411979675,
+      "tiempo_monotono_s": 336.93709737500103,
+      "diferencia_s": 2209.0662438229665
+    }
+  ],
+  "originales_sha256": {
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_1/entrada.json": "4440db8de9a05f1c734244ed2917cc06fed38a9c4f98132509423766c311b9fa",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_1/reporte.json": "99a261dff8c83da831c293aadf4c019148b995e9363f519d4faa4b67871cc799",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_1/siguiente.json": "92daece92c7bec59c23b962752a7b840d009c6f92930aed963d876309dcc5b04",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_1/ejecucion.json": "3a3f23b2202da6a82309f69bde53fdf4148a774e9b4663c70843a206c039b45f",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_2/entrada.json": "d8c6e4ef9b8241e1a0339e6ab62273a46a475d4d46532ee8862d22d64009a08e",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_2/reporte.json": "1232c3d0b7995add703902205b9908c1420985289ac1b709360a17665930cef5",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_2/siguiente.json": "b606b430b5d7b6c6879e3d3530faf5dd1aa4ac2284be087ab52660f92eb86735",
+    "resultados_revision/campana_07_validacion_encadenada_v77/rho_alto_s3/periodo_2/ejecucion.json": "657bc9e94139935b8096de0d3f0d91dbd9069bca05d10c18f8743f9f354f75c5"
+  },
+  "criterio": "Repetir la trayectoria completa rho_alto_s3 después de liberar el flujo original; preservar ambos períodos originales. No ejecutar solvers simultáneos.",
+  "analisis_al_final": "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/analisis_validacion_encadenada_v77/analisis_repeticiones.json",
+  "codigo_sha256": {
+    "analizar.py": "ddf17366acd6b506858efbe2d440d24ffc2f87cb94f724c52e18f7a4c4d29dda",
+    "repetir_reloj.py": "5a453ee0c2348143e79cb1fc4bb9820c95d6dbe32070cc1ce2db77fee061faa2"
+  }
+}

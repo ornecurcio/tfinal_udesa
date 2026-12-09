@@ -1,0 +1,8 @@
+{
+  "descripcion": "Ejemplo sintético: dos Senior con ingresos acumulados diferentes y una reserva nueva.",
+  "instructores": [
+    {"id": "S1", "categoria": "Senior", "historial_trabajo": [], "ingreso_acumulado": 20000},
+    {"id": "S2", "categoria": "Senior", "historial_trabajo": [], "ingreso_acumulado": 12000}
+  ],
+  "grupos": [{"id": "NUEVA_01", "alumnos": 1, "inicio": 1, "ruta": ["BD"]}]
+}

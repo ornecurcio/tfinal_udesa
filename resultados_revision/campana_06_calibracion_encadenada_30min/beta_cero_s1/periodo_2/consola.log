@@ -1,0 +1,778 @@
+Presupuesto de optimización: 1800 s en total (30 minutos).
+
+PARÁMETROS DE PREFERENCIA (7.4)  [fuente: explicitos]
+  gamma : Senior=200, SemiSenior=120, Initial=80
+  rho=0.2  alpha=200  beta=0  eta=1  kappa=600  L=16,000.00
+  jerarquía SS/Initial SOLO ingresos: lambda_ingresos=1 (preferencia FLEXIBLE sobre ingresos de reservas nuevas)
+  Pi=391,680.00  B=1,631,632.00
+  Mentoría individual FLEXIBLE: meta=3 días por Initial (nuevas reservas, días 1–14); mu=200 por día faltante.
+  Equidad: mínimo GLOBAL y dispersión de ingresos ACUMULADOS; piso y jerarquía sobre ingresos NUEVOS.
+  Agrupación de reservas: mismo inicio/ruta y atributos operativos compatibles
+  Piso flexible: general | L=16,000.00 | protegidos=17
+Instructores: 17 | Reservas: 94 | Sesiones potenciales: 40 | Variables: 4134 | Restricciones: 8534 | Modo: etapas | Hilos configurados: 4
+Pares instructor-reserva factibles: 1544 de 1598 | Pares instructor-sesión factibles: 655 de 680
+
+[ETAPA 1/2] Maximizando reservas cubiertas...
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_RandomSeed                              1
+CPXPARAM_TimeLimit                               1799.9998868749244
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Found incumbent of value 0.000000 after 0.00 sec. (0.47 ticks)
+Tried aggregator 3 times.
+MIP Presolve eliminated 2382 rows and 319 columns.
+MIP Presolve modified 1818 coefficients.
+Aggregator did 464 substitutions.
+Reduced MIP has 5688 rows, 3351 columns, and 21471 nonzeros.
+Reduced MIP has 2130 binaries, 1221 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (40.15 ticks)
+Probing fixed 192 vars, tightened 120 bounds.
+Probing changed sense of 44 constraints.
+Probing time = 0.01 sec. (8.44 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 3584 rows and 1341 columns.
+MIP Presolve modified 614 coefficients.
+Aggregator did 29 substitutions.
+Reduced MIP has 2075 rows, 1981 columns, and 12070 nonzeros.
+Reduced MIP has 1909 binaries, 72 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (23.41 ticks)
+Probing time = 0.01 sec. (3.13 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 10 rows and 1 columns.
+Aggregator did 8 substitutions.
+Reduced MIP has 2057 rows, 1972 columns, and 11963 nonzeros.
+Reduced MIP has 1900 binaries, 72 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (21.32 ticks)
+Probing time = 0.00 sec. (2.60 ticks)
+Clique table members: 8806.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 0.11 sec. (176.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            0.0000       94.0000              --- 
+      0     0       93.6000   517        0.0000       93.6000     1643     --- 
+      0     0       93.0000   128        0.0000      Cuts: 24     1945     --- 
+*     0+    0                           88.0000       93.0000             5.68%
+      0     0       93.0000   259       88.0000     Cuts: 118     2388    5.68%
+      0     0       93.0000    98       88.0000       Cuts: 3     2568    5.68%
+      0     0       93.0000    78       88.0000      Cuts: 47     2663    5.68%
+      0     0       93.0000    87       88.0000      Cuts: 24     2689    5.68%
+*     0+    0                           93.0000       93.0000             0.00%
+      0     0        cutoff             93.0000       93.0000     2689    0.00%
+Elapsed time = 0.97 sec. (1038.74 ticks, tree = 0.01 MB, solutions = 2)
+
+GUB cover cuts applied:  11
+Clique cuts applied:  1
+Cover cuts applied:  13
+Implied bound cuts applied:  3
+Flow cuts applied:  8
+Mixed integer rounding cuts applied:  17
+Zero-half cuts applied:  18
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.97 sec. (1038.97 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.97 sec. (1038.97 ticks)
+[ETAPA 1] integer optimal solution | cobertura encontrada: 93
+[ETAPA 2/2] Optimizando Q con mínimo GLOBAL y jerarquía flexible de ingresos SS/Initial...
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_RandomSeed                              1
+CPXPARAM_TimeLimit                               1799.0261537499027
+CPXPARAM_MIP_Tolerances_AbsMIPGap                1
+CPXPARAM_MIP_Tolerances_MIPGap                   0.0050000000000000001
+2 of 4 MIP starts provided solutions.
+MIP start 'm1' defined initial solution with objective -1010328.0000.
+Tried aggregator 2 times.
+MIP Presolve eliminated 2216 rows and 232 columns.
+MIP Presolve added 40 rows and 0 columns.
+MIP Presolve modified 1827 coefficients.
+Aggregator did 461 substitutions.
+Reduced MIP has 5898 rows, 3441 columns, and 23848 nonzeros.
+Reduced MIP has 2171 binaries, 1224 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (44.08 ticks)
+Probing fixed 209 vars, tightened 142 bounds.
+Probing changed sense of 46 constraints.
+Probing time = 0.02 sec. (11.59 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 3657 rows and 1365 columns.
+MIP Presolve added 14 rows and 0 columns.
+MIP Presolve modified 611 coefficients.
+Aggregator did 26 substitutions.
+Reduced MIP has 2229 rows, 2050 columns, and 14060 nonzeros.
+Reduced MIP has 1931 binaries, 115 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (25.98 ticks)
+Probing fixed 2 vars, tightened 0 bounds.
+Probing time = 0.01 sec. (4.47 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 15 rows and 3 columns.
+MIP Presolve modified 3 coefficients.
+Aggregator did 8 substitutions.
+Reduced MIP has 2206 rows, 2039 columns, and 13923 nonzeros.
+Reduced MIP has 1920 binaries, 119 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (23.26 ticks)
+Probing time = 0.00 sec. (2.64 ticks)
+Clique table members: 9438.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 0.16 sec. (210.33 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                     -1010328.0000   166264.0000           116.46%
+      0     0   -75718.6018   507 -1010328.0000   -75718.6018     2956   92.51%
+      0     0   -76427.5306   377 -1010328.0000      Cuts: 81     3771   92.44%
+      0     0   -76464.7755   354 -1010328.0000     Cuts: 121     4389   92.43%
+      0     0   -76862.6667   333 -1010328.0000     Cuts: 112     5269   92.39%
+*     0+    0                      -398286.0000   -76862.6667            80.70%
+*     0+    0                      -129612.0000   -76862.6667            40.70%
+*     0+    0                      -129106.2000   -76862.6667            40.47%
+*     0+    0                      -128761.0000   -76862.6667            40.31%
+*     0+    0                      -128708.0000   -76862.6667            40.28%
+*     0+    0                      -128655.0000   -76862.6667            40.26%
+*     0+    0                      -128602.0000   -76862.6667            40.23%
+      0     0        cutoff        -128602.0000   -76862.6667     5269   40.23%
+      0     0   -76862.6667   351  -128602.0000      Cuts: 84     5558   40.23%
+      0     0   -76862.6667   318  -128602.0000      Cuts: 13     5950   40.21%
+      0     0   -76884.8889   317  -128602.0000      Cuts: 60     6460   40.21%
+      0     0   -76912.5897   397  -128602.0000      Cuts: 81     7220   40.19%
+      0     0   -76935.7590   406  -128602.0000      Cuts: 55     7441   40.18%
+      0     0   -76938.8571   394  -128602.0000      Cuts: 34     7645   40.17%
+      0     0   -76977.6667   316  -128602.0000      Cuts: 35     7824   40.14%
+      0     0   -76977.6667   318  -128602.0000      Cuts: 36     7940   40.14%
+*     0+    0                       -91936.0000   -76977.6667            16.27%
+      0     2   -76977.6667   241   -91936.0000   -76996.0000     7940   16.25%
+Elapsed time = 1.91 sec. (1963.59 ticks, tree = 0.02 MB, solutions = 9)
+     32    14   -77425.4231   312   -91936.0000   -76996.0000    11965   16.25%
+     68    57   -77746.0000   162   -91936.0000   -76996.0000    22866   16.25%
+    112   101   -77344.9286   209   -91936.0000   -76996.0000    30037   16.25%
+    149   135   -79602.6840   161   -91936.0000   -76996.0000    39529   16.25%
+    211   197   -79710.5455   103   -91936.0000   -76996.0000    50526   16.25%
+    307   265   -79725.4353   211   -91936.0000   -76996.0000    61134   16.25%
+*   506+  398                       -85372.0000   -76996.0000             9.81%
+    519   370   -84212.5000    46   -85372.0000   -76996.0000    71789    9.81%
+*   520   424      integral     0   -85284.0000   -76996.0000    75785    9.72%
+*   646+  498                       -83232.0000   -76996.0000             7.49%
+    686   523   -82270.0112    95   -83232.0000   -76996.0000    85360    7.49%
+    733   565   -76997.1009   387   -83232.0000   -76996.0000    98295    7.49%
+    961   758   -80407.4286   106   -83232.0000   -76996.0000   140858    7.49%
+Elapsed time = 4.78 sec. (5087.53 ticks, tree = 2.73 MB, solutions = 12)
+*  1076+  860                       -82301.4000   -76996.0000             6.45%
+*  1168+  904                       -80720.0000   -76996.0000             4.61%
+*  1184+  771                       -80068.0000   -76996.0000             3.84%
+*  1211+  735                       -79820.0000   -76996.0000             3.54%
+*  1251+  715                       -79816.0000   -76996.0000             3.53%
+   1257   758   -79159.1818   261   -79816.0000   -76996.0000   188361    3.53%
+*  1282+  715                       -79796.0000   -76996.0000             3.51%
+*  1282+  715                       -79736.0000   -76996.0000             3.44%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 4 rows and 58 columns.
+MIP Presolve modified 17 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 2201 rows, 1980 columns, and 13512 nonzeros.
+Reduced MIP has 1861 binaries, 119 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (11.46 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 13 rows and 6 columns.
+MIP Presolve modified 1 coefficients.
+Reduced MIP has 2188 rows, 1974 columns, and 13481 nonzeros.
+Reduced MIP has 1861 binaries, 113 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (14.18 ticks)
+Represolve time = 0.05 sec. (51.82 ticks)
+   1301     0   -76996.0000   220   -79736.0000      Cuts: 72   207586    3.44%
+   1301     0   -76996.0000   298   -79736.0000      Cuts: 43   208047    3.44%
+   1301     0   -76996.0000   279   -79736.0000       Cuts: 9   208208    3.44%
+   1301     0   -76996.0000   265   -79736.0000      Cuts: 28   208320    3.44%
+   1301     0   -76996.0000   232   -79736.0000      Cuts: 34   208458    3.44%
+*  1301+    0                       -79720.0000   -76996.0000             3.42%
+   1301     0   -76996.0000   293   -79720.0000      Cuts: 24   208689    3.42%
+   1301     0   -76996.0000   274   -79720.0000      Cuts: 72   208908    3.42%
+   1301     0   -76996.0000   279   -79720.0000      Cuts: 23   209035    3.42%
+   1301     0   -76996.0000   233   -79720.0000    MIRcuts: 2   209216    3.41%
+   1301     0   -76996.0000   283   -79720.0000      Cuts: 80   209680    3.41%
+*  1301+    0                       -78944.0000   -77000.9108             2.46%
+*  1301+    0                       -78864.0000   -77000.9108             2.36%
+*  1301+    0                       -78792.0000   -77000.9108             2.27%
+*  1301+    0                       -78744.0000   -77000.9108             2.21%
+   1301     0        cutoff         -78744.0000   -77000.9108   209680    2.21%
+   1301     2   -76996.0000   182   -78744.0000   -77000.9108   209680    2.21%
+*  1307+    1                       -78704.0000   -77000.9108             2.16%
+*  1308+    3                       -78672.0000   -77000.9108             2.12%
+   1316    16   -78167.1111   257   -78672.0000   -77000.9108   218468    2.12%
+   1378    49   -77429.1498   273   -78672.0000   -77000.9108   232724    2.12%
+   1622   185   -77141.8333   362   -78672.0000   -77000.9108   249724    2.12%
+   1865   413   -78264.2000   127   -78672.0000   -77000.9108   266702    2.12%
+*  1937+  477                       -78632.0000   -77000.9108             2.07%
+   2123   628   -77418.5735   284   -78632.0000   -77000.9108   289135    2.07%
+   2201   707   -77425.1730   294   -78632.0000   -77000.9108   302697    2.07%
+   2286   806   -77618.5224   263   -78632.0000   -77000.9108   309591    2.07%
+   2533   957   -77855.8466   291   -78632.0000   -77109.4566   326451    1.94%
+Elapsed time = 15.54 sec. (17735.03 ticks, tree = 10.96 MB, solutions = 27)
+   2751  1224   -78576.1081   118   -78632.0000   -77131.0397   348887    1.91%
+   2998  1411   -77802.4351   248   -78632.0000   -77136.1353   369817    1.90%
+   3334  1589   -78577.5000   125   -78632.0000   -77155.2902   392107    1.88%
+   3564  1870   -78176.8927   262   -78632.0000   -77184.6745   412919    1.84%
+   3716  1968   -78090.6580   323   -78632.0000   -77192.2308   437167    1.83%
+   4018  2123   -78116.7899   299   -78632.0000   -77198.5020   459796    1.82%
+   4250  2381   -78322.3333   218   -78632.0000   -77221.0035   486767    1.79%
+   4462  2513   -78180.0000    66   -78632.0000   -77235.8723   501516    1.78%
+   4646  2701   -78511.4977   294   -78632.0000   -77239.2877   527814    1.77%
+   4763  2802   -78479.9667   338   -78632.0000   -77242.7316   551598    1.77%
+Elapsed time = 23.28 sec. (27318.77 ticks, tree = 36.36 MB, solutions = 27)
+   4906  2858   -78631.5556   398   -78632.0000   -77242.7812   563658    1.77%
+*  4970+ 2831                       -78456.0000   -77246.5329             1.54%
+   5127  2575   -78403.4447   352   -78456.0000   -77255.8833   580568    1.53%
+   5261  2705   -77882.8033   360   -78456.0000   -77266.3030   604326    1.52%
+   5391  2791   -77577.8364   312   -78456.0000   -77272.0963   624942    1.51%
+   5537  2893   -77481.4056   331   -78456.0000   -77283.7778   642393    1.49%
+   5720  3028   -78337.0989   316   -78456.0000   -77284.0000   671615    1.49%
+   5812  3096   -77886.5590   380   -78456.0000   -77286.4206   690500    1.49%
+   5991  3157   -78107.1500   275   -78456.0000   -77290.5544   695518    1.49%
+   6121  3268   -77390.5504   377   -78456.0000   -77299.8852   720313    1.47%
+   6232  3362   -77647.4806   256   -78456.0000   -77317.9868   755116    1.45%
+Elapsed time = 30.80 sec. (36996.92 ticks, tree = 45.81 MB, solutions = 28)
+   6355  3408   -77685.3333   230   -78456.0000   -77322.3702   781412    1.44%
+   6581  3507   -78428.8808   248   -78456.0000   -77327.7046   799405    1.44%
+   6761  3673        cutoff         -78456.0000   -77337.8519   832597    1.43%
+   6918  3834   -78251.5171   315   -78456.0000   -77346.1667   865949    1.41%
+   7006  3872   -78315.5772   347   -78456.0000   -77350.5324   879818    1.41%
+   7175  3883   -77795.3007   257   -78456.0000   -77351.0331   892395    1.41%
+   7394  3987        cutoff         -78456.0000   -77352.5281   919676    1.41%
+   7526  4151        cutoff         -78456.0000   -77359.1280   938964    1.40%
+   7645  4259   -77923.9709   350   -78456.0000   -77367.6152   964014    1.39%
+   7733  4318   -77987.2044   221   -78456.0000   -77369.3404   993118    1.39%
+Elapsed time = 38.10 sec. (46600.20 ticks, tree = 61.73 MB, solutions = 28)
+   7830  4334   -77952.6518   310   -78456.0000   -77374.5028   999933    1.38%
+*  7885+ 4356                       -78416.0000   -77374.6871             1.33%
+   7949  4293   -77918.9401   310   -78416.0000   -77376.2416  1029143    1.33%
+   8176  4371   -77961.6383   336   -78416.0000   -77383.1733  1040839    1.32%
+   8253  4514   -77509.1230   410   -78416.0000   -77386.7105  1076308    1.31%
+   8332  4543   -78159.6126   381   -78416.0000   -77392.4818  1098119    1.31%
+   8455  4590   -77980.8769   290   -78416.0000   -77394.7206  1108351    1.30%
+   8557  4665   -77581.5704   316   -78416.0000   -77396.2991  1126761    1.30%
+   8839  4796   -78144.5642   242   -78416.0000   -77396.6799  1142256    1.30%
+   8948  4947        cutoff         -78416.0000   -77396.6799  1175693    1.30%
+   9048  4999   -78341.7425   277   -78416.0000   -77406.2450  1191582    1.29%
+Elapsed time = 45.30 sec. (56289.23 ticks, tree = 72.22 MB, solutions = 29)
+   9176  5090   -78039.1258   373   -78416.0000   -77409.6977  1213474    1.28%
+   9243  5139   -77894.8017   326   -78416.0000   -77417.4441  1231059    1.27%
+   9342  5214   -78213.6783   252   -78416.0000   -77419.0499  1259055    1.27%
+   9471  5300   -78312.8182   333   -78416.0000   -77420.7718  1286541    1.27%
+   9574  5368   -77875.0721   304   -78416.0000   -77423.0833  1310416    1.27%
+   9691  5407   -78296.8797   244   -78416.0000   -77426.1482  1323059    1.26%
+   9827  5554   -78127.5450   118   -78416.0000   -77433.7265  1365638    1.25%
+   9998  5628   -78011.8407   271   -78416.0000   -77436.9662  1393623    1.25%
+* 10043+ 5596                       -78404.0000   -77436.9662             1.23%
+  10090  5608   -77597.0851   286   -78404.0000   -77437.4758  1403273    1.23%
+* 10214+ 5690                       -78396.0000   -77442.1940             1.22%
+  10240  5674   -78022.6721   285   -78396.0000   -77442.1940  1423477    1.22%
+Elapsed time = 52.96 sec. (65910.77 ticks, tree = 82.08 MB, solutions = 31)
+  10331  5755   -78303.9446   324   -78396.0000   -77443.7244  1444704    1.21%
+  10419  5757   -77952.7165   329   -78396.0000   -77445.0929  1449561    1.21%
+  10527  5846   -78352.1837   415   -78396.0000   -77445.0929  1463795    1.21%
+  10726  5904   -77820.3311   410   -78396.0000   -77450.1940  1500731    1.21%
+  10861  5949   -78185.7781   330   -78396.0000   -77455.2799  1515097    1.20%
+  10956  6126   -78259.2341   273   -78396.0000   -77458.1940  1559878    1.20%
+  11002  6163   -78294.6917   190   -78396.0000   -77459.9771  1571039    1.19%
+  11124  6172   -78304.9618   335   -78396.0000   -77464.1098  1580849    1.19%
+  11216  6183   -77732.3609   363   -78396.0000   -77466.3835  1587613    1.19%
+  11370  6293        cutoff         -78396.0000   -77468.7410  1621831    1.18%
+Elapsed time = 60.41 sec. (75587.35 ticks, tree = 88.31 MB, solutions = 31)
+  11507  6458   -78149.4430   418   -78396.0000   -77476.3820  1675373    1.17%
+  11592  6458   -78354.2969   354   -78396.0000   -77477.6461  1670013    1.17%
+  11631  6529   -78106.3010   302   -78396.0000   -77481.4861  1710825    1.17%
+  11705  6549   -78338.7717   325   -78396.0000   -77485.2401  1727175    1.16%
+  11832  6550   -77763.9979   349   -78396.0000   -77485.9194  1735209    1.16%
+  11961  6693   -78319.3151   382   -78396.0000   -77485.9194  1772953    1.16%
+  12102  6758   -78154.5302   285   -78396.0000   -77488.3521  1792500    1.16%
+  12199  6811   -77996.3621   301   -78396.0000   -77489.8734  1824042    1.16%
+  12300  6786        cutoff         -78396.0000   -77493.8534  1815658    1.15%
+  12380  6934   -78328.0000    51   -78396.0000   -77498.5434  1861287    1.14%
+Elapsed time = 67.75 sec. (85236.99 ticks, tree = 96.28 MB, solutions = 31)
+  12596  7023   -78146.8333   120   -78396.0000   -77500.0000  1890748    1.14%
+  12698  7163        cutoff         -78396.0000   -77500.0000  1918082    1.14%
+  12891  7249   -78146.6383   333   -78396.0000   -77502.0293  1930221    1.14%
+  12999  7314   -78309.9354   352   -78396.0000   -77502.3011  1939991    1.14%
+  13204  7409   -78006.8725   358   -78396.0000   -77503.8421  1959567    1.14%
+  13342  7474   -78352.4893   268   -78396.0000   -77505.0545  1987873    1.14%
+  13425  7485        cutoff         -78396.0000   -77510.8590  2001257    1.13%
+  13559  7689   -77903.5559   268   -78396.0000   -77511.1111  2049296    1.13%
+  13675  7729   -78204.8293   130   -78396.0000   -77517.7290  2062968    1.12%
+  14144  7941   -78322.5209   287   -78396.0000   -77526.0564  2139292    1.11%
+Elapsed time = 77.28 sec. (97743.10 ticks, tree = 105.79 MB, solutions = 31)
+  14711  8289   -77940.8975   378   -78396.0000   -77536.8824  2253032    1.10%
+  15233  8546   -78173.4419   220   -78396.0000   -77543.5516  2337148    1.09%
+  15989  8988   -78118.5362   347   -78396.0000   -77552.4511  2432273    1.08%
+  16593  9463   -78265.5914   221   -78396.0000   -77557.2896  2532723    1.07%
+  17113  9689   -78237.7642   237   -78396.0000   -77563.7071  2587957    1.06%
+  17860 10103   -78368.7956   328   -78396.0000   -77567.6055  2671978    1.06%
+  18782 10473   -78285.8754   166   -78396.0000   -77571.3507  2748850    1.05%
+  19413 11241   -77949.5050   299   -78396.0000   -77576.2258  2854182    1.05%
+  19957 11470   -78196.9770   285   -78396.0000   -77580.2600  2922385    1.04%
+  20520 11900   -77746.6667   280   -78396.0000   -77586.5031  3039859    1.03%
+Elapsed time = 106.95 sec. (136011.26 ticks, tree = 177.66 MB, solutions = 31)
+  21126 12177   -78353.0078   248   -78396.0000   -77590.7901  3117485    1.03%
+* 21625+12258                       -78344.0000   -77595.7946             0.96%
+  21734 12533   -78178.3681   119   -78344.0000   -77597.2715  3211943    0.95%
+  22358 11842   -78008.1822   308   -78344.0000   -77602.5581  3308146    0.95%
+  22872 12081   -78308.4889   406   -78344.0000   -77610.4759  3406302    0.94%
+  23361 12360   -78324.0547   188   -78344.0000   -77618.8145  3473146    0.93%
+  23797 12602   -78175.3889   249   -78344.0000   -77630.3356  3568733    0.91%
+  24131 12758        cutoff         -78344.0000   -77633.0641  3606703    0.91%
+
+Performing restart 2
+
+Repeating presolve.
+Tried aggregator 3 times.
+MIP Presolve eliminated 85 rows and 67 columns.
+MIP Presolve modified 29 coefficients.
+Aggregator did 21 substitutions.
+Reduced MIP has 2076 rows, 1886 columns, and 13056 nonzeros.
+Reduced MIP has 1774 binaries, 112 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (18.06 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 2076 rows, 1886 columns, and 13056 nonzeros.
+Reduced MIP has 1774 binaries, 112 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (9.28 ticks)
+Represolve time = 0.10 sec. (95.29 ticks)
+  24150     0   -77064.9789   300   -78344.0000      Cuts: 29  3669135    0.90%
+  24150     0   -77064.9789   296   -78344.0000      Cuts: 17  3669264    0.90%
+  24150     0   -77064.9789   284   -78344.0000      Cuts: 14  3669337    0.90%
+  24150     0   -77064.9789   322   -78344.0000      Cuts: 12  3669519    0.90%
+  24150     0   -77064.9789   241   -78344.0000       Cuts: 4  3669846    0.90%
+  24150     0   -77065.2057   306   -78344.0000      Cuts: 37  3670136    0.90%
+  24150     0   -77065.4219   249   -78344.0000       Cuts: 6  3670255    0.90%
+  24150     0   -77065.5069   296   -78344.0000      Cuts: 62  3670441    0.90%
+  24150     0   -77065.5212   278   -78344.0000      Cuts: 18  3670479    0.90%
+  24150     0   -77065.6360   306   -78344.0000      Cuts: 59  3670638    0.90%
+  24150     0   -77065.6360   269   -78344.0000       Cuts: 5  3670650    0.90%
+  24150     0   -77065.6360   257   -78344.0000      Cuts: 12  3670717    0.90%
+  24150     0   -77065.6360   291   -78344.0000      Cuts: 12  3670802    0.90%
+  24150     0   -77065.6360   283   -78344.0000   MIRcuts: 13  3670862    0.90%
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 19 rows and 32 columns.
+Aggregator did 1 substitutions.
+Reduced MIP has 2056 rows, 1853 columns, and 12929 nonzeros.
+Reduced MIP has 1741 binaries, 112 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (20.01 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 18 rows and 2 columns.
+MIP Presolve modified 16 coefficients.
+Aggregator did 6 substitutions.
+Reduced MIP has 2028 rows, 1845 columns, and 12851 nonzeros.
+Reduced MIP has 1733 binaries, 112 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (11.23 ticks)
+Represolve time = 0.09 sec. (117.66 ticks)
+  24150     0   -77065.6360   357   -78344.0000      Cuts: 22  3675574    0.90%
+  24150     0   -77065.9538   265   -78344.0000      Cuts: 56  3676688    0.90%
+  24150     0   -77066.0248   261   -78344.0000      Cuts: 39  3677114    0.90%
+  24150     0   -77066.0782   305   -78344.0000      Cuts: 50  3677518    0.90%
+  24150     0   -77066.9055   307   -78344.0000       Cuts: 9  3678187    0.90%
+  24150     0   -77070.3917   388   -78344.0000      Cuts: 21  3678817    0.90%
+  24150     0   -77070.6304   344   -78344.0000      Cuts: 28  3679309    0.90%
+  24150     0   -77070.6304   401   -78344.0000      Cuts: 44  3679508    0.90%
+  24150     0   -77070.9259   364   -78344.0000       Cuts: 8  3679647    0.90%
+  24150     0   -77070.9259   372   -78344.0000      Cuts: 47  3679743    0.90%
+  24150     2   -77070.9259   362   -78344.0000   -77636.7780  3679743    0.90%
+  24356   130   -77556.2779   258   -78344.0000   -77636.7780  3728334    0.90%
+  24685   294   -77469.5245   241   -78344.0000   -77636.7780  3790617    0.90%
+Elapsed time = 139.20 sec. (179048.62 ticks, tree = 0.86 MB, solutions = 32)
+  25147   556   -77934.8036   198   -78344.0000   -77636.7780  3848136    0.90%
+  25958  1004   -78064.0938   236   -78344.0000   -77636.7780  3931023    0.90%
+  26789  1495   -77750.0833   247   -78344.0000   -77636.7780  4009342    0.90%
+  27562  1976   -77912.0000   193   -78344.0000   -77636.7780  4113741    0.90%
+  28454  2458   -78260.8000   195   -78344.0000   -77636.7780  4202020    0.90%
+  29229  2904   -78012.0000   182   -78344.0000   -77636.7780  4301265    0.90%
+  29884  3262   -78031.1691   333   -78344.0000   -77643.4078  4395288    0.89%
+  30711  3615        cutoff         -78344.0000   -77665.5000  4491709    0.87%
+  31460  4019   -78004.0287   215   -78344.0000   -77685.3766  4591380    0.84%
+  32270  4360   -77976.0000   120   -78344.0000   -77704.7263  4659656    0.82%
+Elapsed time = 167.44 sec. (217228.70 ticks, tree = 64.49 MB, solutions = 32)
+  33318  5038        cutoff         -78344.0000   -77715.6284  4743452    0.80%
+  34064  5312   -77768.5948   345   -78344.0000   -77737.7377  4843553    0.77%
+  34691  5620   -77833.9244   366   -78344.0000   -77755.4793  4935260    0.75%
+  35492  6021   -78097.0302   121   -78344.0000   -77768.8192  5049660    0.73%
+  36307  6410   -78232.0000    38   -78344.0000   -77781.4545  5144730    0.72%
+  37396  6901   -77817.8182   181   -78344.0000   -77790.3489  5233796    0.71%
+  38925  7829   -78075.7073   135   -78344.0000   -77797.5484  5346995    0.70%
+  40637  9095   -78296.0000    64   -78344.0000   -77798.2205  5434459    0.70%
+  42371 10231   -78005.6296    90   -78344.0000   -77800.1533  5522184    0.69%
+  44391 11476   -78023.3758   245   -78344.0000   -77801.0731  5614220    0.69%
+Elapsed time = 195.74 sec. (255414.35 ticks, tree = 193.73 MB, solutions = 32)
+  46680 13454   -78216.0000    90   -78344.0000   -77802.4186  5755922    0.69%
+  48687 14837   -78302.6667    27   -78344.0000   -77804.7677  5851022    0.69%
+* 49458+15305                       -78320.0000   -77805.8333             0.66%
+  49696 14804   -78141.2756   217   -78320.0000   -77806.9726  5939365    0.66%
+  50708 15187   -78200.0000   102   -78320.0000   -77808.0123  5982693    0.65%
+  51928 15955   -78256.0000    54   -78320.0000   -77809.3333  6036418    0.65%
+* 52320 16066      integral     0   -78268.0000   -77809.3333  6042718    0.59%
+  53443 14895   -78229.0355    88   -78268.0000   -77809.3333  6123080    0.59%
+  55164 15911   -78154.1538    78   -78268.0000   -77809.3333  6218995    0.59%
+  57063 17130   -78016.0000    64   -78268.0000   -77809.3333  6320696    0.59%
+* 58459+18509                       -78248.0000   -77809.6774             0.56%
+* 58468+18399                       -78208.0000   -77809.6774             0.51%
+  58811 14514   -78016.0000   158   -78208.0000   -77809.8199  6439631    0.51%
+* 59551+14868                       -78188.0000   -77810.4622             0.48%
+  59668 14987   -77815.9024   155   -78188.0000   -77810.4622  6494673    0.48%
+Elapsed time = 224.61 sec. (293602.62 ticks, tree = 263.56 MB, solutions = 38)
+
+GUB cover cuts applied:  40
+Clique cuts applied:  14
+Cover cuts applied:  236
+Implied bound cuts applied:  7
+Flow cuts applied:  16
+Mixed integer rounding cuts applied:  68
+Zero-half cuts applied:  54
+Lift and project cuts applied:  5
+Gomory fractional cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =    1.89 sec. (1942.90 ticks)
+Parallel b&c, 4 threads:
+  Real time             =  222.72 sec. (291661.58 ticks)
+  Sync time (average)   =    6.86 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  224.62 sec. (293604.48 ticks)
+[ETAPA 2] integer optimal, tolerance | Q encontrado: -78,188.00
+
+SOLVER
+  Etapa 1_cobertura: integer optimal solution, brecha=0.00e+00, medido=0.97 s, CPLEX=0.97 s, objetivo=93.000000
+  Etapa 2_calidad: integer optimal, tolerance, brecha=4.83e-03, medido=224.62 s, CPLEX=224.62 s, objetivo=-78,188.000000
+  Calidad dentro de tolerancia; no se declara óptimo exacto.
+  Verificación independiente: correcta (restricciones duras y Q recalculados).
+
+COBERTURA
+  Reservas cubiertas: 93 / 94
+  Reservas sin cubrir: 1
+  Alumnos atendidos: 229
+  Alumnos no atendidos: 4
+
+RESERVAS SIN CUBRIR
+  34: 4 alumnos, día 5, ruta OW -> AOW
+
+ASIGNACIONES
+  01: días 1-1, BD, 4 alumnos: S6(4); pago/alumno=800.00
+  02: días 1-1, BD, 2 alumnos: SS4(2); pago/alumno=800.00
+  03: días 1-1, BD, 4 alumnos: S2(4); pago/alumno=800.00
+  04: días 1-3, OW, 2 alumnos: SS1(2); pago/alumno=2,000.00
+  05: días 1-3, OW, 3 alumnos: SS5(3); pago/alumno=2,000.00
+  96: días 1-2, AOW, 2 alumnos: I4(2); pago/alumno=2,200.00
+  06: días 2-2, BD, 3 alumnos: SS6(3); pago/alumno=800.00
+  07: días 2-2, BD, 3 alumnos: S1(3); pago/alumno=800.00
+  08: días 2-2, BD, 2 alumnos: I1(2); pago/alumno=800.00
+  09: días 2-4, OW, 1 alumnos: S3(1); pago/alumno=2,000.00
+  10: días 2-4, OW, 3 alumnos: S3(3); pago/alumno=2,000.00
+  11: días 2-4, OW, 4 alumnos: S2(4); pago/alumno=2,000.00
+  12: días 3-3, BD, 3 alumnos: SS3(3); pago/alumno=800.00
+  13: días 3-3, BD, 3 alumnos: SS7(3); pago/alumno=800.00
+  14: días 3-3, BD, 3 alumnos: S5(3); pago/alumno=800.00
+  15: días 3-3, BD, 2 alumnos: I2(2); pago/alumno=800.00
+  97: días 3-5, OW, 2 alumnos: I1(2); pago/alumno=2,000.00
+  16: días 3-5, OW, 1 alumnos: S6(1); pago/alumno=2,000.00
+  17: días 3-5, OW, 3 alumnos: S6(3); pago/alumno=2,000.00
+  18: días 3-4, AOW, 2 alumnos: I3(2); pago/alumno=2,200.00
+  19: días 4-4, BD, 2 alumnos: S1(2); pago/alumno=800.00
+  20: días 4-6, OW, 2 alumnos: S4(2); pago/alumno=2,000.00
+  21: días 4-6, OW, 2 alumnos: S4(2); pago/alumno=2,000.00
+  22: días 4-6, OW, 2 alumnos: I4(2); pago/alumno=2,000.00
+  23: días 4-5, AOW, 1 alumnos: SS7(1); pago/alumno=2,200.00
+  24: días 4-8, OW -> AOW, 2 alumnos: I2(2); pago/alumno=4,480.00
+  25: días 5-5, BD, 2 alumnos: S2(2); pago/alumno=800.00
+  26: días 5-5, BD, 2 alumnos: S2(2); pago/alumno=800.00
+  27: días 5-5, BD, 3 alumnos: SS6(3); pago/alumno=800.00
+  28: días 5-7, OW, 1 alumnos: S1(1); pago/alumno=2,000.00
+  29: días 5-7, OW, 4 alumnos: S5(4); pago/alumno=2,000.00
+  30: días 5-7, OW, 3 alumnos: SS4(3); pago/alumno=2,000.00
+  31: días 5-7, OW, 3 alumnos: SS5(3); pago/alumno=2,000.00
+  32: días 5-7, OW, 3 alumnos: S1(3); pago/alumno=2,000.00
+  33: días 5-6, AOW, 1 alumnos: SS3(1); pago/alumno=2,200.00
+  35: días 6-6, BD, 4 alumnos: S3(3), I3(1); pago/alumno=800.00
+  36: días 6-6, BD, 1 alumnos: I3(1); pago/alumno=800.00
+  37: días 6-8, OW, 3 alumnos: SS1(3); pago/alumno=2,000.00
+  38: días 6-8, OW, 3 alumnos: SS6(3); pago/alumno=2,000.00
+  39: días 7-7, BD, 2 alumnos: SS3(2); pago/alumno=800.00
+  40: días 7-7, BD, 2 alumnos: S4(2); pago/alumno=800.00
+  41: días 7-7, BD, 2 alumnos: SS2(2); pago/alumno=800.00
+  42: días 7-7, BD, 2 alumnos: S4(2); pago/alumno=800.00
+  43: días 7-7, BD, 5 alumnos: SS2(1), SS3(1), SS7(3); pago/alumno=800.00
+  44: días 7-9, OW, 2 alumnos: S6(2); pago/alumno=2,000.00
+  45: días 7-9, OW, 2 alumnos: S2(2); pago/alumno=2,000.00
+  46: días 7-9, OW, 2 alumnos: S2(2); pago/alumno=2,000.00
+  47: días 7-9, OW, 2 alumnos: S6(2); pago/alumno=2,000.00
+  48: días 7-8, AOW, 2 alumnos: S3(2); pago/alumno=2,200.00
+  49: días 7-8, AOW, 2 alumnos: I1(2); pago/alumno=2,200.00
+  50: días 7-8, AOW, 2 alumnos: S3(2); pago/alumno=2,200.00
+  51: días 7-10, BD -> OW, 2 alumnos: I3(2); pago/alumno=3,100.00
+  52: días 8-8, BD, 2 alumnos: SS5(2); pago/alumno=800.00
+  53: días 8-8, BD, 2 alumnos: SS2(2); pago/alumno=800.00
+  54: días 8-8, BD, 1 alumnos: SS2(1); pago/alumno=800.00
+  55: días 8-10, OW, 2 alumnos: I4(2); pago/alumno=2,000.00
+  56: días 8-10, OW, 3 alumnos: SS3(3); pago/alumno=2,000.00
+  57: días 8-10, OW, 3 alumnos: S5(3); pago/alumno=2,000.00
+  58: días 8-10, OW, 3 alumnos: SS7(3); pago/alumno=2,000.00
+  59: días 9-9, BD, 3 alumnos: SS6(3); pago/alumno=800.00
+  60: días 9-11, OW, 4 alumnos: S4(4); pago/alumno=2,000.00
+  61: días 9-11, OW, 4 alumnos: S1(4); pago/alumno=2,000.00
+  62: días 9-10, AOW, 2 alumnos: I1(2); pago/alumno=2,200.00
+  63: días 9-12, BD -> OW, 3 alumnos: SS2(3); pago/alumno=3,100.00
+  64: días 10-10, BD, 3 alumnos: S2(3); pago/alumno=800.00
+  65: días 10-12, OW, 3 alumnos: S3(3); pago/alumno=2,000.00
+  66: días 10-12, OW, 2 alumnos: I2(2); pago/alumno=2,000.00
+  67: días 11-13, OW, 3 alumnos: SS5(3); pago/alumno=2,000.00
+  68: días 11-13, OW, 3 alumnos: SS6(3); pago/alumno=2,000.00
+  69: días 11-13, OW, 3 alumnos: SS4(3); pago/alumno=2,000.00
+  70: días 11-14, BD -> OW, 3 alumnos: SS1(3); pago/alumno=3,100.00
+  71: días 12-12, BD, 1 alumnos: S5(1); pago/alumno=800.00
+  72: días 12-12, BD, 3 alumnos: S5(3); pago/alumno=800.00
+  73: días 12-14, OW, 3 alumnos: SS7(3); pago/alumno=2,000.00
+  74: días 12-14, OW, 2 alumnos: I1(2); pago/alumno=2,000.00
+  75: días 12-14, OW, 4 alumnos: S6(4); pago/alumno=2,000.00
+  76: días 12-13, AOW, 2 alumnos: I3(2); pago/alumno=2,200.00
+  77: días 12-13, AOW, 2 alumnos: S4(2); pago/alumno=2,200.00
+  78: días 13-13, BD, 2 alumnos: I4(2); pago/alumno=800.00
+  79: días 13-13, BD, 1 alumnos: S2(1); pago/alumno=800.00
+  80: días 13-13, BD, 1 alumnos: S2(1); pago/alumno=800.00
+  81: días 13-13, BD, 3 alumnos: S3(3); pago/alumno=800.00
+  82: días 13-13, BD, 1 alumnos: S2(1); pago/alumno=800.00
+  83: días 13-15, OW, 2 alumnos: S5(2); pago/alumno=2,000.00
+  84: días 13-15, OW, 2 alumnos: I2(2); pago/alumno=2,000.00
+  85: días 13-15, OW, 2 alumnos: S5(2); pago/alumno=2,000.00
+  86: días 13-15, OW, 4 alumnos: S1(4); pago/alumno=2,000.00
+  87: días 14-14, BD, 2 alumnos: I3(2); pago/alumno=800.00
+  88: días 14-14, BD, 4 alumnos: S4(4); pago/alumno=800.00
+  89: días 14-16, OW, 3 alumnos: SS3(3); pago/alumno=2,000.00
+  90: días 14-16, OW, 3 alumnos: SS2(3); pago/alumno=2,000.00
+  91: días 14-16, OW, 3 alumnos: SS4(3); pago/alumno=2,000.00
+  92: días 14-15, AOW, 2 alumnos: I4(2); pago/alumno=2,200.00
+
+SESIONES DE ENSEÑANZA REALES
+  H001: días 1-1, BD; reservas 01, 02, 03 [COMPARTIDA]; 10 alumnos; S2(4 alumnos; 03), S6(4 alumnos; 01), SS4(2 alumnos; 02)
+  H002: días 1-3, OW; reservas 04, 05 [COMPARTIDA]; 5 alumnos; SS1(2 alumnos; 04), SS5(3 alumnos; 05)
+  H003: días 1-2, AOW; reservas 96; 2 alumnos; I4(2 alumnos; 96)
+  H004: días 2-2, BD; reservas 06, 07, 08 [COMPARTIDA]; 8 alumnos; S1(3 alumnos; 07), SS6(3 alumnos; 06), I1(2 alumnos; 08)
+  H005: días 2-4, OW; reservas 09, 10, 11 [COMPARTIDA]; 8 alumnos; S2(4 alumnos; 11), S3(4 alumnos; 09, 10)
+  H006: días 3-3, BD; reservas 12, 13, 14, 15 [COMPARTIDA]; 11 alumnos; S5(3 alumnos; 14), SS3(3 alumnos; 12), SS7(3 alumnos; 13), I2(2 alumnos; 15)
+  H007: días 3-5, OW; reservas 97, 16, 17 [COMPARTIDA]; 6 alumnos; S6(4 alumnos; 16, 17), I1(2 alumnos; 97)
+  H008: días 3-4, AOW; reservas 18; 2 alumnos; I3(2 alumnos; 18)
+  H009: días 4-4, BD; reservas 19; 2 alumnos; S1(2 alumnos; 19)
+  H010: días 4-6, OW; reservas 20, 21, 22 [COMPARTIDA]; 6 alumnos; S4(4 alumnos; 20, 21), I4(2 alumnos; 22)
+  H011: días 4-5, AOW; reservas 23; 1 alumnos; SS7(1 alumnos; 23)
+  H012: días 4-8, OW -> AOW; reservas 24; 2 alumnos; I2(2 alumnos; 24)
+  H013: días 5-5, BD; reservas 25, 26, 27 [COMPARTIDA]; 7 alumnos; S2(4 alumnos; 25, 26), SS6(3 alumnos; 27)
+  H014: días 5-7, OW; reservas 28, 29, 30, 31, 32 [COMPARTIDA]; 14 alumnos; S1(4 alumnos; 28, 32), S5(4 alumnos; 29), SS4(3 alumnos; 30), SS5(3 alumnos; 31)
+  H015: días 5-6, AOW; reservas 33; 1 alumnos; SS3(1 alumnos; 33)
+  H017: días 6-6, BD; reservas 35, 36 [COMPARTIDA]; 5 alumnos; S3(3 alumnos; 35), I3(2 alumnos; 35, 36)
+  H018: días 6-8, OW; reservas 37, 38 [COMPARTIDA]; 6 alumnos; SS1(3 alumnos; 37), SS6(3 alumnos; 38)
+  H019: días 7-7, BD; reservas 39, 40, 41, 42, 43 [COMPARTIDA]; 13 alumnos; S4(4 alumnos; 40, 42), SS2(3 alumnos; 41, 43), SS3(3 alumnos; 39, 43), SS7(3 alumnos; 43)
+  H020: días 7-9, OW; reservas 44, 45, 46, 47 [COMPARTIDA]; 8 alumnos; S2(4 alumnos; 45, 46), S6(4 alumnos; 44, 47)
+  H021: días 7-8, AOW; reservas 48, 49, 50 [COMPARTIDA]; 6 alumnos; S3(4 alumnos; 48, 50), I1(2 alumnos; 49)
+  H022: días 7-10, BD -> OW; reservas 51; 2 alumnos; I3(2 alumnos; 51)
+  H023: días 8-8, BD; reservas 52, 53, 54 [COMPARTIDA]; 5 alumnos; SS2(3 alumnos; 53, 54), SS5(2 alumnos; 52)
+  H024: días 8-10, OW; reservas 55, 56, 57, 58 [COMPARTIDA]; 11 alumnos; S5(3 alumnos; 57), SS3(3 alumnos; 56), SS7(3 alumnos; 58), I4(2 alumnos; 55)
+  H025: días 9-9, BD; reservas 59; 3 alumnos; SS6(3 alumnos; 59)
+  H026: días 9-11, OW; reservas 60, 61 [COMPARTIDA]; 8 alumnos; S1(4 alumnos; 61), S4(4 alumnos; 60)
+  H027: días 9-10, AOW; reservas 62; 2 alumnos; I1(2 alumnos; 62)
+  H028: días 9-12, BD -> OW; reservas 63; 3 alumnos; SS2(3 alumnos; 63)
+  H029: días 10-10, BD; reservas 64; 3 alumnos; S2(3 alumnos; 64)
+  H030: días 10-12, OW; reservas 65, 66 [COMPARTIDA]; 5 alumnos; S3(3 alumnos; 65), I2(2 alumnos; 66)
+  H031: días 11-13, OW; reservas 67, 68, 69 [COMPARTIDA]; 9 alumnos; SS4(3 alumnos; 69), SS5(3 alumnos; 67), SS6(3 alumnos; 68)
+  H032: días 11-14, BD -> OW; reservas 70; 3 alumnos; SS1(3 alumnos; 70)
+  H033: días 12-12, BD; reservas 71, 72 [COMPARTIDA]; 4 alumnos; S5(4 alumnos; 71, 72)
+  H034: días 12-14, OW; reservas 73, 74, 75 [COMPARTIDA]; 9 alumnos; S6(4 alumnos; 75), SS7(3 alumnos; 73), I1(2 alumnos; 74)
+  H035: días 12-13, AOW; reservas 76, 77 [COMPARTIDA]; 4 alumnos; S4(2 alumnos; 77), I3(2 alumnos; 76)
+  H036: días 13-13, BD; reservas 78, 79, 80, 81, 82 [COMPARTIDA]; 8 alumnos; S2(3 alumnos; 79, 80, 82), S3(3 alumnos; 81), I4(2 alumnos; 78)
+  H037: días 13-15, OW; reservas 83, 84, 85, 86 [COMPARTIDA]; 10 alumnos; S1(4 alumnos; 86), S5(4 alumnos; 83, 85), I2(2 alumnos; 84)
+  H038: días 14-14, BD; reservas 87, 88 [COMPARTIDA]; 6 alumnos; S4(4 alumnos; 88), I3(2 alumnos; 87)
+  H039: días 14-16, OW; reservas 89, 90, 91 [COMPARTIDA]; 9 alumnos; SS2(3 alumnos; 90), SS3(3 alumnos; 89), SS4(3 alumnos; 91)
+  H040: días 14-15, AOW; reservas 92; 2 alumnos; I4(2 alumnos; 92)
+Sesiones activas: 39 | Sesiones con varias reservas: 26 | Jornadas efectivas: 174 | Jornadas ahorradas por compartir: 32
+
+INGRESOS Y TRABAJO (nuevas reservas)
+    S1 (    Senior): ingreso= 28,000.00, jornadas efectivas=11, días trabajados esta quincena=[1, 2, 4, 5, 6, 7, 9, 10, 11, 13, 14]
+    S2 (    Senior): ingreso= 27,200.00, jornadas efectivas=10, días trabajados esta quincena=[1, 2, 3, 4, 5, 7, 8, 9, 10, 13]
+    S3 (    Senior): ingreso= 27,600.00, jornadas efectivas=10, días trabajados esta quincena=[1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 13]
+    S4 (    Senior): ingreso= 26,800.00, jornadas efectivas=10, días trabajados esta quincena=[1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14]
+    S5 (    Senior): ingreso= 27,600.00, jornadas efectivas=11, días trabajados esta quincena=[1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14]
+    S6 (    Senior): ingreso= 27,200.00, jornadas efectivas=10, días trabajados esta quincena=[1, 3, 4, 5, 7, 8, 9, 12, 13, 14]
+   SS1 (SemiSenior): ingreso= 19,300.00, jornadas efectivas=10, días trabajados esta quincena=[1, 2, 3, 6, 7, 8, 11, 12, 13, 14]
+   SS2 (SemiSenior): ingreso= 20,100.00, jornadas efectivas=9, días trabajados esta quincena=[7, 8, 9, 10, 11, 12, 14]
+   SS3 (SemiSenior): ingreso= 19,000.00, jornadas efectivas=10, días trabajados esta quincena=[3, 5, 6, 7, 8, 9, 10, 14]
+   SS4 (SemiSenior): ingreso= 19,600.00, jornadas efectivas=10, días trabajados esta quincena=[1, 5, 6, 7, 11, 12, 13, 14]
+   SS5 (SemiSenior): ingreso= 19,600.00, jornadas efectivas=10, días trabajados esta quincena=[1, 2, 3, 5, 6, 7, 8, 11, 12, 13]
+   SS6 (SemiSenior): ingreso= 19,200.00, jornadas efectivas=9, días trabajados esta quincena=[1, 2, 5, 6, 7, 8, 9, 11, 12, 13]
+   SS7 (SemiSenior): ingreso= 19,000.00, jornadas efectivas=10, días trabajados esta quincena=[3, 4, 5, 7, 8, 9, 10, 12, 13, 14]
+    I1 (   Initial): ingreso= 18,400.00, jornadas efectivas=11, días trabajados esta quincena=[2, 3, 4, 5, 7, 8, 9, 10, 12, 13, 14]
+    I2 (   Initial): ingreso= 18,560.00, jornadas efectivas=12, días trabajados esta quincena=[1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14]
+    I3 (   Initial): ingreso= 18,200.00, jornadas efectivas=10, días trabajados esta quincena=[1, 3, 4, 6, 7, 8, 9, 10, 12, 13, 14]
+    I4 (   Initial): ingreso= 18,400.00, jornadas efectivas=11, días trabajados esta quincena=[1, 2, 4, 5, 6, 8, 9, 10, 13, 14]
+
+DÍAS LIBRES POR INSTRUCTOR (días 1 a 14 de la quincena)
+Días libres resultantes del plan; los bloqueos se muestran por separado.
+  S1 (Senior): días libres: 3, 8, 12
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  S2 (Senior): días libres: 6, 11, 12, 14
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  S3 (Senior): días libres: 5, 9, 14
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  S4 (Senior): días libres: 3, 8
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  S5 (Senior): días libres: 4, 11
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  S6 (Senior): días libres: 2, 6, 10, 11
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS1 (SemiSenior): días libres: 4, 5, 9, 10
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS2 (SemiSenior): días libres: 1, 2, 3, 4, 5, 6, 13
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS3 (SemiSenior): días libres: 1, 2, 4, 11, 12, 13
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS4 (SemiSenior): días libres: 2, 3, 4, 8, 9, 10
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS5 (SemiSenior): días libres: 4, 9, 10, 14
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS6 (SemiSenior): días libres: 3, 4, 10, 14
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  SS7 (SemiSenior): días libres: 1, 2, 6, 11
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  I1 (Initial): días libres: 1, 6, 11
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  I2 (Initial): días libres: 2, 9
+    Descansos obligatorios incluidos: 9
+    Otras indisponibilidades: ninguno
+  I3 (Initial): días libres: 2, 5, 11
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+  I4 (Initial): días libres: 3, 7, 11, 12
+    Descansos obligatorios incluidos: ninguno
+    Otras indisponibilidades: ninguno
+
+INGRESOS ACUMULADOS ENTRE QUINCENAS
+  S1: anterior=16,800.00; nuevo=28,000.00; acumulado siguiente=44,800.00
+  S2: anterior=17,920.00; nuevo=27,200.00; acumulado siguiente=45,120.00
+  S3: anterior=17,600.00; nuevo=27,600.00; acumulado siguiente=45,200.00
+  S4: anterior=18,400.00; nuevo=26,800.00; acumulado siguiente=45,200.00
+  S5: anterior=17,600.00; nuevo=27,600.00; acumulado siguiente=45,200.00
+  S6: anterior=17,800.00; nuevo=27,200.00; acumulado siguiente=45,000.00
+  SS1: anterior=16,000.00; nuevo=19,300.00; acumulado siguiente=35,300.00
+  SS2: anterior=15,200.00; nuevo=20,100.00; acumulado siguiente=35,300.00
+  SS3: anterior=15,840.00; nuevo=19,000.00; acumulado siguiente=34,840.00
+  SS4: anterior=15,600.00; nuevo=19,600.00; acumulado siguiente=35,200.00
+  SS5: anterior=15,300.00; nuevo=19,600.00; acumulado siguiente=34,900.00
+  SS6: anterior=15,400.00; nuevo=19,200.00; acumulado siguiente=34,600.00
+  SS7: anterior=15,800.00; nuevo=19,000.00; acumulado siguiente=34,800.00
+  I1: anterior=15,280.00; nuevo=18,400.00; acumulado siguiente=33,680.00
+  I2: anterior=15,200.00; nuevo=18,560.00; acumulado siguiente=33,760.00
+  I3: anterior=15,200.00; nuevo=18,200.00; acumulado siguiente=33,400.00
+  I4: anterior=15,160.00; nuevo=18,400.00; acumulado siguiente=33,560.00
+Mínimo acumulado: 33,400.00; mínimo de ingresos nuevos: 18,200.00
+
+INGRESOS NUEVOS POR CATEGORÍA
+  Senior: mínimo=26,800.00, máximo=28,000.00, promedio=27,400.00, con reservas nuevas=6 / 6
+  SemiSenior: mínimo=19,000.00, máximo=20,100.00, promedio=19,400.00, con reservas nuevas=7 / 7
+  Initial: mínimo=18,200.00, máximo=18,560.00, promedio=18,390.00, con reservas nuevas=4 / 4
+
+JERARQUÍA FLEXIBLE SEMISENIOR / INITIAL: SOLO INGRESOS
+  Mínimo de jornadas trabajadas en la quincena SemiSenior: 7
+  Máximo de jornadas trabajadas en la quincena Initial: 12
+  Diferencia positiva de jornadas Initial (s_D, sin penalización): 5
+  Mínimo ingreso SemiSenior: 19,000.00
+  Máximo ingreso Initial: 18,560.00
+  Exceso de ingreso Initial (s_R): 0.00
+  Un Initial puede trabajar más días que un SemiSenior; no se penaliza esa diferencia.
+  La preferencia de ingresos es flexible, no una garantía de orden salarial.
+  Nota: la comparación de días incluye trabajo nuevo y heredado SOLO días 1-14.
+        Los ingresos se reconocen al aceptar reservas nuevas; T incluye días futuros.
+
+FUNCIÓN DE CALIDAD (v7)
+  E   (mínimo acumulado)           =      33,400.00; mejora=18,240.00
+  V   (dispersión acumulada)       =       1,460.00; cambio=-1,060.00
+  Q usa la mejora del mínimo y el cambio de dispersión respecto del historial.
+  P   (participación)              =       2,360.00
+  M   (días-sesión de mentoría)     =          27.00   +alpha*M =     5,400.00
+  U   (días de mentoría faltantes)  =           0.00   -mu*U    =        -0.00
+  F   (fragmentación ponderada)    =         0.6500   -beta*F  =        -0.00
+  Def (déficit de ingreso)            =           0.00   -eta*Def =        -0.00
+  T   (jornadas efectivas)          =         174.00   -kappa*T =  -104,400.00
+  s_R (exceso ingreso Initial)      =           0.00   -lambda_ingresos*s_R =        -0.00
+  Q                                =     -78,188.00
+  Z = 2*N + Q/B                    =     185.952080   (N=93, B=1,631,632.00)
+
+MENTORÍA INDIVIDUAL (reservas nuevas, días 1–14)
+  I1: 9 días; meta=3; faltan=0; días=[2, 3, 4, 5, 7, 8, 12, 13, 14]
+  I2: 6 días; meta=3; faltan=0; días=[3, 10, 11, 12, 13, 14]
+  I3: 4 días; meta=3; faltan=0; días=[6, 12, 13, 14]
+  I4: 7 días; meta=3; faltan=0; días=[4, 5, 6, 8, 9, 10, 13]
+  Déficit total de mentoría: 0 días (preferencia flexible).
+
+COMPROMISOS PARA LA SIGUIENTE QUINCENA
+Solo se muestran actividades posteriores al día 14.
+
+  S1 (Senior)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 86 | OW
+
+  S5 (Senior)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 83, 85 | OW
+
+  SS2 (SemiSenior)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 90 | OW
+      Día absoluto 16 (próxima quincena: día 2) | Grupo(s) 90 | OW
+
+  SS3 (SemiSenior)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 89 | OW
+      Día absoluto 16 (próxima quincena: día 2) | Grupo(s) 89 | OW
+
+  SS4 (SemiSenior)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 91 | OW
+      Día absoluto 16 (próxima quincena: día 2) | Grupo(s) 91 | OW
+
+  I2 (Initial)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 84 | OW
+
+  I4 (Initial)
+    Trabajo pendiente:
+      Día absoluto 15 (próxima quincena: día 1) | Grupo(s) 92 | AOW
+Próximo JSON de entrada: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/beta_cero_s1/periodo_2/siguiente.json
+Archivo reporte: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/beta_cero_s1/periodo_2/reporte.json

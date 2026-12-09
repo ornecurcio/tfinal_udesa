@@ -1,0 +1,48 @@
+{
+  "version": "v7.7_equidad_acumulada",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "archivos_sha256": {
+    "modelo_buceo_cplex_v7.py": "d731f79bd47a9274345b16927fb2826fc9a12e213d6fd94d571d519a16b4eaf1",
+    "ejecutar_encadenamiento.py": "85351c02f92014547fb7950c86d3ca2e85871e123c1972e5d2e6dba1636af8a4",
+    "ejecutar_evaluacion_final.py": "c3c28e726bacaaaebb7567fdb80cb5c995f343db31f2d92882d932f78c176654"
+  },
+  "datos_sha256": {
+    "real1": "7be7865abd1f673cb08dda281105b4f70efa8f5fb0e5d612afabaacd9895e047",
+    "real2": "a70d803db4331098e34f8f57ba6b9517c348b4957321c38af3bee8bc28a27ff6",
+    "real3": "445f63a11a80a755df10cdd25af4eeb70c78c6aee882de1722bd8fd5e8ad04bd",
+    "real4": "3b3ff458b270263a5b3679cd7dab9c80537ef8a622907243f4df44235f64ebc6"
+  },
+  "perfil_sha256": "035647832eabc2837d3270eb77f2df7aded2b46251ce6035de8591e164353d93",
+  "parametros": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 600.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.4
+  },
+  "semilla": 1,
+  "hilos": 4,
+  "tiempo_total_por_periodo_s": 1800,
+  "presupuesto_nominal_total_s": 7200,
+  "brecha": 0.005,
+  "brecha_abs": 1,
+  "modo": "etapas",
+  "desempate": false,
+  "reglas": [
+    "Saldo inicial real1=0; reconocimiento completo al aceptar cada reserva, una sola vez.",
+    "Cada período siguiente aporta demanda, piso e indisponibilidades.",
+    "Historial, trabajo, descansos y saldos se heredan del resultado anterior de esta secuencia.",
+    "Mismo plantel, categorías, pesos, semilla y presupuesto en las cuatro quincenas.",
+    "Real3 y real4 no intervienen en la elección de pesos.",
+    "Una incidencia de reloj se informa; no se afirma comparabilidad temporal si existe."
+  ]
+}

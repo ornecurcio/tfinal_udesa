@@ -1,0 +1,31 @@
+{
+  "estado": "completada",
+  "inicio": "2026-12-03T20:47:31.673270-03:00",
+  "fin": "2026-12-03T21:17:33.483866-03:00",
+  "duracion_s": 1801.729125834012,
+  "retorno": 2,
+  "comando": [
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77/modelo_utilizado.py",
+    "--datos",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77/periodo_1/entrada.json",
+    "--salida-reporte",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77/periodo_1/reporte.json",
+    "--salida-siguiente",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77/periodo_1/siguiente.json",
+    "--modo",
+    "etapas",
+    "--tiempo-total",
+    "1800",
+    "--hilos",
+    "4",
+    "--semilla",
+    "1",
+    "--brecha",
+    "0.005",
+    "--brecha-abs",
+    "1",
+    "--log"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "instructores": [
+    {
+      "id": "S1",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "S2",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "S3",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "S4",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "S5",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "S6",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS1",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS2",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS3",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS4",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS5",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS6",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "SS7",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "I1",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "I2",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "I3",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    },
+    {
+      "id": "I4",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": [],
+      "ingreso_acumulado": 0
+    }
+  ]
+}

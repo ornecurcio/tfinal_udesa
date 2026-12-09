@@ -1,0 +1,10 @@
+{
+  "estado": "completada",
+  "pid": null,
+  "inicio": "2026-12-03T20:47:31.671961-03:00",
+  "fin": "2026-12-03T22:48:03.880550-03:00",
+  "periodos_totales": 4,
+  "periodos_completados": 4,
+  "auditoria": "satisfactoria",
+  "requiere_revision_reloj": false
+}

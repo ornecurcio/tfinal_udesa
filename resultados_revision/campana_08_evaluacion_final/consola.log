@@ -1,0 +1,11 @@
+Evaluación de cuatro quincenas: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77
+Pesos fijos; rho=0.4; 1800 s por período; 4 hilos; semilla 1.
+Resolviendo: periodo_1
+periodo_1: verificado; cobertura 65; mínimo acumulado 15160.0; mínimo nuevo 15160.
+Resolviendo: periodo_2
+periodo_2: verificado; cobertura 93; mínimo acumulado 33280.0; mínimo nuevo 18000.
+Resolviendo: periodo_3
+periodo_3: verificado; cobertura 91; mínimo acumulado 50200.0; mínimo nuevo 16200.
+Resolviendo: periodo_4
+periodo_4: verificado; cobertura 110; mínimo acumulado 68200.0; mínimo nuevo 18000.
+Cuatro períodos completados y auditados: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_08_evaluacion_final_v77/resultados_auditados.json

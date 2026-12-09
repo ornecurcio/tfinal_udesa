@@ -1,0 +1,525 @@
+{
+  "fecha": "2026-12-03T17:32:00.360594-03:00",
+  "seleccion": "rho_alto",
+  "alcance": "Vector rho=0.40 ya validado, fijo para real1→real2→real3→real4; equidad admite un déficit puntual de mentoría, sin prioridad absoluta ni garantía universal.",
+  "parametros": {
+    "rho": 0.4,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "kappa": 600.0,
+    "eta": 1.0,
+    "lambda_ingresos": 1.0,
+    "lambda_dias": 0.0,
+    "mu": 200.0,
+    "meta_mentoria": 3
+  },
+  "perfil": "parametros_evaluacion_final.json",
+  "perfil_sha256": "035647832eabc2837d3270eb77f2df7aded2b46251ce6035de8591e164353d93",
+  "razones": [
+    "Se acepta el faltante puntual de mentoría como compensación con equidad; alcanzar exactamente tres días no es un filtro obligatorio.",
+    "Rho=0.40 reduce V frente a la base en las tres semillas: 580, 560 y 840. La mediana baja de 2220 a 1380 (37.84%).",
+    "Preserva cobertura, participación y pisos. La mediana del mínimo final baja 160 (0.48%), mientras el peor mínimo mejora de 33080 a 33200.",
+    "El único déficit individual es un día para I3 en real2, semilla 3; la mediana de mentoría agregada sube de 37 a 38 días-sesión.",
+    "Las jornadas coinciden con la base en semillas 1 y 3 y aumentan una en la 2. Se reconoce el mayor índice mediano de fragmentación.",
+    "Rho=0.40 ya fue probado con semillas 1/2/3; no se combinan cambios de pesos ni se necesita una campaña adicional para adoptar este vector."
+  ],
+  "limites": [
+    "No domina a la base: el mínimo acumulado mediano baja de 33560 a 33400 y F mediana sube de 0.622222 a 0.872222; T mediana pasa de 303 a 304.",
+    "Beta=600 mantiene un peor mínimo superior (33400 frente a 33200) y cumple toda la meta, pero tiene mayor V mediana (1560 frente a 1380).",
+    "El perfil elegido presenta un exceso salarial de 80 en real1 con semilla 2; ninguno en real2. La jerarquía sigue siendo flexible.",
+    "La meta y mu permanecen en 3 y 200; el déficit se informa y no se oculta reduciendo la meta.",
+    "Los seis planes del perfil elegido terminan por tiempo. Las soluciones aproximadas no demuestran efectos causales aislados ni optimalidad exacta.",
+    "Tres semillas y dos demandas de desarrollo no prueban generalización; gamma y eta no quedan identificados numéricamente."
+  ],
+  "resoluciones_comparadas": 18,
+  "calidad_en_tolerancia": 5,
+  "calidad_exacta": 0,
+  "incidencias_reloj": 0,
+  "resumen_candidatas": [
+    {
+      "id": "base",
+      "semillas": [
+        1,
+        2,
+        3
+      ],
+      "indicadores": {
+        "cobertura_total": {
+          "minimo": 158,
+          "mediana": 158,
+          "maximo": 158,
+          "promedio": 158
+        },
+        "alumnos_total": {
+          "minimo": 390,
+          "mediana": 390,
+          "maximo": 390,
+          "promedio": 390
+        },
+        "minimo_acumulado_final": {
+          "minimo": 33080.0,
+          "mediana": 33560.0,
+          "maximo": 33560.0,
+          "promedio": 33400.0
+        },
+        "dispersion_acumulada_final": {
+          "minimo": 1720.0,
+          "mediana": 2220.0,
+          "maximo": 2440.0,
+          "promedio": 2126.6666666666665
+        },
+        "T_total": {
+          "minimo": 303,
+          "mediana": 303,
+          "maximo": 304,
+          "promedio": 303.3333333333333
+        },
+        "M_total": {
+          "minimo": 35,
+          "mediana": 37,
+          "maximo": 37,
+          "promedio": 36.333333333333336
+        },
+        "F_total": {
+          "minimo": 0.422222,
+          "mediana": 0.622222,
+          "maximo": 0.622222,
+          "promedio": 0.5555553333333334
+        },
+        "U_total": {
+          "minimo": 0,
+          "mediana": 0,
+          "maximo": 0,
+          "promedio": 0
+        },
+        "Def_total": {
+          "minimo": 0.0,
+          "mediana": 0.0,
+          "maximo": 0.0,
+          "promedio": 0.0
+        },
+        "s_R_total": {
+          "minimo": 0,
+          "mediana": 80,
+          "maximo": 80,
+          "promedio": 53.333333333333336
+        }
+      },
+      "meta_en_ambas_quincenas": 3,
+      "sin_inversion_en_ambas": 1,
+      "rangos_categoria": {
+        "Senior": {
+          "minimo": 480.0,
+          "mediana": 1200.0,
+          "maximo": 1280.0,
+          "promedio": 986.6666666666666
+        },
+        "SemiSenior": {
+          "minimo": 300.0,
+          "mediana": 600.0,
+          "maximo": 800.0,
+          "promedio": 566.6666666666666
+        },
+        "Initial": {
+          "minimo": 440.0,
+          "mediana": 640.0,
+          "maximo": 640.0,
+          "promedio": 573.3333333333334
+        }
+      }
+    },
+    {
+      "id": "rho_alto",
+      "semillas": [
+        1,
+        2,
+        3
+      ],
+      "indicadores": {
+        "cobertura_total": {
+          "minimo": 158,
+          "mediana": 158,
+          "maximo": 158,
+          "promedio": 158
+        },
+        "alumnos_total": {
+          "minimo": 390,
+          "mediana": 390,
+          "maximo": 390,
+          "promedio": 390
+        },
+        "minimo_acumulado_final": {
+          "minimo": 33200.0,
+          "mediana": 33400.0,
+          "maximo": 33480.0,
+          "promedio": 33360.0
+        },
+        "dispersion_acumulada_final": {
+          "minimo": 1140.0,
+          "mediana": 1380.0,
+          "maximo": 1880.0,
+          "promedio": 1466.6666666666667
+        },
+        "T_total": {
+          "minimo": 303,
+          "mediana": 304,
+          "maximo": 304,
+          "promedio": 303.6666666666667
+        },
+        "M_total": {
+          "minimo": 36,
+          "mediana": 38,
+          "maximo": 38,
+          "promedio": 37.333333333333336
+        },
+        "F_total": {
+          "minimo": 0.422222,
+          "mediana": 0.872222,
+          "maximo": 0.872222,
+          "promedio": 0.722222
+        },
+        "U_total": {
+          "minimo": 0,
+          "mediana": 0,
+          "maximo": 1,
+          "promedio": 0.3333333333333333
+        },
+        "Def_total": {
+          "minimo": 0.0,
+          "mediana": 0.0,
+          "maximo": 0.0,
+          "promedio": 0.0
+        },
+        "s_R_total": {
+          "minimo": 0,
+          "mediana": 0,
+          "maximo": 80,
+          "promedio": 26.666666666666668
+        }
+      },
+      "meta_en_ambas_quincenas": 2,
+      "sin_inversion_en_ambas": 2,
+      "rangos_categoria": {
+        "Senior": {
+          "minimo": 480.0,
+          "mediana": 600.0,
+          "maximo": 1080.0,
+          "promedio": 720.0
+        },
+        "SemiSenior": {
+          "minimo": 300.0,
+          "mediana": 400.0,
+          "maximo": 500.0,
+          "promedio": 400.0
+        },
+        "Initial": {
+          "minimo": 280.0,
+          "mediana": 360.0,
+          "maximo": 400.0,
+          "promedio": 346.6666666666667
+        }
+      }
+    },
+    {
+      "id": "beta_bajo",
+      "semillas": [
+        1,
+        2,
+        3
+      ],
+      "indicadores": {
+        "cobertura_total": {
+          "minimo": 158,
+          "mediana": 158,
+          "maximo": 158,
+          "promedio": 158
+        },
+        "alumnos_total": {
+          "minimo": 390,
+          "mediana": 390,
+          "maximo": 390,
+          "promedio": 390
+        },
+        "minimo_acumulado_final": {
+          "minimo": 33400.0,
+          "mediana": 33400.0,
+          "maximo": 33560.0,
+          "promedio": 33453.333333333336
+        },
+        "dispersion_acumulada_final": {
+          "minimo": 1440.0,
+          "mediana": 1560.0,
+          "maximo": 2040.0,
+          "promedio": 1680.0
+        },
+        "T_total": {
+          "minimo": 303,
+          "mediana": 304,
+          "maximo": 304,
+          "promedio": 303.6666666666667
+        },
+        "M_total": {
+          "minimo": 34,
+          "mediana": 39,
+          "maximo": 39,
+          "promedio": 37.333333333333336
+        },
+        "F_total": {
+          "minimo": 0.622222,
+          "mediana": 0.872222,
+          "maximo": 0.872222,
+          "promedio": 0.7888886666666667
+        },
+        "U_total": {
+          "minimo": 0,
+          "mediana": 0,
+          "maximo": 0,
+          "promedio": 0
+        },
+        "Def_total": {
+          "minimo": 0.0,
+          "mediana": 0.0,
+          "maximo": 0.0,
+          "promedio": 0.0
+        },
+        "s_R_total": {
+          "minimo": 0,
+          "mediana": 80,
+          "maximo": 80,
+          "promedio": 53.333333333333336
+        }
+      },
+      "meta_en_ambas_quincenas": 3,
+      "sin_inversion_en_ambas": 1,
+      "rangos_categoria": {
+        "Senior": {
+          "minimo": 480.0,
+          "mediana": 600.0,
+          "maximo": 800.0,
+          "promedio": 626.6666666666666
+        },
+        "SemiSenior": {
+          "minimo": 400.0,
+          "mediana": 600.0,
+          "maximo": 800.0,
+          "promedio": 600.0
+        },
+        "Initial": {
+          "minimo": 360.0,
+          "mediana": 360.0,
+          "maximo": 640.0,
+          "promedio": 453.3333333333333
+        }
+      }
+    }
+  ],
+  "contrastes_por_semilla": [
+    {
+      "id": "rho_alto",
+      "semilla": 1,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": -160.0,
+        "dispersion_acumulada_final": -580.0,
+        "T_total": 0,
+        "M_total": 1,
+        "F_total": 0.45,
+        "U_total": 0,
+        "Def_total": 0.0,
+        "s_R_total": 0
+      }
+    },
+    {
+      "id": "rho_alto",
+      "semilla": 2,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": -360.0,
+        "dispersion_acumulada_final": -560.0,
+        "T_total": 1,
+        "M_total": 3,
+        "F_total": -0.2,
+        "U_total": 0,
+        "Def_total": 0.0,
+        "s_R_total": 0
+      }
+    },
+    {
+      "id": "rho_alto",
+      "semilla": 3,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": 400.0,
+        "dispersion_acumulada_final": -840.0,
+        "T_total": 0,
+        "M_total": -1,
+        "F_total": 0.25,
+        "U_total": 1,
+        "Def_total": 0.0,
+        "s_R_total": -80
+      }
+    },
+    {
+      "id": "beta_bajo",
+      "semilla": 1,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": 0.0,
+        "dispersion_acumulada_final": 320.0,
+        "T_total": -1,
+        "M_total": -3,
+        "F_total": 0.2,
+        "U_total": 0,
+        "Def_total": 0.0,
+        "s_R_total": 0
+      }
+    },
+    {
+      "id": "beta_bajo",
+      "semilla": 2,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": -160.0,
+        "dispersion_acumulada_final": -1000.0,
+        "T_total": 1,
+        "M_total": 4,
+        "F_total": 0.25,
+        "U_total": 0,
+        "Def_total": 0.0,
+        "s_R_total": 0
+      }
+    },
+    {
+      "id": "beta_bajo",
+      "semilla": 3,
+      "diferencia_frente_base": {
+        "cobertura_total": 0,
+        "alumnos_total": 0,
+        "minimo_acumulado_final": 320.0,
+        "dispersion_acumulada_final": -660.0,
+        "T_total": 1,
+        "M_total": 2,
+        "F_total": 0.25,
+        "U_total": 0,
+        "Def_total": 0.0,
+        "s_R_total": 0
+      }
+    }
+  ],
+  "fuente": "resultados_revision/analisis_validacion_encadenada/analisis_repeticiones.json",
+  "fuente_sha256": "546d464911eea644936e03d55415830406d0f08eb90a61ec2ba6b79361d9ddd7",
+  "repeticion_sustituye": "rho_alto_s3 completa; original con incidencias archivado, no contado como una semilla adicional.",
+  "opciones_evaluacion_final": {
+    "modo": "etapas",
+    "tiempo_total_s": 1800,
+    "hilos": 4,
+    "semilla": 1,
+    "brecha": 0.005,
+    "brecha_abs": 1,
+    "desempate": false
+  },
+  "nota_semilla": "Semilla 1 fijada en el protocolo; no se escoge una semilla por su mejor resultado.",
+  "siguiente": "Revisión editorial y completar procedencia institucional, fechas de las reservas y unidad monetaria; la evaluación final y su síntesis en la tesis están completas.",
+  "verificacion_documentacion": {
+    "fecha": "2026-12-03T17:32:00.360594-03:00",
+    "unico_cambio_ejecutable_solver": "RHO: 0.20 → 0.40",
+    "modelo_antes_sha256": "4dc0b364f40096322484a66232a6418f33b246b1b43616791096b9c0e102b708",
+    "modelo_actual_sha256": "d731f79bd47a9274345b16927fb2826fc9a12e213d6fd94d571d519a16b4eaf1",
+    "restricciones_etapas_y_formulas_sin_cambios": true,
+    "perfil_aceptado_por_preparar_en_real1_y_real2": true,
+    "perfil_igual_a_predeterminados_y_rho_alto_validado": true,
+    "huellas_fuentes_verificadas": 98,
+    "ecuaciones_y_bibliografia_conservadas": true,
+    "pruebas_cortas": 58,
+    "pruebas_resultado": "OK",
+    "pruebas_log": "resultados_revision/analisis_validacion_encadenada/verificacion_perfil_rho_alto.log",
+    "pruebas_log_sha256": "6f17142ce64e173ad42f83121a1f6c7191736b59ca8ae6d8fb20403d1de7bb52",
+    "ajuste_auxiliar": "calibrar.parametros_base conserva rho=0.20 como control histórico para evitar duplicar el contraste rho=0.40 al cambiar el valor operativo.",
+    "generador_historico_sha256": "30a45bea7538e71e661a763363d79a9ed8b2f14e6fe9b7741aae50b584898dca",
+    "nuevas_corridas_reales_ejecutadas": false
+  },
+  "historial_decisiones": [
+    {
+      "fecha": "2026-12-03T13:28:55.902803-03:00",
+      "seleccion": "base",
+      "reemplazada_por": "rho_alto",
+      "motivo": "Aclaración de prioridad: un día menos de mentoría puede aceptarse por mejor equidad.",
+      "registro_previo": "historial_documentos/antes_prioridad_equidad_20261203_172458/resultados_revision/analisis_validacion_encadenada/decision_pesos.json"
+    }
+  ],
+  "aclaracion_usuario": "La meta de 3 no es tan importante. Si logramos mejor equidad perdiendo un día de mentoría, no parece grave.",
+  "resoluciones_perfil_elegido": 6,
+  "calidad_en_tolerancia_perfil_elegido": 0,
+  "evaluacion_final": {
+    "carpeta": "resultados_revision/campana_08_evaluacion_final",
+    "inicio": "2026-12-03T20:47:31.671961-03:00",
+    "archivo_estado": "resultados_revision/campana_08_evaluacion_final/estado.json",
+    "protocolo_sha256": "ad41fd12369398379aea10ff77f3381174b2c06d6d9ea219f0afd0923a5477e1",
+    "pruebas_preparacion": 63,
+    "perfil_modificado": false,
+    "reservas_por_periodo": [
+      65,
+      94,
+      91,
+      110
+    ],
+    "estado": "completada",
+    "fin": "2026-12-03T22:48:03.880550-03:00",
+    "periodos_completados": 4,
+    "auditoria": "satisfactoria",
+    "requiere_revision_reloj": false,
+    "analisis": "resultados_revision/analisis_evaluacion_final/analisis.json",
+    "analisis_sha256": "a540d816925ad2412a567b4209576dd50f6a558a02a023f4b2192c6025447d7f",
+    "resultados_incorporados_en_tesis": true,
+    "fecha_redaccion": "2026-12-04T16:36:43.008088-03:00",
+    "resumen": {
+      "reservas_cubiertas": 359,
+      "alumnos_atendidos": 891,
+      "cobertura_probada_todos": true,
+      "minimo_acumulado_final": 68200.0,
+      "dispersion_acumulada_final": 1420.0,
+      "calidad_en_tolerancia": 0,
+      "T_total": 652,
+      "M_total": 89,
+      "F_total": 1.2222220000000001,
+      "U_total": 1,
+      "Def_total": 0.0,
+      "s_R_total": 0,
+      "reservas_solicitadas": 360,
+      "cobertura_pct": 99.72222222222223,
+      "alumnos_solicitantes": 895,
+      "alumnos_atendidos_pct": 99.55307262569832,
+      "mentorias_individuales_cumplidas": 15,
+      "observaciones_mentoria": 16,
+      "deficits_mentoria": [
+        {
+          "periodo": 4,
+          "instructor": "I1",
+          "dias": 2,
+          "deficit": 1
+        }
+      ],
+      "ingresos_reconocidos": 1423300,
+      "jornadas_en_56_dias": 643,
+      "reduccion_dispersion_inicio_fin_pct": 49.285714285714285,
+      "duracion_total_s": 7232.208589,
+      "reloj_max_diferencia_s": 0.11856214770523366
+    }
+  },
+  "interfaz_datos_separados": {
+    "fecha": "2026-12-03T21:03:51.238352-03:00",
+    "pesos_y_formulacion_sin_cambios": true,
+    "registro": "resultados_revision/verificacion_entradas_separadas/verificacion.json",
+    "pruebas": 70
+  }
+}

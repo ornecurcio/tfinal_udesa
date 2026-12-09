@@ -1,0 +1,104 @@
+Campaña: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_30min
+25 trayectorias; 50 resoluciones; 25.00 horas nominales de solver.
+[1/25] base_s1
+Trayectorias completadas y auditadas: 1/25
+[2/25] rho_bajo_s1
+Trayectorias completadas y auditadas: 2/25
+[3/25] rho_alto_s1
+Trayectorias completadas y auditadas: 3/25
+[4/25] rho_cero_s1
+Trayectorias completadas y auditadas: 4/25
+[5/25] gamma_bajo_s1
+Trayectorias completadas y auditadas: 5/25
+[6/25] gamma_alto_s1
+Trayectorias completadas y auditadas: 6/25
+[7/25] gamma_cero_s1
+Trayectorias completadas y auditadas: 7/25
+[8/25] alpha_bajo_s1
+Trayectorias completadas y auditadas: 8/25
+[9/25] alpha_alto_s1
+Trayectorias completadas y auditadas: 9/25
+[10/25] alpha_cero_s1
+Trayectorias completadas y auditadas: 10/25
+[11/25] beta_bajo_s1
+Trayectorias completadas y auditadas: 11/25
+[12/25] beta_alto_s1
+Trayectorias completadas y auditadas: 12/25
+[13/25] beta_cero_s1
+Trayectorias completadas y auditadas: 13/25
+[14/25] kappa_bajo_s1
+Trayectorias completadas y auditadas: 14/25
+[15/25] kappa_alto_s1
+Trayectorias completadas y auditadas: 15/25
+[16/25] kappa_cero_s1
+Trayectorias completadas y auditadas: 16/25
+[17/25] eta_bajo_s1
+Trayectorias completadas y auditadas: 17/25
+[18/25] eta_alto_s1
+Trayectorias completadas y auditadas: 18/25
+[19/25] eta_cero_s1
+Trayectorias completadas y auditadas: 19/25
+[20/25] lambda_ingresos_bajo_s1
+Trayectorias completadas y auditadas: 20/25
+[21/25] lambda_ingresos_alto_s1
+Trayectorias completadas y auditadas: 21/25
+[22/25] lambda_ingresos_cero_s1
+Trayectorias completadas y auditadas: 22/25
+[23/25] mu_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[24/25] mu_alto_s1
+
+2026-12-02T15:52:31.129007-03:00 Reanudación tras interrupción. Se conservan 46 resoluciones completas.
+Campaña: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_30min
+25 trayectorias; 50 resoluciones; 25.00 horas nominales de solver.
+[1/25] base_s1
+Trayectorias completadas y auditadas: 23/25
+[2/25] rho_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[3/25] rho_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[4/25] rho_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[5/25] gamma_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[6/25] gamma_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[7/25] gamma_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[8/25] alpha_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[9/25] alpha_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[10/25] alpha_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[11/25] beta_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[12/25] beta_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[13/25] beta_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[14/25] kappa_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[15/25] kappa_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[16/25] kappa_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[17/25] eta_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[18/25] eta_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[19/25] eta_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[20/25] lambda_ingresos_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[21/25] lambda_ingresos_alto_s1
+Trayectorias completadas y auditadas: 23/25
+[22/25] lambda_ingresos_cero_s1
+Trayectorias completadas y auditadas: 23/25
+[23/25] mu_bajo_s1
+Trayectorias completadas y auditadas: 23/25
+[24/25] mu_alto_s1
+Trayectorias completadas y auditadas: 24/25
+[25/25] mu_cero_s1
+Trayectorias completadas y auditadas: 25/25
+Campaña terminada. Comparar resultados antes de elegir pesos.

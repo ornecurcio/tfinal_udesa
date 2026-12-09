@@ -1,0 +1,17 @@
+Campaña: /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_07_validacion_encadenada_v77
+6 trayectorias; 12 resoluciones; 6.00 horas nominales de solver.
+[1/6] base_s2
+Trayectorias completadas y auditadas: 1/6
+[2/6] base_s3
+Trayectorias completadas y auditadas: 2/6
+[3/6] rho_alto_s2
+Trayectorias completadas y auditadas: 3/6
+[4/6] rho_alto_s3
+Trayectorias completadas y auditadas: 4/6
+[5/6] beta_bajo_s2
+Trayectorias completadas y auditadas: 5/6
+[6/6] beta_bajo_s3
+Trayectorias completadas y auditadas: 6/6
+Campaña terminada. Comparar resultados antes de elegir pesos.
+Comparación completa: 9 trayectorias auditadas. /Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/analisis_validacion_encadenada_v77/analisis.json
+Validación y comparación completas. No se modificaron los pesos del modelo.

@@ -1,0 +1,22 @@
+{
+  "configuraciones": [
+    "base",
+    "rho_alto",
+    "beta_bajo"
+  ],
+  "semillas_nuevas": [
+    2,
+    3
+  ],
+  "reutilizar_semilla_1_de": "resultados_revision/campana_06_calibracion_encadenada_30min",
+  "tiempo_por_quincena_s": 1800,
+  "trayectorias_nuevas": 6,
+  "resoluciones_nuevas": 12,
+  "presupuesto_nominal_s": 21600,
+  "no_modifica_pesos_predeterminados": true,
+  "razones": {
+    "base": "Referencia sin déficits de piso o mentoría ni inversión salarial. Compromiso entre mínimo, dispersión, acompañamiento y jornadas.",
+    "rho_alto": "Contraste directo de equidad: reduce el rango acumulado total en 580 y el mínimo en 160, con igual cantidad de jornadas y más fragmentación.",
+    "beta_bajo": "Contraste directo de disponibilidad: mantiene el mínimo y ahorra una jornada, con 320 más de dispersión, más fragmentación y tres días-sesión menos de mentoría."
+  }
+}

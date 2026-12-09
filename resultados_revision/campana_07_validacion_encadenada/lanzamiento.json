@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-02T18:44:27.976590-03:00",
+  "pid_lanzador": 4443,
+  "comando": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/analisis_validacion_encadenada_v77/ejecutar_y_analizar.py"
+  ],
+  "analisis_al_final": "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/analisis_validacion_encadenada_v77/analisis.json",
+  "codigo_adicional_sha256": {
+    "analizar.py": "d0588340a12657f770b5ccc74a695b46064463fb66504fc75c1910165c55719f",
+    "ejecutar_y_analizar.py": "3ca5affcb36e51520c4f74cfc194dcbbf30b18299d7e4deb1328ad287be4d9a2"
+  },
+  "nota": "12 resoluciones nuevas, semillas 2/3; semilla 1 reutilizada. Auditoría y comparación automáticas al completar. La selección de pesos requiere interpretar los resultados. Caffeinate no evita reposo al cerrar la tapa."
+}

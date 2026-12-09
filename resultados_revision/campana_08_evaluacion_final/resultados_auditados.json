@@ -1,0 +1,1030 @@
+{
+  "version": "v7.7_equidad_acumulada",
+  "completa": true,
+  "periodos_completados": 4,
+  "parametros": {
+    "alpha": 200.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "kappa": 600.0,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "meta_mentoria": 3,
+    "mu": 200.0,
+    "rho": 0.4
+  },
+  "periodos": [
+    {
+      "periodo": 1,
+      "indicadores": {
+        "N": 65,
+        "R_min_global": 15160.0,
+        "E": 15160.0,
+        "V": 2800.0,
+        "mejora_minimo": 15160.0,
+        "cambio_dispersion": 2800.0,
+        "P": 2360.0,
+        "M": 11,
+        "F": 0.222222,
+        "Def": 0.0,
+        "T": 130,
+        "U": 0,
+        "s_D": 5,
+        "s_R": 0,
+        "Q": -59666.6667,
+        "Z": 129.959223097,
+        "B": 1463246.6667,
+        "Pi": 276100.0
+      },
+      "minimo_nuevo": 15160,
+      "equidad": {
+        "alcance": "Todas las quincenas desde el inicio del registro, sin ventana móvil.",
+        "reconocimiento": "Importe completo de cada reserva nueva al aceptarla; la herencia no se suma otra vez.",
+        "inicio_registro_en_cero": [],
+        "minimo_anterior": 0.0,
+        "dispersion_anterior": 0.0,
+        "mejora_minimo": 15160.0,
+        "cambio_dispersion": 2800.0,
+        "calidad_centrada_en_historial": true,
+        "piso_y_jerarquia": "ingresos_nuevos"
+      },
+      "mentoria": {
+        "I1": {
+          "dias_mentoria_nueva_quincena": [
+            10,
+            11,
+            13
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.2727272727272727,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I2": {
+          "dias_mentoria_nueva_quincena": [
+            7,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 10,
+          "proporcion_mentoria_nueva": 0.3,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I3": {
+          "dias_mentoria_nueva_quincena": [
+            4,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 8,
+          "proporcion_mentoria_nueva": 0.375,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I4": {
+          "dias_mentoria_nueva_quincena": [
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 9,
+          "proporcion_mentoria_nueva": 0.3333333333333333,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        }
+      },
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 5,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 11,
+        "min_dias_semisenior_quincena": 6,
+        "max_ingreso_initial": 15280,
+        "min_ingreso_semisenior": 15840
+      },
+      "cobertura_probada": true,
+      "alumnos": 161,
+      "pendientes": [],
+      "resolucion": {
+        "modo": "etapas",
+        "N_max": 65,
+        "Q_estrella": -59666.66666666665,
+        "cobertura_probada": true,
+        "calidad_probada": false,
+        "desempate_aplicado": false,
+        "huella_plan": "0b442c93204b",
+        "etapas": [
+          {
+            "etapa": "1_cobertura",
+            "estado": "integer optimal solution",
+            "factible": true,
+            "optimo": true,
+            "tolerancia_alcanzada": true,
+            "optimo_exacto_segun_solver": true,
+            "brecha_relativa": 0.0,
+            "tiempo_s": 0.14783406257629395,
+            "tiempo_cplex_s": 0.14783406257629395,
+            "tiempo_monotono_s": 0.1514274170040153,
+            "diferencia_tiempos_s": -0.0035933544277213514,
+            "revision_tiempo_recomendada": false,
+            "objetivo": 65.0
+          },
+          {
+            "etapa": "2_calidad",
+            "estado": "time limit exceeded",
+            "factible": true,
+            "optimo": false,
+            "tolerancia_alcanzada": false,
+            "optimo_exacto_segun_solver": false,
+            "brecha_relativa": 0.027432435240323908,
+            "tiempo_s": 1799.9407749176025,
+            "tiempo_cplex_s": 1799.9407749176025,
+            "tiempo_monotono_s": 1799.9096341660043,
+            "diferencia_tiempos_s": 0.031140751598286442,
+            "revision_tiempo_recomendada": false,
+            "objetivo": -59666.66666666665
+          }
+        ],
+        "solver": {
+          "brecha_relativa": 0.005,
+          "brecha_absoluta": 1.0,
+          "tiempo_limite_s": null,
+          "tiempo_total_s": 1800.0,
+          "reloj": "pared",
+          "hilos": 4,
+          "semilla": 1
+        }
+      },
+      "por_categoria_nuevos": {
+        "Senior": {
+          "integrantes": 6,
+          "minimo": 16000,
+          "maximo": 17920,
+          "promedio": 17020.0,
+          "dispersion": 1920,
+          "con_reservas_nuevas": 6
+        },
+        "SemiSenior": {
+          "integrantes": 7,
+          "minimo": 15840,
+          "maximo": 16600,
+          "promedio": 16162.86,
+          "dispersion": 760,
+          "con_reservas_nuevas": 7
+        },
+        "Initial": {
+          "integrantes": 4,
+          "minimo": 15160,
+          "maximo": 15280,
+          "promedio": 15210.0,
+          "dispersion": 120,
+          "con_reservas_nuevas": 4
+        }
+      },
+      "por_categoria_acumulado": {
+        "Senior": {
+          "minimo": 16000.0,
+          "maximo": 17920.0,
+          "promedio": 17020.0,
+          "dispersion": 1920.0
+        },
+        "SemiSenior": {
+          "minimo": 15840.0,
+          "maximo": 16600.0,
+          "promedio": 16162.857142857143,
+          "dispersion": 760.0
+        },
+        "Initial": {
+          "minimo": 15160.0,
+          "maximo": 15280.0,
+          "promedio": 15210.0,
+          "dispersion": 120.0
+        }
+      },
+      "participacion": 17
+    },
+    {
+      "periodo": 2,
+      "indicadores": {
+        "N": 93,
+        "R_min_global": 33280.0,
+        "E": 33280.0,
+        "V": 1400.0,
+        "mejora_minimo": 18120.0,
+        "cambio_dispersion": -1400.0,
+        "P": 2360.0,
+        "M": 26,
+        "F": 0.2,
+        "Def": 0.0,
+        "T": 174,
+        "U": 0,
+        "s_D": 4,
+        "s_R": 0,
+        "Q": -78400.0,
+        "Z": 185.960880508,
+        "B": 2004116.0,
+        "Pi": 391680.0
+      },
+      "minimo_nuevo": 18000,
+      "equidad": {
+        "alcance": "Todas las quincenas desde el inicio del registro, sin ventana móvil.",
+        "reconocimiento": "Importe completo de cada reserva nueva al aceptarla; la herencia no se suma otra vez.",
+        "inicio_registro_en_cero": [],
+        "minimo_anterior": 15160.0,
+        "dispersion_anterior": 2800.0,
+        "mejora_minimo": 18120.0,
+        "cambio_dispersion": -1400.0,
+        "calidad_centrada_en_historial": true,
+        "piso_y_jerarquia": "ingresos_nuevos"
+      },
+      "mentoria": {
+        "I1": {
+          "dias_mentoria_nueva_quincena": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 1.0,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I2": {
+          "dias_mentoria_nueva_quincena": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "jornadas_nuevas_quincena": 10,
+          "proporcion_mentoria_nueva": 0.7,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I3": {
+          "dias_mentoria_nueva_quincena": [
+            6,
+            7,
+            8,
+            14
+          ],
+          "jornadas_nuevas_quincena": 10,
+          "proporcion_mentoria_nueva": 0.4,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I4": {
+          "dias_mentoria_nueva_quincena": [
+            3,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 12,
+          "proporcion_mentoria_nueva": 0.3333333333333333,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        }
+      },
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 4,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 8,
+        "max_ingreso_initial": 18800,
+        "min_ingreso_semisenior": 19600
+      },
+      "cobertura_probada": true,
+      "alumnos": 229,
+      "pendientes": [
+        "34"
+      ],
+      "resolucion": {
+        "modo": "etapas",
+        "N_max": 93,
+        "Q_estrella": -78400.0,
+        "cobertura_probada": true,
+        "calidad_probada": false,
+        "desempate_aplicado": false,
+        "huella_plan": "15595eaef2ce",
+        "etapas": [
+          {
+            "etapa": "1_cobertura",
+            "estado": "integer optimal solution",
+            "factible": true,
+            "optimo": true,
+            "tolerancia_alcanzada": true,
+            "optimo_exacto_segun_solver": true,
+            "brecha_relativa": 0.0,
+            "tiempo_s": 0.7674870491027832,
+            "tiempo_cplex_s": 0.7674870491027832,
+            "tiempo_monotono_s": 0.7712922500068089,
+            "diferencia_tiempos_s": -0.0038052009040256962,
+            "revision_tiempo_recomendada": false,
+            "objetivo": 93.0
+          },
+          {
+            "etapa": "2_calidad",
+            "estado": "time limit exceeded",
+            "factible": true,
+            "optimo": false,
+            "tolerancia_alcanzada": false,
+            "optimo_exacto_segun_solver": false,
+            "brecha_relativa": 0.00697755236216853,
+            "tiempo_s": 1800.8326818943024,
+            "tiempo_cplex_s": 1800.8326818943024,
+            "tiempo_monotono_s": 1800.9512440420076,
+            "diferencia_tiempos_s": -0.11856214770523366,
+            "revision_tiempo_recomendada": false,
+            "objetivo": -78400.0
+          }
+        ],
+        "solver": {
+          "brecha_relativa": 0.005,
+          "brecha_absoluta": 1.0,
+          "tiempo_limite_s": null,
+          "tiempo_total_s": 1800.0,
+          "reloj": "pared",
+          "hilos": 4,
+          "semilla": 1
+        }
+      },
+      "por_categoria_nuevos": {
+        "Senior": {
+          "integrantes": 6,
+          "minimo": 25600,
+          "maximo": 28000,
+          "promedio": 26800.0,
+          "dispersion": 2400,
+          "con_reservas_nuevas": 6
+        },
+        "SemiSenior": {
+          "integrantes": 7,
+          "minimo": 19600,
+          "maximo": 20200,
+          "promedio": 19908.57,
+          "dispersion": 600,
+          "con_reservas_nuevas": 7
+        },
+        "Initial": {
+          "integrantes": 4,
+          "minimo": 18000,
+          "maximo": 18800,
+          "promedio": 18400.0,
+          "dispersion": 800,
+          "con_reservas_nuevas": 4
+        }
+      },
+      "por_categoria_acumulado": {
+        "Senior": {
+          "minimo": 43520.0,
+          "maximo": 44000.0,
+          "promedio": 43820.0,
+          "dispersion": 480.0
+        },
+        "SemiSenior": {
+          "minimo": 36000.0,
+          "maximo": 36200.0,
+          "promedio": 36071.42857142857,
+          "dispersion": 200.0
+        },
+        "Initial": {
+          "minimo": 33280.0,
+          "maximo": 34000.0,
+          "promedio": 33610.0,
+          "dispersion": 720.0
+        }
+      },
+      "participacion": 17
+    },
+    {
+      "periodo": 3,
+      "indicadores": {
+        "N": 91,
+        "R_min_global": 50200.0,
+        "E": 50200.0,
+        "V": 2280.0,
+        "mejora_minimo": 16920.0,
+        "cambio_dispersion": 880.0,
+        "P": 2360.0,
+        "M": 21,
+        "F": 0.0,
+        "Def": 0.0,
+        "T": 171,
+        "U": 0,
+        "s_D": 5,
+        "s_R": 0,
+        "Q": -79472.0,
+        "Z": 181.958945748,
+        "B": 1935780.0,
+        "Pi": 378800.0
+      },
+      "minimo_nuevo": 16200,
+      "equidad": {
+        "alcance": "Todas las quincenas desde el inicio del registro, sin ventana móvil.",
+        "reconocimiento": "Importe completo de cada reserva nueva al aceptarla; la herencia no se suma otra vez.",
+        "inicio_registro_en_cero": [],
+        "minimo_anterior": 33280.0,
+        "dispersion_anterior": 1400.0,
+        "mejora_minimo": 16920.0,
+        "cambio_dispersion": 880.0,
+        "calidad_centrada_en_historial": true,
+        "piso_y_jerarquia": "ingresos_nuevos"
+      },
+      "mentoria": {
+        "I1": {
+          "dias_mentoria_nueva_quincena": [
+            6,
+            9,
+            10,
+            11,
+            12
+          ],
+          "jornadas_nuevas_quincena": 10,
+          "proporcion_mentoria_nueva": 0.5,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I2": {
+          "dias_mentoria_nueva_quincena": [
+            2,
+            3,
+            5,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.7272727272727273,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I3": {
+          "dias_mentoria_nueva_quincena": [
+            1,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.36363636363636365,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I4": {
+          "dias_mentoria_nueva_quincena": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.36363636363636365,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        }
+      },
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 5,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 7,
+        "max_ingreso_initial": 17200,
+        "min_ingreso_semisenior": 17400
+      },
+      "cobertura_probada": true,
+      "alumnos": 246,
+      "pendientes": [],
+      "resolucion": {
+        "modo": "etapas",
+        "N_max": 91,
+        "Q_estrella": -79472.0,
+        "cobertura_probada": true,
+        "calidad_probada": false,
+        "desempate_aplicado": false,
+        "huella_plan": "d1018dbb5388",
+        "etapas": [
+          {
+            "etapa": "1_cobertura",
+            "estado": "integer optimal solution",
+            "factible": true,
+            "optimo": true,
+            "tolerancia_alcanzada": true,
+            "optimo_exacto_segun_solver": true,
+            "brecha_relativa": 0.0,
+            "tiempo_s": 0.9574401378631592,
+            "tiempo_cplex_s": 0.9574401378631592,
+            "tiempo_monotono_s": 0.9610327919945121,
+            "diferencia_tiempos_s": -0.0035926541313529015,
+            "revision_tiempo_recomendada": false,
+            "objetivo": 91.0
+          },
+          {
+            "etapa": "2_calidad",
+            "estado": "time limit exceeded",
+            "factible": true,
+            "optimo": false,
+            "tolerancia_alcanzada": false,
+            "optimo_exacto_segun_solver": false,
+            "brecha_relativa": 0.010026172740085132,
+            "tiempo_s": 1800.8264989852905,
+            "tiempo_cplex_s": 1800.8264989852905,
+            "tiempo_monotono_s": 1800.822361832994,
+            "diferencia_tiempos_s": 0.004137152296607383,
+            "revision_tiempo_recomendada": false,
+            "objetivo": -79472.0
+          }
+        ],
+        "solver": {
+          "brecha_relativa": 0.005,
+          "brecha_absoluta": 1.0,
+          "tiempo_limite_s": null,
+          "tiempo_total_s": 1800.0,
+          "reloj": "pared",
+          "hilos": 4,
+          "semilla": 1
+        }
+      },
+      "por_categoria_nuevos": {
+        "Senior": {
+          "integrantes": 6,
+          "minimo": 30400,
+          "maximo": 32000,
+          "promedio": 31200.0,
+          "dispersion": 1600,
+          "con_reservas_nuevas": 6
+        },
+        "SemiSenior": {
+          "integrantes": 7,
+          "minimo": 17400,
+          "maximo": 18040,
+          "promedio": 17805.71,
+          "dispersion": 640,
+          "con_reservas_nuevas": 7
+        },
+        "Initial": {
+          "integrantes": 4,
+          "minimo": 16200,
+          "maximo": 17200,
+          "promedio": 16740.0,
+          "dispersion": 1000,
+          "con_reservas_nuevas": 4
+        }
+      },
+      "por_categoria_acumulado": {
+        "Senior": {
+          "minimo": 74400.0,
+          "maximo": 75800.0,
+          "promedio": 75020.0,
+          "dispersion": 1400.0
+        },
+        "SemiSenior": {
+          "minimo": 53500.0,
+          "maximo": 54100.0,
+          "promedio": 53877.142857142855,
+          "dispersion": 600.0
+        },
+        "Initial": {
+          "minimo": 50200.0,
+          "maximo": 50480.0,
+          "promedio": 50350.0,
+          "dispersion": 280.0
+        }
+      },
+      "participacion": 17
+    },
+    {
+      "periodo": 4,
+      "indicadores": {
+        "N": 110,
+        "R_min_global": 68200.0,
+        "E": 68200.0,
+        "V": 1420.0,
+        "mejora_minimo": 18000.0,
+        "cambio_dispersion": -860.0,
+        "P": 2360.0,
+        "M": 31,
+        "F": 0.8,
+        "Def": 0.0,
+        "T": 177,
+        "U": 1,
+        "s_D": 4,
+        "s_R": 0,
+        "Q": -80456.0,
+        "Z": 219.960295308,
+        "B": 2026360.0,
+        "Pi": 394640.0
+      },
+      "minimo_nuevo": 18000,
+      "equidad": {
+        "alcance": "Todas las quincenas desde el inicio del registro, sin ventana móvil.",
+        "reconocimiento": "Importe completo de cada reserva nueva al aceptarla; la herencia no se suma otra vez.",
+        "inicio_registro_en_cero": [],
+        "minimo_anterior": 50200.0,
+        "dispersion_anterior": 2280.0,
+        "mejora_minimo": 18000.0,
+        "cambio_dispersion": -860.0,
+        "calidad_centrada_en_historial": true,
+        "piso_y_jerarquia": "ingresos_nuevos"
+      },
+      "mentoria": {
+        "I1": {
+          "dias_mentoria_nueva_quincena": [
+            2,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.18181818181818182,
+          "meta_dias": 3,
+          "deficit_dias": 1,
+          "cumple_meta": false
+        },
+        "I2": {
+          "dias_mentoria_nueva_quincena": [
+            3,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 0.8181818181818182,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I3": {
+          "dias_mentoria_nueva_quincena": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10
+          ],
+          "jornadas_nuevas_quincena": 10,
+          "proporcion_mentoria_nueva": 0.7,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        },
+        "I4": {
+          "dias_mentoria_nueva_quincena": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "jornadas_nuevas_quincena": 11,
+          "proporcion_mentoria_nueva": 1.0,
+          "meta_dias": 3,
+          "deficit_dias": 0,
+          "cumple_meta": true
+        }
+      },
+      "jerarquia": {
+        "activa": true,
+        "criterio": "ingresos_nuevos",
+        "tipo": "preferencia_flexible",
+        "jerarquia_dias_activa": false,
+        "exceso_dias_solo_descriptivo": true,
+        "exceso_dias_initial": 4,
+        "exceso_ingresos_initial": 0,
+        "max_dias_initial_quincena": 12,
+        "min_dias_semisenior_quincena": 8,
+        "max_ingreso_initial": 18000,
+        "min_ingreso_semisenior": 19000
+      },
+      "cobertura_probada": true,
+      "alumnos": 255,
+      "pendientes": [],
+      "resolucion": {
+        "modo": "etapas",
+        "N_max": 110,
+        "Q_estrella": -80456.00000000012,
+        "cobertura_probada": true,
+        "calidad_probada": false,
+        "desempate_aplicado": false,
+        "huella_plan": "425159c2fe7d",
+        "etapas": [
+          {
+            "etapa": "1_cobertura",
+            "estado": "integer optimal solution",
+            "factible": true,
+            "optimo": true,
+            "tolerancia_alcanzada": true,
+            "optimo_exacto_segun_solver": true,
+            "brecha_relativa": 0.0,
+            "tiempo_s": 1.728646993637085,
+            "tiempo_cplex_s": 1.728646993637085,
+            "tiempo_monotono_s": 1.7333130830083974,
+            "diferencia_tiempos_s": -0.00466608937131241,
+            "revision_tiempo_recomendada": false,
+            "objetivo": 110.0
+          },
+          {
+            "etapa": "2_calidad",
+            "estado": "time limit exceeded",
+            "factible": true,
+            "optimo": false,
+            "tolerancia_alcanzada": false,
+            "optimo_exacto_segun_solver": false,
+            "brecha_relativa": 0.029310579984605192,
+            "tiempo_s": 1799.3990151882172,
+            "tiempo_cplex_s": 1799.3990151882172,
+            "tiempo_monotono_s": 1799.3739243750024,
+            "diferencia_tiempos_s": 0.025090813214774244,
+            "revision_tiempo_recomendada": false,
+            "objetivo": -80456.00000000012
+          }
+        ],
+        "solver": {
+          "brecha_relativa": 0.005,
+          "brecha_absoluta": 1.0,
+          "tiempo_limite_s": null,
+          "tiempo_total_s": 1800.0,
+          "reloj": "pared",
+          "hilos": 4,
+          "semilla": 1
+        }
+      },
+      "por_categoria_nuevos": {
+        "Senior": {
+          "integrantes": 6,
+          "minimo": 30000,
+          "maximo": 32200,
+          "promedio": 31166.67,
+          "dispersion": 2200,
+          "con_reservas_nuevas": 6
+        },
+        "SemiSenior": {
+          "integrantes": 7,
+          "minimo": 19000,
+          "maximo": 19600,
+          "promedio": 19377.14,
+          "dispersion": 600,
+          "con_reservas_nuevas": 7
+        },
+        "Initial": {
+          "integrantes": 4,
+          "minimo": 18000,
+          "maximo": 18000,
+          "promedio": 18000.0,
+          "dispersion": 0,
+          "con_reservas_nuevas": 4
+        }
+      },
+      "por_categoria_acumulado": {
+        "Senior": {
+          "minimo": 105800.0,
+          "maximo": 106600.0,
+          "promedio": 106186.66666666667,
+          "dispersion": 800.0
+        },
+        "SemiSenior": {
+          "minimo": 73100.0,
+          "maximo": 73440.0,
+          "promedio": 73254.28571428571,
+          "dispersion": 340.0
+        },
+        "Initial": {
+          "minimo": 68200.0,
+          "maximo": 68480.0,
+          "promedio": 68350.0,
+          "dispersion": 280.0
+        }
+      },
+      "participacion": 17
+    }
+  ],
+  "instructores": {
+    "S1": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17600,
+      "ingreso_periodo_2": 26400,
+      "ingreso_periodo_3": 30400,
+      "ingreso_periodo_4": 32200,
+      "acumulado": 106600.0
+    },
+    "S2": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17800,
+      "ingreso_periodo_2": 26000,
+      "ingreso_periodo_3": 32000,
+      "ingreso_periodo_4": 30000,
+      "acumulado": 105800.0
+    },
+    "S3": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16800,
+      "ingreso_periodo_2": 27200,
+      "ingreso_periodo_3": 30400,
+      "ingreso_periodo_4": 32000,
+      "acumulado": 106400.0
+    },
+    "S4": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 28000,
+      "ingreso_periodo_3": 31200,
+      "ingreso_periodo_4": 31200,
+      "acumulado": 106400.0
+    },
+    "S5": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 27600,
+      "ingreso_periodo_3": 31200,
+      "ingreso_periodo_4": 31200,
+      "acumulado": 106000.0
+    },
+    "S6": {
+      "categoria": "Senior",
+      "ingreso_periodo_1": 17920,
+      "ingreso_periodo_2": 25600,
+      "ingreso_periodo_3": 32000,
+      "ingreso_periodo_4": 30400,
+      "acumulado": 105920.0
+    },
+    "SS1": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20000,
+      "ingreso_periodo_3": 18040,
+      "ingreso_periodo_4": 19200,
+      "acumulado": 73240.0
+    },
+    "SS2": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20100,
+      "ingreso_periodo_3": 17400,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73100.0
+    },
+    "SS3": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16600,
+      "ingreso_periodo_2": 19600,
+      "ingreso_periodo_3": 17600,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73400.0
+    },
+    "SS4": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16300,
+      "ingreso_periodo_2": 19760,
+      "ingreso_periodo_3": 17600,
+      "ingreso_periodo_4": 19600,
+      "acumulado": 73260.0
+    },
+    "SS5": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16000,
+      "ingreso_periodo_2": 20100,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19000,
+      "acumulado": 73100.0
+    },
+    "SS6": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 15840,
+      "ingreso_periodo_2": 20200,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19200,
+      "acumulado": 73240.0
+    },
+    "SS7": {
+      "categoria": "SemiSenior",
+      "ingreso_periodo_1": 16400,
+      "ingreso_periodo_2": 19600,
+      "ingreso_periodo_3": 18000,
+      "ingreso_periodo_4": 19440,
+      "acumulado": 73440.0
+    },
+    "I1": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15280,
+      "ingreso_periodo_2": 18000,
+      "ingreso_periodo_3": 17200,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68480.0
+    },
+    "I2": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15200,
+      "ingreso_periodo_2": 18400,
+      "ingreso_periodo_3": 16800,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68400.0
+    },
+    "I3": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15200,
+      "ingreso_periodo_2": 18800,
+      "ingreso_periodo_3": 16200,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68200.0
+    },
+    "I4": {
+      "categoria": "Initial",
+      "ingreso_periodo_1": 15160,
+      "ingreso_periodo_2": 18400,
+      "ingreso_periodo_3": 16760,
+      "ingreso_periodo_4": 18000,
+      "acumulado": 68320.0
+    }
+  },
+  "trayectoria": {
+    "reservas_cubiertas": 359,
+    "alumnos_atendidos": 891,
+    "cobertura_probada_todos": true,
+    "minimo_acumulado_final": 68200.0,
+    "dispersion_acumulada_final": 1420.0,
+    "calidad_en_tolerancia": 0,
+    "T_total": 652,
+    "M_total": 89,
+    "F_total": 1.2222220000000001,
+    "U_total": 1,
+    "Def_total": 0.0,
+    "s_R_total": 0
+  },
+  "incidencias_reloj": [],
+  "comparacion_sin_incidencias_de_reloj": true,
+  "nota": "Pesos fijos: real1 y real2 fueron datos de desarrollo; real3 y real4 aportan demandas adicionales. La cobertura máxima por quincena es condicional al estado recibido, no óptima conjunta. T y M incluyen extensiones de reservas nuevas; M cuenta días-sesión, no días individuales sumados. No reconstruye operación real observada ni demuestra generalización con cuatro períodos.",
+  "fuentes_sha256": {
+    "periodo_1/ejecucion.json": "1cabd6e314187f386d33a294e84077bde31e0825a1df6e08b2321b23feae39cf",
+    "periodo_1/entrada.json": "4440db8de9a05f1c734244ed2917cc06fed38a9c4f98132509423766c311b9fa",
+    "periodo_1/siguiente.json": "2971c8c82a71fc92a3bfa4857848d6ea05afd3d302a689c56e72ecd0978822a7",
+    "periodo_1/reporte.json": "3c2c582282ead99853ef04ab1ef33e56f15403e96c309684cb274a76d1d08488",
+    "periodo_2/ejecucion.json": "0a9c90d1a1075f9a7d81f2140ed4e51b580c5d8ca3e86cb71fabaf62a4845ed0",
+    "periodo_2/entrada.json": "536ef4f0c1e4d382dabb6c84ea3163ab3fd815a538fbd99eb5e444fa5e610b43",
+    "periodo_2/siguiente.json": "6223f56c6584da2705ff63313a98af15b72664ccfeb4a686b1455bed3a83a3af",
+    "periodo_2/reporte.json": "a6c6e23146c0e74d722007422f228fdb9128ff487ffbcccaa95202bdaea75da1",
+    "periodo_3/ejecucion.json": "eabafc71693e0331866ad21cb5827106c3b9bdde8fbfdb6635ed468482d73ccc",
+    "periodo_3/entrada.json": "155618224fa5b637768b94c72d5ac412306e0621cc65dd0339703485aa0eeb93",
+    "periodo_3/siguiente.json": "6bae717934a8d2c7b6f45a0fd52b9203cdf2a653285d565f330b2fa2ea5bb9ff",
+    "periodo_3/reporte.json": "01edfbc541d68fdf2a979f47695aa9cb53673001d51011b1a0359097b7e4edb5",
+    "periodo_4/ejecucion.json": "6d4712ab0843b64a51dd1746fafb9ddc928ecfd45590a8a3f0fb8e2e3ad9b44e",
+    "periodo_4/entrada.json": "454567a11c9cd06bac7b02ec9d0fdccddabe4365e16772b495228de2280dceb5",
+    "periodo_4/siguiente.json": "57007b1dcacc225b3fe6e37e05f3d96389ef5605172394ea29969d7e39d55086",
+    "periodo_4/reporte.json": "78154d4fcb81cfb04e309b2378c7341e92014f91f5a5a6cd75f2f3bd258fede2"
+  }
+}

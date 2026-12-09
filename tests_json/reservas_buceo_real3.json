@@ -1,0 +1,1015 @@
+{
+  "instructores": [
+    {
+      "id": "S1",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H033",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "056"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "S2",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H033",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "057"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "S3",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "S4",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "S5",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H036",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "063"
+        },
+        {
+          "dia": 2,
+          "sesion": "H036",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "063"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "S6",
+      "categoria": "Senior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H036",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "064"
+        },
+        {
+          "dia": 2,
+          "sesion": "H036",
+          "curso": "OW",
+          "alumnos": 4,
+          "grupo": "064"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS1",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -2,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS2",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H037",
+          "curso": "AOW",
+          "alumnos": 1,
+          "grupo": "065"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS3",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS4",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -3,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS5",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS6",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -3,
+        -2,
+        -1
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "SS7",
+      "categoria": "SemiSenior",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "I1",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "I2",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "I3",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H033",
+          "curso": "OW",
+          "alumnos": 2,
+          "grupo": "058"
+        }
+      ],
+      "descanso_obligatorio": []
+    },
+    {
+      "id": "I4",
+      "categoria": "Initial",
+      "no_disponible": [],
+      "historial_trabajo": [
+        -5,
+        -4,
+        -3,
+        -1,
+        0
+      ],
+      "trabajo_previo": [
+        {
+          "dia": 1,
+          "sesion": "H033",
+          "curso": "OW",
+          "alumnos": 2,
+          "grupo": "055"
+        }
+      ],
+      "descanso_obligatorio": []
+    }
+  ],
+  "grupos": [
+    {
+      "id": "01",
+      "alumnos": 4,
+      "inicio": 1,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "02",
+      "alumnos": 2,
+      "inicio": 1,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "03",
+      "alumnos": 4,
+      "inicio": 1,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "04",
+      "alumnos": 4,
+      "inicio": 1,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "05",
+      "alumnos": 3,
+      "inicio": 1,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "96",
+      "alumnos": 2,
+      "inicio": 1,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "06",
+      "alumnos": 4,
+      "inicio": 1,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "07",
+      "alumnos": 3,
+      "inicio": 2,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "08",
+      "alumnos": 1,
+      "inicio": 2,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "09",
+      "alumnos": 4,
+      "inicio": 2,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "10",
+      "alumnos": 2,
+      "inicio": 2,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "11",
+      "alumnos": 2,
+      "inicio": 2,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "12",
+      "alumnos": 1,
+      "inicio": 2,
+      "ruta": [
+        "AOW"
+      ]
+    },
+    {
+      "id": "13",
+      "alumnos": 3,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "14",
+      "alumnos": 4,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "15",
+      "alumnos": 2,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "97",
+      "alumnos": 2,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "16",
+      "alumnos": 2,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "17",
+      "alumnos": 2,
+      "inicio": 3,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "18",
+      "alumnos": 2,
+      "inicio": 3,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "19",
+      "alumnos": 1,
+      "inicio": 3,
+      "ruta": [
+        "AOW"
+      ]
+    },
+    {
+      "id": "20",
+      "alumnos": 1,
+      "inicio": 4,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "21",
+      "alumnos": 2,
+      "inicio": 5,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "22",
+      "alumnos": 4,
+      "inicio": 5,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "23",
+      "alumnos": 2,
+      "inicio": 5,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "24",
+      "alumnos": 4,
+      "inicio": 5,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "25",
+      "alumnos": 4,
+      "inicio": 5,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "26",
+      "alumnos": 4,
+      "inicio": 5,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "27",
+      "alumnos": 4,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "28",
+      "alumnos": 4,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "29",
+      "alumnos": 2,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "30",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "31",
+      "alumnos": 4,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "32",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "33",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "34",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "35",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "36",
+      "alumnos": 2,
+      "inicio": 6,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "37",
+      "alumnos": 2,
+      "inicio": 6,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "38",
+      "alumnos": 3,
+      "inicio": 6,
+      "ruta": [
+        "AOW"
+      ]
+    }, 
+    {
+      "id": "39",
+      "alumnos": 2,
+      "inicio": 7,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "40",
+      "alumnos": 4,
+      "inicio": 7,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "41",
+      "alumnos": 4,
+      "inicio": 7,
+      "ruta": [
+    "OW"
+      ]
+    },
+    {
+      "id": "42",
+      "alumnos": 2,
+      "inicio": 7,
+      "ruta": [
+    "OW", "AOW"
+      ]
+    }, 
+    {
+      "id": "43",
+      "alumnos": 3,
+      "inicio": 8,
+      "ruta": [
+    "BD"
+      ]
+    },
+    {
+      "id": "44",
+      "alumnos": 4,
+      "inicio": 8,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "45",
+      "alumnos": 4,
+      "inicio": 8,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "46",
+      "alumnos": 3,
+      "inicio": 8,
+      "ruta": [
+        "AOW"
+      ]
+    }, 
+    {
+      "id": "47",
+      "alumnos": 3,
+      "inicio": 8,
+      "ruta": [
+        "AOW"
+      ]
+    }, 
+    {
+      "id": "48",
+      "alumnos": 3,
+      "inicio": 8,
+      "ruta": [
+        "OW", "AOW"
+      ]
+    }, 
+    {
+      "id": "49",
+      "alumnos": 4,
+      "inicio": 9,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "50",
+      "alumnos": 2,
+      "inicio": 9,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "51",
+      "alumnos": 2,
+      "inicio": 9,
+      "ruta": [
+        "BD"
+      ]
+    },
+     {
+      "id": "52",
+      "alumnos": 4,
+      "inicio": 9,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "53",
+      "alumnos": 2,
+      "inicio": 9,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "54",
+      "alumnos": 3,
+      "inicio": 9,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "55",
+      "alumnos": 2,
+      "inicio": 9,
+      "ruta": [
+        "AOW"
+      ]
+    }, 
+    {
+      "id": "56",
+      "alumnos": 2,
+      "inicio": 10,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "57",
+      "alumnos": 2,
+      "inicio": 10,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "58",
+      "alumnos": 3,
+      "inicio": 10,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "59",
+      "alumnos": 4,
+      "inicio": 10,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "60",
+      "alumnos": 3,
+      "inicio": 10,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "61",
+      "alumnos": 2,
+      "inicio": 10,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "62",
+      "alumnos": 4,
+      "inicio": 11,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "63",
+      "alumnos": 3,
+      "inicio": 11,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "64",
+      "alumnos": 1,
+      "inicio": 11,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "65",
+      "alumnos": 3,
+      "inicio": 11,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "66",
+      "alumnos": 3,
+      "inicio": 11,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "67",
+      "alumnos": 4,
+      "inicio": 11,
+      "ruta": [
+        "AOW"
+      ]
+    },
+    {
+      "id": "68",
+      "alumnos": 2,
+      "inicio": 12,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "69",
+      "alumnos": 4,
+      "inicio": 12,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "70",
+      "alumnos": 3,
+      "inicio": 12,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "71",
+      "alumnos": 2,
+      "inicio": 12,
+      "ruta": [
+        "BD"
+      ]
+    },
+    {
+      "id": "72",
+      "alumnos": 4,
+      "inicio": 12,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "73",
+      "alumnos": 2,
+      "inicio": 12,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "74",
+      "alumnos": 3,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    },
+    {
+      "id": "75",
+      "alumnos": 3,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "76",
+      "alumnos": 3,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "77",
+      "alumnos": 3,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "78",
+      "alumnos": 2,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "79",
+      "alumnos": 1,
+      "inicio": 13,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "80",
+      "alumnos": 1,
+      "inicio": 13,
+      "ruta": [
+        "AOW"
+      ]
+    }, 
+    {
+      "id": "81",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "82",
+      "alumnos": 3,
+      "inicio": 14,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "83",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "BD"
+      ]
+    }, 
+    {
+      "id": "84",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "85",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "86",
+      "alumnos": 1,
+      "inicio": 14,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "87",
+      "alumnos": 1,
+      "inicio": 14,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "88",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "OW"
+      ]
+    }, 
+    {
+      "id": "89",
+      "alumnos": 2,
+      "inicio": 14,
+      "ruta": [
+        "AOW"
+      ]
+    }
+  ],
+  "ingreso_minimo_general": 16000.0
+}

@@ -1,0 +1,15 @@
+{
+  "fuente": "Captura aportada por la autora en el chat",
+  "fecha_aporte": "2026-12-04",
+  "periodo_representado": null,
+  "leyenda_colores": null,
+  "captura_sha256": "f6fe1880cda7d69a4946142b5df1cd6620187ff5cef8bbd85fb9f5223e3fce01",
+  "modificacion_imagen": false,
+  "aclaraciones_autora": [
+    "Las mentorías no existían en el funcionamiento histórico descrito.",
+    "Las celdas vacías son días libres; en muchos casos no se distingue si se solicitaron o no se asignó trabajo.",
+    "Al obtenerse los datos no se seguía el régimen de reglas incorporado al modelo, por ejemplo los descansos obligatorios."
+  ],
+  "alcance": "Ilustración cualitativa; no prueba de desigualdad salarial ni referencia cuantitativa de mejora.",
+  "correspondencia_con_real1_real4": "No establecida"
+}

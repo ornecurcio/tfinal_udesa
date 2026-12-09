@@ -1,0 +1,42 @@
+{
+  "originales_sha256": {
+    "tests_json/reservas_buceo_real1.json": "7be7865abd1f673cb08dda281105b4f70efa8f5fb0e5d612afabaacd9895e047",
+    "tests_json/reservas_buceo_real2.json": "a70d803db4331098e34f8f57ba6b9517c348b4957321c38af3bee8bc28a27ff6",
+    "tests_json/reservas_buceo_real3.json": "445f63a11a80a755df10cdd25af4eeb70c78c6aee882de1722bd8fd5e8ad04bd",
+    "tests_json/reservas_buceo_real4.json": "3b3ff458b270263a5b3679cd7dab9c80537ef8a622907243f4df44235f64ebc6"
+  },
+  "archivos_separados_sha256": {
+    "reservas_real4.json": "fd460e15aa1816237dee2b6989b23ccf28aec1441dbb6ff3328d185280ae53b8",
+    "reservas_real2.json": "20802466c6ffb5de31691869007ad9e0f795ee58960edba012e03fd8d936c189",
+    "reservas_real3.json": "cbde83e7974480da64fc2288e0a845e11d4c621b9e26eb684cd076f6aa710a28",
+    "instructores_iniciales.json": "5667cd46c39929f48698a89b49d09f83b10296e71742373de5c7109643998e1c",
+    "reservas_real1.json": "4f8885db74808c6078862493ed72b45de7bf003b4b3d6e29bfdafc7da91c716c"
+  },
+  "resumen": [
+    {
+      "periodo": 1,
+      "reservas": 65,
+      "alumnos": 161,
+      "piso": 15000
+    },
+    {
+      "periodo": 2,
+      "reservas": 94,
+      "alumnos": 233,
+      "piso": 16000.0
+    },
+    {
+      "periodo": 3,
+      "reservas": 91,
+      "alumnos": 246,
+      "piso": 16000.0
+    },
+    {
+      "periodo": 4,
+      "reservas": 110,
+      "alumnos": 255,
+      "piso": 18000.0
+    }
+  ],
+  "nota": "Estado inicial real1 con acumulado explícito cero. Reservas y pisos preservados; los estados posteriores se generan al resolver, no se copian de las entradas integradas antiguas."
+}

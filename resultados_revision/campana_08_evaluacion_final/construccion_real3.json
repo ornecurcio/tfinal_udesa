@@ -1,0 +1,543 @@
+{
+  "cambios": {
+    "S1": {
+      "historial_trabajo": {
+        "original_real3": [
+          -4,
+          -3,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -3,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H033",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "056"
+          }
+        ],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H037",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupos": [
+              "84",
+              "85"
+            ],
+            "alumnos_por_grupo": {
+              "84": 2,
+              "85": 2
+            }
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 44000.0
+      }
+    },
+    "S2": {
+      "historial_trabajo": {
+        "original_real3": [
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H033",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "057"
+          }
+        ],
+        "usado": []
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 43800.0
+      }
+    },
+    "S3": {
+      "historial_trabajo": {
+        "original_real3": [
+          -2,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 44000.0
+      }
+    },
+    "S4": {
+      "historial_trabajo": {
+        "original_real3": [],
+        "usado": [
+          -5,
+          -4,
+          -3
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 44000.0
+      }
+    },
+    "S5": {
+      "historial_trabajo": {
+        "original_real3": [
+          -1,
+          0
+        ],
+        "usado": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H036",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "063"
+          },
+          {
+            "dia": 2,
+            "sesion": "H036",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "063"
+          }
+        ],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H037",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "86"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 43600.0
+      }
+    },
+    "S6": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -3,
+          -2,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -1
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H036",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "064"
+          },
+          {
+            "dia": 2,
+            "sesion": "H036",
+            "curso": "OW",
+            "alumnos": 4,
+            "grupo": "064"
+          }
+        ],
+        "usado": []
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 43520.0
+      }
+    },
+    "SS1": {
+      "historial_trabajo": {
+        "original_real3": [
+          -4,
+          -3,
+          -2,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "91"
+          },
+          {
+            "dia": 2,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "91"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36000.0
+      }
+    },
+    "SS2": {
+      "historial_trabajo": {
+        "original_real3": [
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -3,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H037",
+            "curso": "AOW",
+            "alumnos": 1,
+            "grupo": "065"
+          }
+        ],
+        "usado": []
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36100.0
+      }
+    },
+    "SS3": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "usado": [
+          -5,
+          -4,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36200.0
+      }
+    },
+    "SS4": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -3,
+          -1,
+          0
+        ],
+        "usado": [
+          -4,
+          -3,
+          -2,
+          -1
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36060.0
+      }
+    },
+    "SS5": {
+      "historial_trabajo": {
+        "original_real3": [
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36100.0
+      }
+    },
+    "SS6": {
+      "historial_trabajo": {
+        "original_real3": [
+          -3,
+          -2,
+          -1
+        ],
+        "usado": [
+          -3,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "89"
+          },
+          {
+            "dia": 2,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "89"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36040.0
+      }
+    },
+    "SS7": {
+      "historial_trabajo": {
+        "original_real3": [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "usado": [
+          -3,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "90"
+          },
+          {
+            "dia": 2,
+            "sesion": "H039",
+            "curso": "OW",
+            "alumnos": 3,
+            "grupo": "90"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 36000.0
+      }
+    },
+    "I1": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0
+        ],
+        "usado": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H037",
+            "curso": "OW",
+            "alumnos": 2,
+            "grupo": "83"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 33280.0
+      }
+    },
+    "I2": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -2,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [],
+        "usado": [
+          {
+            "dia": 1,
+            "sesion": "H040",
+            "curso": "AOW",
+            "alumnos": 2,
+            "grupo": "92"
+          }
+        ]
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 33600.0
+      }
+    },
+    "I3": {
+      "historial_trabajo": {
+        "original_real3": [
+          -3,
+          -2,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H033",
+            "curso": "OW",
+            "alumnos": 2,
+            "grupo": "058"
+          }
+        ],
+        "usado": []
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 34000.0
+      }
+    },
+    "I4": {
+      "historial_trabajo": {
+        "original_real3": [
+          -5,
+          -4,
+          -3,
+          -1,
+          0
+        ],
+        "usado": [
+          -5,
+          -4,
+          -2,
+          -1,
+          0
+        ]
+      },
+      "trabajo_previo": {
+        "original_real3": [
+          {
+            "dia": 1,
+            "sesion": "H033",
+            "curso": "OW",
+            "alumnos": 2,
+            "grupo": "055"
+          }
+        ],
+        "usado": []
+      },
+      "ingreso_acumulado": {
+        "original_real3": null,
+        "usado": 33560.0
+      }
+    }
+  },
+  "origen_saldos": "periodo_2/siguiente.json",
+  "origen_demanda": "real3_original.json",
+  "siguiente_anterior_sha256": "6223f56c6584da2705ff63313a98af15b72664ccfeb4a686b1455bed3a83a3af"
+}

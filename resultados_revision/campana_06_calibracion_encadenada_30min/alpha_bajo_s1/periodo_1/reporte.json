@@ -1,0 +1,2438 @@
+{
+  "timestamp_corrida": "2026-12-01T23:56:29.361467+00:00",
+  "fecha_hora_local": "2026-12-01T20:56:29-03:00",
+  "zona_horaria_reporte": "America/Argentina/Salta",
+  "estado": "1_cobertura: integer optimal solution | 2_calidad: time limit exceeded",
+  "optimo": false,
+  "factibilidad_verificada": true,
+  "tolerancias_alcanzadas": false,
+  "optimo_exacto_segun_solver": false,
+  "confiable": false,
+  "cobertura_probada": true,
+  "reservas_totales": 65,
+  "reservas_cubiertas": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065"
+  ],
+  "reservas_pendientes": [],
+  "alumnos_atendidos": 161,
+  "alumnos_sin_atender": 0,
+  "pendientes_detalle": [],
+  "instructores": {
+    "S1": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 16800,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 16800.0,
+      "dias_nuevos_totales": 5,
+      "jornadas_efectivas_sesiones": 5,
+      "dias_trabajados_quincena": [
+        4,
+        5,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 4,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "019",
+          "alumnos": 4
+        },
+        {
+          "grupo": "056",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "S2": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 17800,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 17800.0,
+      "dias_nuevos_totales": 6,
+      "jornadas_efectivas_sesiones": 6,
+      "dias_trabajados_quincena": [
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 5,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "025",
+          "alumnos": 4
+        },
+        {
+          "grupo": "038",
+          "alumnos": 3
+        },
+        {
+          "grupo": "057",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "S3": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 17600,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 17600.0,
+      "dias_nuevos_totales": 7,
+      "jornadas_efectivas_sesiones": 7,
+      "dias_trabajados_quincena": [
+        7,
+        11,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 5,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "026",
+          "alumnos": 2
+        },
+        {
+          "grupo": "040",
+          "alumnos": 4
+        },
+        {
+          "grupo": "063",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "S4": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 17920,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 17920.0,
+      "dias_nuevos_totales": 5,
+      "jornadas_efectivas_sesiones": 5,
+      "dias_trabajados_quincena": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "jornadas_trabajadas_quincena": 5,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "dias_sin_trabajo_quincena": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "dias_libres_quincena": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "descansos_obligatorios_quincena": [
+        6
+      ],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "04",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "S5": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 17600,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 17600.0,
+      "dias_nuevos_totales": 6,
+      "jornadas_efectivas_sesiones": 6,
+      "dias_trabajados_quincena": [
+        4,
+        5,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 4,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "015",
+          "alumnos": 4
+        },
+        {
+          "grupo": "021",
+          "alumnos": 4
+        },
+        {
+          "grupo": "052",
+          "alumnos": 2
+        },
+        {
+          "grupo": "053",
+          "alumnos": 2
+        },
+        {
+          "grupo": "064",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "S6": {
+      "categoria": "Senior",
+      "ingresos_nuevos": 16800,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 16800.0,
+      "dias_nuevos_totales": 7,
+      "jornadas_efectivas_sesiones": 7,
+      "dias_trabajados_quincena": [
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 7,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "dias_libres_quincena": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "07",
+          "alumnos": 3
+        },
+        {
+          "grupo": "08",
+          "alumnos": 1
+        },
+        {
+          "grupo": "039",
+          "alumnos": 1
+        },
+        {
+          "grupo": "047",
+          "alumnos": 4
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS1": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 15300,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15300.0,
+      "dias_nuevos_totales": 7,
+      "jornadas_efectivas_sesiones": 7,
+      "dias_trabajados_quincena": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "jornadas_trabajadas_quincena": 7,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "dias_libres_quincena": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "010",
+          "alumnos": 3
+        },
+        {
+          "grupo": "036",
+          "alumnos": 3
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS2": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 15840,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15840.0,
+      "dias_nuevos_totales": 6,
+      "jornadas_efectivas_sesiones": 6,
+      "dias_trabajados_quincena": [
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "jornadas_trabajadas_quincena": 6,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        14
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        14
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        14
+      ],
+      "descansos_obligatorios_quincena": [
+        14
+      ],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "015",
+          "alumnos": 3
+        },
+        {
+          "grupo": "034",
+          "alumnos": 3
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS3": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 15600,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15600.0,
+      "dias_nuevos_totales": 7,
+      "jornadas_efectivas_sesiones": 7,
+      "dias_trabajados_quincena": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 7,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_libres_quincena": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "01",
+          "alumnos": 3
+        },
+        {
+          "grupo": "06",
+          "alumnos": 3
+        },
+        {
+          "grupo": "018",
+          "alumnos": 3
+        },
+        {
+          "grupo": "051",
+          "alumnos": 3
+        },
+        {
+          "grupo": "061",
+          "alumnos": 3
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS4": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 16000,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 16000.0,
+      "dias_nuevos_totales": 9,
+      "jornadas_efectivas_sesiones": 9,
+      "dias_trabajados_quincena": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "jornadas_trabajadas_quincena": 9,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        10,
+        14
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        10,
+        14
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        10,
+        14
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "016",
+          "alumnos": 3
+        },
+        {
+          "grupo": "028",
+          "alumnos": 2
+        },
+        {
+          "grupo": "041",
+          "alumnos": 2
+        },
+        {
+          "grupo": "042",
+          "alumnos": 1
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS5": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 16600,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 16600.0,
+      "dias_nuevos_totales": 9,
+      "jornadas_efectivas_sesiones": 9,
+      "dias_trabajados_quincena": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 8,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "dias_libres_quincena": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "03",
+          "alumnos": 3
+        },
+        {
+          "grupo": "022",
+          "alumnos": 3
+        },
+        {
+          "grupo": "054",
+          "alumnos": 3
+        },
+        {
+          "grupo": "065",
+          "alumnos": 1
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS6": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 15600,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15600.0,
+      "dias_nuevos_totales": 7,
+      "jornadas_efectivas_sesiones": 7,
+      "dias_trabajados_quincena": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 7,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        3,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "dias_sin_trabajo_quincena": [
+        3,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "dias_libres_quincena": [
+        3,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "02",
+          "alumnos": 3
+        },
+        {
+          "grupo": "05",
+          "alumnos": 3
+        },
+        {
+          "grupo": "017",
+          "alumnos": 3
+        },
+        {
+          "grupo": "031",
+          "alumnos": 2
+        },
+        {
+          "grupo": "032",
+          "alumnos": 1
+        },
+        {
+          "grupo": "060",
+          "alumnos": 3
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "SS7": {
+      "categoria": "SemiSenior",
+      "ingresos_nuevos": 15800,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15800.0,
+      "dias_nuevos_totales": 9,
+      "jornadas_efectivas_sesiones": 9,
+      "dias_trabajados_quincena": [
+        3,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 9,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "011",
+          "alumnos": 1
+        },
+        {
+          "grupo": "012",
+          "alumnos": 1
+        },
+        {
+          "grupo": "024",
+          "alumnos": 3
+        },
+        {
+          "grupo": "035",
+          "alumnos": 3
+        },
+        {
+          "grupo": "059",
+          "alumnos": 1
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "I1": {
+      "categoria": "Initial",
+      "ingresos_nuevos": 15160,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15160.0,
+      "dias_nuevos_totales": 9,
+      "jornadas_efectivas_sesiones": 9,
+      "dias_trabajados_quincena": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 9,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "descansos_obligatorios_quincena": [
+        10
+      ],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "020",
+          "alumnos": 2
+        },
+        {
+          "grupo": "048",
+          "alumnos": 2
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "I2": {
+      "categoria": "Initial",
+      "ingresos_nuevos": 15200,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15200.0,
+      "dias_nuevos_totales": 11,
+      "jornadas_efectivas_sesiones": 11,
+      "dias_trabajados_quincena": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 10,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        8,
+        12
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        8,
+        12
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        8,
+        12
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "013",
+          "alumnos": 2
+        },
+        {
+          "grupo": "023",
+          "alumnos": 2
+        },
+        {
+          "grupo": "027",
+          "alumnos": 2
+        },
+        {
+          "grupo": "033",
+          "alumnos": 2
+        },
+        {
+          "grupo": "055",
+          "alumnos": 2
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "I3": {
+      "categoria": "Initial",
+      "ingresos_nuevos": 15200,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15200.0,
+      "dias_nuevos_totales": 9,
+      "jornadas_efectivas_sesiones": 9,
+      "dias_trabajados_quincena": [
+        2,
+        3,
+        4,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 8,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "dias_libres_quincena": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "descansos_obligatorios_quincena": [],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "09",
+          "alumnos": 2
+        },
+        {
+          "grupo": "015",
+          "alumnos": 2
+        },
+        {
+          "grupo": "029",
+          "alumnos": 1
+        },
+        {
+          "grupo": "043",
+          "alumnos": 1
+        },
+        {
+          "grupo": "044",
+          "alumnos": 1
+        },
+        {
+          "grupo": "058",
+          "alumnos": 2
+        }
+      ],
+      "faltante_ingreso": 0.0
+    },
+    "I4": {
+      "categoria": "Initial",
+      "ingresos_nuevos": 15280,
+      "ingreso_acumulado_anterior": 0.0,
+      "ingreso_acumulado": 15280.0,
+      "dias_nuevos_totales": 11,
+      "jornadas_efectivas_sesiones": 11,
+      "dias_trabajados_quincena": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "jornadas_trabajadas_quincena": 11,
+      "dias_trabajo_heredado_en_quincena": [],
+      "descansos_quincena": [
+        1,
+        2,
+        8
+      ],
+      "dias_sin_trabajo_quincena": [
+        1,
+        2,
+        8
+      ],
+      "dias_libres_quincena": [
+        1,
+        2,
+        8
+      ],
+      "descansos_obligatorios_quincena": [
+        8
+      ],
+      "otras_indisponibilidades_quincena": [],
+      "asignaciones": [
+        {
+          "grupo": "014",
+          "alumnos": 1
+        },
+        {
+          "grupo": "030",
+          "alumnos": 2
+        },
+        {
+          "grupo": "037",
+          "alumnos": 2
+        },
+        {
+          "grupo": "045",
+          "alumnos": 1
+        },
+        {
+          "grupo": "046",
+          "alumnos": 1
+        },
+        {
+          "grupo": "049",
+          "alumnos": 1
+        },
+        {
+          "grupo": "050",
+          "alumnos": 1
+        },
+        {
+          "grupo": "062",
+          "alumnos": 2
+        }
+      ],
+      "faltante_ingreso": 0.0
+    }
+  },
+  "por_categoria": {
+    "Senior": {
+      "integrantes": 6,
+      "minimo": 16800,
+      "maximo": 17920,
+      "promedio": 17420.0,
+      "dispersion": 1120,
+      "con_reservas_nuevas": 6
+    },
+    "SemiSenior": {
+      "integrantes": 7,
+      "minimo": 15300,
+      "maximo": 16600,
+      "promedio": 15820.0,
+      "dispersion": 1300,
+      "con_reservas_nuevas": 7
+    },
+    "Initial": {
+      "integrantes": 4,
+      "minimo": 15160,
+      "maximo": 15280,
+      "promedio": 15210.0,
+      "dispersion": 120,
+      "con_reservas_nuevas": 4
+    }
+  },
+  "criterio_equidad": "ingresos_acumulados",
+  "ingreso_minimo_global": 15160.0,
+  "ingreso_minimo_nuevas_reservas": 15160,
+  "equidad_acumulada": {
+    "alcance": "Todas las quincenas desde el inicio del registro, sin ventana móvil.",
+    "reconocimiento": "Importe completo de cada reserva nueva al aceptarla; la herencia no se suma otra vez.",
+    "inicio_registro_en_cero": [],
+    "minimo_anterior": 0.0,
+    "dispersion_anterior": 0.0,
+    "mejora_minimo": 15160.0,
+    "cambio_dispersion": 2540.0,
+    "calidad_centrada_en_historial": true,
+    "piso_y_jerarquia": "ingresos_nuevos"
+  },
+  "por_categoria_acumulado": {
+    "Senior": {
+      "minimo": 16800.0,
+      "maximo": 17920.0,
+      "promedio": 17420.0,
+      "dispersion": 1120.0
+    },
+    "SemiSenior": {
+      "minimo": 15300.0,
+      "maximo": 16600.0,
+      "promedio": 15820.0,
+      "dispersion": 1300.0
+    },
+    "Initial": {
+      "minimo": 15160.0,
+      "maximo": 15280.0,
+      "promedio": 15210.0,
+      "dispersion": 120.0
+    }
+  },
+  "sesiones": [
+    {
+      "id": "H001",
+      "reservas": [
+        "01",
+        "02"
+      ],
+      "inicio": 1,
+      "fin": 1,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 6,
+      "equipo": {
+        "SS3": {
+          "alumnos": 3,
+          "por_reserva": {
+            "01": 3
+          }
+        },
+        "SS6": {
+          "alumnos": 3,
+          "por_reserva": {
+            "02": 3
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H002",
+      "reservas": [
+        "03"
+      ],
+      "inicio": 1,
+      "fin": 3,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 3,
+      "equipo": {
+        "SS5": {
+          "alumnos": 3,
+          "por_reserva": {
+            "03": 3
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H003",
+      "reservas": [
+        "04"
+      ],
+      "inicio": 1,
+      "fin": 5,
+      "ruta": [
+        "OW",
+        "AOW"
+      ],
+      "alumnos": 4,
+      "equipo": {
+        "S4": {
+          "alumnos": 4,
+          "por_reserva": {
+            "04": 4
+          }
+        }
+      },
+      "jornadas_instructores": 5
+    },
+    {
+      "id": "H004",
+      "reservas": [
+        "05",
+        "06"
+      ],
+      "inicio": 2,
+      "fin": 2,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 6,
+      "equipo": {
+        "SS3": {
+          "alumnos": 3,
+          "por_reserva": {
+            "06": 3
+          }
+        },
+        "SS6": {
+          "alumnos": 3,
+          "por_reserva": {
+            "05": 3
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H005",
+      "reservas": [
+        "07",
+        "08"
+      ],
+      "inicio": 2,
+      "fin": 4,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 4,
+      "equipo": {
+        "S6": {
+          "alumnos": 4,
+          "por_reserva": {
+            "07": 3,
+            "08": 1
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H006",
+      "reservas": [
+        "09"
+      ],
+      "inicio": 2,
+      "fin": 3,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I3": {
+          "alumnos": 2,
+          "por_reserva": {
+            "09": 2
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H007",
+      "reservas": [
+        "010"
+      ],
+      "inicio": 2,
+      "fin": 5,
+      "ruta": [
+        "BD",
+        "OW"
+      ],
+      "alumnos": 3,
+      "equipo": {
+        "SS1": {
+          "alumnos": 3,
+          "por_reserva": {
+            "010": 3
+          }
+        }
+      },
+      "jornadas_instructores": 4
+    },
+    {
+      "id": "H008",
+      "reservas": [
+        "011",
+        "012"
+      ],
+      "inicio": 3,
+      "fin": 3,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "SS7": {
+          "alumnos": 2,
+          "por_reserva": {
+            "011": 1,
+            "012": 1
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H009",
+      "reservas": [
+        "013"
+      ],
+      "inicio": 3,
+      "fin": 5,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I2": {
+          "alumnos": 2,
+          "por_reserva": {
+            "013": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H010",
+      "reservas": [
+        "014"
+      ],
+      "inicio": 3,
+      "fin": 7,
+      "ruta": [
+        "OW",
+        "AOW"
+      ],
+      "alumnos": 1,
+      "equipo": {
+        "I4": {
+          "alumnos": 1,
+          "por_reserva": {
+            "014": 1
+          }
+        }
+      },
+      "jornadas_instructores": 5
+    },
+    {
+      "id": "H011",
+      "reservas": [
+        "015"
+      ],
+      "inicio": 4,
+      "fin": 4,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 9,
+      "equipo": {
+        "S5": {
+          "alumnos": 4,
+          "por_reserva": {
+            "015": 4
+          }
+        },
+        "SS2": {
+          "alumnos": 3,
+          "por_reserva": {
+            "015": 3
+          }
+        },
+        "I3": {
+          "alumnos": 2,
+          "por_reserva": {
+            "015": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H012",
+      "reservas": [
+        "016",
+        "017",
+        "018"
+      ],
+      "inicio": 4,
+      "fin": 6,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 9,
+      "equipo": {
+        "SS3": {
+          "alumnos": 3,
+          "por_reserva": {
+            "018": 3
+          }
+        },
+        "SS4": {
+          "alumnos": 3,
+          "por_reserva": {
+            "016": 3
+          }
+        },
+        "SS6": {
+          "alumnos": 3,
+          "por_reserva": {
+            "017": 3
+          }
+        }
+      },
+      "jornadas_instructores": 9
+    },
+    {
+      "id": "H013",
+      "reservas": [
+        "019"
+      ],
+      "inicio": 4,
+      "fin": 5,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 4,
+      "equipo": {
+        "S1": {
+          "alumnos": 4,
+          "por_reserva": {
+            "019": 4
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H014",
+      "reservas": [
+        "020"
+      ],
+      "inicio": 4,
+      "fin": 9,
+      "ruta": [
+        "BD",
+        "OW",
+        "AOW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I1": {
+          "alumnos": 2,
+          "por_reserva": {
+            "020": 2
+          }
+        }
+      },
+      "jornadas_instructores": 6
+    },
+    {
+      "id": "H015",
+      "reservas": [
+        "021"
+      ],
+      "inicio": 5,
+      "fin": 5,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 4,
+      "equipo": {
+        "S5": {
+          "alumnos": 4,
+          "por_reserva": {
+            "021": 4
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H016",
+      "reservas": [
+        "022"
+      ],
+      "inicio": 5,
+      "fin": 7,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 3,
+      "equipo": {
+        "SS5": {
+          "alumnos": 3,
+          "por_reserva": {
+            "022": 3
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H017",
+      "reservas": [
+        "023"
+      ],
+      "inicio": 6,
+      "fin": 6,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I2": {
+          "alumnos": 2,
+          "por_reserva": {
+            "023": 2
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H018",
+      "reservas": [
+        "024"
+      ],
+      "inicio": 6,
+      "fin": 8,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 3,
+      "equipo": {
+        "SS7": {
+          "alumnos": 3,
+          "por_reserva": {
+            "024": 3
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H019",
+      "reservas": [
+        "025",
+        "026",
+        "027"
+      ],
+      "inicio": 7,
+      "fin": 7,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 8,
+      "equipo": {
+        "S2": {
+          "alumnos": 4,
+          "por_reserva": {
+            "025": 4
+          }
+        },
+        "S3": {
+          "alumnos": 2,
+          "por_reserva": {
+            "026": 2
+          }
+        },
+        "I2": {
+          "alumnos": 2,
+          "por_reserva": {
+            "027": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H020",
+      "reservas": [
+        "028"
+      ],
+      "inicio": 7,
+      "fin": 9,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "SS4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "028": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H021",
+      "reservas": [
+        "029"
+      ],
+      "inicio": 8,
+      "fin": 8,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 1,
+      "equipo": {
+        "I3": {
+          "alumnos": 1,
+          "por_reserva": {
+            "029": 1
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H022",
+      "reservas": [
+        "030",
+        "031",
+        "032"
+      ],
+      "inicio": 9,
+      "fin": 9,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 5,
+      "equipo": {
+        "SS6": {
+          "alumnos": 3,
+          "por_reserva": {
+            "031": 2,
+            "032": 1
+          }
+        },
+        "I4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "030": 2
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H023",
+      "reservas": [
+        "033"
+      ],
+      "inicio": 9,
+      "fin": 11,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I2": {
+          "alumnos": 2,
+          "por_reserva": {
+            "033": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H024",
+      "reservas": [
+        "034"
+      ],
+      "inicio": 9,
+      "fin": 13,
+      "ruta": [
+        "OW",
+        "AOW"
+      ],
+      "alumnos": 3,
+      "equipo": {
+        "SS2": {
+          "alumnos": 3,
+          "por_reserva": {
+            "034": 3
+          }
+        }
+      },
+      "jornadas_instructores": 5
+    },
+    {
+      "id": "H025",
+      "reservas": [
+        "035",
+        "036"
+      ],
+      "inicio": 10,
+      "fin": 12,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 6,
+      "equipo": {
+        "SS1": {
+          "alumnos": 3,
+          "por_reserva": {
+            "036": 3
+          }
+        },
+        "SS7": {
+          "alumnos": 3,
+          "por_reserva": {
+            "035": 3
+          }
+        }
+      },
+      "jornadas_instructores": 6
+    },
+    {
+      "id": "H026",
+      "reservas": [
+        "037",
+        "038"
+      ],
+      "inicio": 10,
+      "fin": 11,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 5,
+      "equipo": {
+        "S2": {
+          "alumnos": 3,
+          "por_reserva": {
+            "038": 3
+          }
+        },
+        "I4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "037": 2
+          }
+        }
+      },
+      "jornadas_instructores": 4
+    },
+    {
+      "id": "H027",
+      "reservas": [
+        "039"
+      ],
+      "inicio": 11,
+      "fin": 11,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 1,
+      "equipo": {
+        "S6": {
+          "alumnos": 1,
+          "por_reserva": {
+            "039": 1
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H028",
+      "reservas": [
+        "040",
+        "041",
+        "042"
+      ],
+      "inicio": 11,
+      "fin": 13,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 7,
+      "equipo": {
+        "S3": {
+          "alumnos": 4,
+          "por_reserva": {
+            "040": 4
+          }
+        },
+        "SS4": {
+          "alumnos": 3,
+          "por_reserva": {
+            "041": 2,
+            "042": 1
+          }
+        }
+      },
+      "jornadas_instructores": 6
+    },
+    {
+      "id": "H029",
+      "reservas": [
+        "043",
+        "044"
+      ],
+      "inicio": 11,
+      "fin": 12,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I3": {
+          "alumnos": 2,
+          "por_reserva": {
+            "043": 1,
+            "044": 1
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H030",
+      "reservas": [
+        "045",
+        "046"
+      ],
+      "inicio": 12,
+      "fin": 12,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 2,
+      "equipo": {
+        "I4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "045": 1,
+            "046": 1
+          }
+        }
+      },
+      "jornadas_instructores": 1
+    },
+    {
+      "id": "H031",
+      "reservas": [
+        "047",
+        "048"
+      ],
+      "inicio": 12,
+      "fin": 14,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 6,
+      "equipo": {
+        "S6": {
+          "alumnos": 4,
+          "por_reserva": {
+            "047": 4
+          }
+        },
+        "I1": {
+          "alumnos": 2,
+          "por_reserva": {
+            "048": 2
+          }
+        }
+      },
+      "jornadas_instructores": 6
+    },
+    {
+      "id": "H032",
+      "reservas": [
+        "049",
+        "050",
+        "051",
+        "052",
+        "053",
+        "054"
+      ],
+      "inicio": 13,
+      "fin": 13,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 12,
+      "equipo": {
+        "S5": {
+          "alumnos": 4,
+          "por_reserva": {
+            "052": 2,
+            "053": 2
+          }
+        },
+        "SS3": {
+          "alumnos": 3,
+          "por_reserva": {
+            "051": 3
+          }
+        },
+        "SS5": {
+          "alumnos": 3,
+          "por_reserva": {
+            "054": 3
+          }
+        },
+        "I4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "049": 1,
+            "050": 1
+          }
+        }
+      },
+      "jornadas_instructores": 4
+    },
+    {
+      "id": "H033",
+      "reservas": [
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "inicio": 13,
+      "fin": 15,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 12,
+      "equipo": {
+        "S1": {
+          "alumnos": 4,
+          "por_reserva": {
+            "056": 4
+          }
+        },
+        "S2": {
+          "alumnos": 4,
+          "por_reserva": {
+            "057": 4
+          }
+        },
+        "I2": {
+          "alumnos": 2,
+          "por_reserva": {
+            "055": 2
+          }
+        },
+        "I3": {
+          "alumnos": 2,
+          "por_reserva": {
+            "058": 2
+          }
+        }
+      },
+      "jornadas_instructores": 12
+    },
+    {
+      "id": "H034",
+      "reservas": [
+        "059"
+      ],
+      "inicio": 13,
+      "fin": 14,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 1,
+      "equipo": {
+        "SS7": {
+          "alumnos": 1,
+          "por_reserva": {
+            "059": 1
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    },
+    {
+      "id": "H035",
+      "reservas": [
+        "060",
+        "061",
+        "062"
+      ],
+      "inicio": 14,
+      "fin": 14,
+      "ruta": [
+        "BD"
+      ],
+      "alumnos": 8,
+      "equipo": {
+        "SS3": {
+          "alumnos": 3,
+          "por_reserva": {
+            "061": 3
+          }
+        },
+        "SS6": {
+          "alumnos": 3,
+          "por_reserva": {
+            "060": 3
+          }
+        },
+        "I4": {
+          "alumnos": 2,
+          "por_reserva": {
+            "062": 2
+          }
+        }
+      },
+      "jornadas_instructores": 3
+    },
+    {
+      "id": "H036",
+      "reservas": [
+        "063",
+        "064"
+      ],
+      "inicio": 14,
+      "fin": 16,
+      "ruta": [
+        "OW"
+      ],
+      "alumnos": 8,
+      "equipo": {
+        "S3": {
+          "alumnos": 4,
+          "por_reserva": {
+            "063": 4
+          }
+        },
+        "S5": {
+          "alumnos": 4,
+          "por_reserva": {
+            "064": 4
+          }
+        }
+      },
+      "jornadas_instructores": 6
+    },
+    {
+      "id": "H037",
+      "reservas": [
+        "065"
+      ],
+      "inicio": 14,
+      "fin": 15,
+      "ruta": [
+        "AOW"
+      ],
+      "alumnos": 1,
+      "equipo": {
+        "SS5": {
+          "alumnos": 1,
+          "por_reserva": {
+            "065": 1
+          }
+        }
+      },
+      "jornadas_instructores": 2
+    }
+  ],
+  "sesiones_activas": 37,
+  "sesiones_compartidas": 17,
+  "jornadas_efectivas": 130,
+  "jornadas_ahorradas_por_compartir": 13,
+  "jerarquia_semisenior_initial": {
+    "activa": true,
+    "criterio": "ingresos_nuevos",
+    "tipo": "preferencia_flexible",
+    "jerarquia_dias_activa": false,
+    "exceso_dias_solo_descriptivo": true,
+    "exceso_dias_initial": 5,
+    "exceso_ingresos_initial": 0,
+    "max_dias_initial_quincena": 11,
+    "min_dias_semisenior_quincena": 6,
+    "max_ingreso_initial": 15280,
+    "min_ingreso_semisenior": 15300
+  },
+  "indicadores": {
+    "N": 65,
+    "R_min_global": 15160.0,
+    "E": 15160.0,
+    "V": 2540.0,
+    "mejora_minimo": 15160.0,
+    "cambio_dispersion": 2540.0,
+    "P": 2360.0,
+    "M": 11,
+    "F": 0.222222,
+    "Def": 0.0,
+    "T": 130,
+    "U": 0,
+    "s_D": 5,
+    "s_R": 0,
+    "Q": -60154.6667,
+    "Z": 129.953320952,
+    "B": 1288686.6667,
+    "Pi": 276100.0
+  },
+  "version_modelo": "v7.7_equidad_acumulada",
+  "mentoria_individual": {
+    "I1": {
+      "dias_mentoria_nueva_quincena": [
+        12,
+        13,
+        14
+      ],
+      "jornadas_nuevas_quincena": 9,
+      "proporcion_mentoria_nueva": 0.3333333333333333,
+      "meta_dias": 3,
+      "deficit_dias": 0,
+      "cumple_meta": true
+    },
+    "I2": {
+      "dias_mentoria_nueva_quincena": [
+        7,
+        13,
+        14
+      ],
+      "jornadas_nuevas_quincena": 10,
+      "proporcion_mentoria_nueva": 0.3,
+      "meta_dias": 3,
+      "deficit_dias": 0,
+      "cumple_meta": true
+    },
+    "I3": {
+      "dias_mentoria_nueva_quincena": [
+        4,
+        13,
+        14
+      ],
+      "jornadas_nuevas_quincena": 8,
+      "proporcion_mentoria_nueva": 0.375,
+      "meta_dias": 3,
+      "deficit_dias": 0,
+      "cumple_meta": true
+    },
+    "I4": {
+      "dias_mentoria_nueva_quincena": [
+        10,
+        11,
+        13
+      ],
+      "jornadas_nuevas_quincena": 11,
+      "proporcion_mentoria_nueva": 0.2727272727272727,
+      "meta_dias": 3,
+      "deficit_dias": 0,
+      "cumple_meta": true
+    }
+  },
+  "deficit_mentoria": 0,
+  "historial_trabajo": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [],
+    "S5": [],
+    "S6": [],
+    "SS1": [],
+    "SS2": [],
+    "SS3": [],
+    "SS4": [],
+    "SS5": [],
+    "SS6": [],
+    "SS7": [],
+    "I1": [],
+    "I2": [],
+    "I3": [],
+    "I4": []
+  },
+  "dias_mentoria": 11,
+  "fragmentacion": 0.222,
+  "instructores_con_reservas_nuevas": 17,
+  "instructores_con_reservas_nuevas_por_categoria": {
+    "Senior": 6,
+    "SemiSenior": 7,
+    "Initial": 4
+  },
+  "valor_calidad": -60154.6667,
+  "deficit_ingreso": 0.0,
+  "pago_total_nuevas_reservas": 276100,
+  "parametros": {
+    "fuente": "explicitos",
+    "rho": 0.2,
+    "gamma": {
+      "Senior": 200.0,
+      "SemiSenior": 120.0,
+      "Initial": 80.0
+    },
+    "alpha": 100.0,
+    "beta": 1200.0,
+    "eta": 1.0,
+    "kappa": 600.0,
+    "mu": 200.0,
+    "meta_mentoria": 3,
+    "lambda_dias": 0.0,
+    "lambda_ingresos": 1.0,
+    "L": 15000.0,
+    "piso_tipo": "general",
+    "fuente_piso": "ingreso_minimo_general"
+  },
+  "resolucion": {
+    "modo": "etapas",
+    "N_max": 65,
+    "Q_estrella": -60154.66666666793,
+    "cobertura_probada": true,
+    "calidad_probada": false,
+    "desempate_aplicado": false,
+    "huella_plan": "f33f2c6661f3",
+    "etapas": [
+      {
+        "etapa": "1_cobertura",
+        "estado": "integer optimal solution",
+        "factible": true,
+        "optimo": true,
+        "tolerancia_alcanzada": true,
+        "optimo_exacto_segun_solver": true,
+        "brecha_relativa": 0.0,
+        "tiempo_s": 0.19336915016174316,
+        "tiempo_cplex_s": 0.19336915016174316,
+        "tiempo_monotono_s": 0.1979309159796685,
+        "diferencia_tiempos_s": -0.004561765817925334,
+        "revision_tiempo_recomendada": false,
+        "objetivo": 65.0
+      },
+      {
+        "etapa": "2_calidad",
+        "estado": "time limit exceeded",
+        "factible": true,
+        "optimo": false,
+        "tolerancia_alcanzada": false,
+        "optimo_exacto_segun_solver": false,
+        "brecha_relativa": 0.015522486479317416,
+        "tiempo_s": 1799.9514918327332,
+        "tiempo_cplex_s": 1799.9514918327332,
+        "tiempo_monotono_s": 1800.0389028749196,
+        "diferencia_tiempos_s": -0.08741104218643159,
+        "revision_tiempo_recomendada": false,
+        "objetivo": -60154.66666666793
+      }
+    ],
+    "solver": {
+      "brecha_relativa": 0.005,
+      "brecha_absoluta": 1.0,
+      "tiempo_limite_s": null,
+      "tiempo_total_s": 1800.0,
+      "reloj": "pared",
+      "hilos": 4,
+      "semilla": 1
+    }
+  },
+  "verificacion": {
+    "ok": true,
+    "errores": [],
+    "coincide_con_solver": true,
+    "detalle": {
+      "Q_solver_etapa2": -60154.66666666793,
+      "Q_recalculado_etapa2": -60154.66666666667,
+      "diferencia": 1.2587406672537327e-09
+    }
+  },
+  "advertencias": []
+}

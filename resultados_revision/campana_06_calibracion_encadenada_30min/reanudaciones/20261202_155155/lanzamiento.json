@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-01T15:32:55.242897-03:00",
+  "pid_lanzador": 41654,
+  "comando": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/.venv-cplex222/bin/python",
+    "-u",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min/fuentes/calibrar_encadenamiento.py",
+    "--datos-real1",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/tests_json/reservas_buceo_real1.json",
+    "--datos-real2",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/tests_json/reservas_buceo_real2.json",
+    "--carpeta",
+    "/Users/ornelaic/Documents/MasterDataScience 2/Tesis/Trabajo final/resultados_revision/campana_06_calibracion_encadenada_v77_30min",
+    "--tiempo-total",
+    "1800",
+    "--hilos",
+    "4",
+    "--semillas",
+    "1"
+  ],
+  "nota": "Exploración de 30 minutos por quincena elegida por la autora. Reemplaza la campaña de 600 s, ya detenida. Caffeinate evita reposo por inactividad; no evita reposo al cerrar la tapa."
+}
